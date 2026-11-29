@@ -2385,6 +2385,15 @@
    "date": "2026.12.25",
    "status": "QUEUED",
    "post_at": "2026-12-25T11:30:00Z"
+  },
+  {
+   "room": 217,
+   "title": "회전목마 바깥 말",
+   "mechanic": "carousel_horse_speed_proportional_to_radius_same_turn_time_3d",
+   "answer": "3213",
+   "date": "2026.12.26",
+   "status": "QUEUED",
+   "post_at": "2026-12-26T02:30:00Z"
   }
  ],
  "extra": [

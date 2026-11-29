@@ -1,0 +1,36 @@
+{
+ "unique_answer": "3213",
+ "codes_checked": 10000,
+ "boards": {
+  "A": {
+   "white_r": 2,
+   "white_v": 1,
+   "yellow_r": 6,
+   "yellow_v": 3,
+   "turn_s": 12.6
+  },
+  "B": {
+   "white_r": 3,
+   "white_v": 1,
+   "yellow_r": 6,
+   "yellow_v": 2,
+   "turn_s": 18.8
+  },
+  "C": {
+   "white_r": 6,
+   "white_v": 3,
+   "yellow_r": 2,
+   "yellow_v": 1,
+   "turn_s": 12.6
+  },
+  "D": {
+   "white_r": 4,
+   "white_v": 2,
+   "yellow_r": 6,
+   "yellow_v": 3,
+   "turn_s": 12.6
+  }
+ },
+ "trap": "같이 도니까 속도도 같다",
+ "why": "한 바퀴 도는 시간은 같지만 바깥 말은 더 큰 원을 돌아요. 속도는 중심에서 거리에 비례해요"
+}
