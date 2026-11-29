@@ -1,0 +1,36 @@
+{
+ "unique_answer": "0462",
+ "codes_checked": 10000,
+ "boards": {
+  "A": {
+   "rise": 2,
+   "run": 6,
+   "slope": "2/6",
+   "boxes": "WRWWR",
+   "sliding": 0
+  },
+  "B": {
+   "rise": 4,
+   "run": 6,
+   "slope": "4/6",
+   "boxes": "WRWWRW",
+   "sliding": 4
+  },
+  "C": {
+   "rise": 5,
+   "run": 4,
+   "slope": "5/4",
+   "boxes": "RWRWRW",
+   "sliding": 6
+  },
+  "D": {
+   "rise": 3,
+   "run": 5,
+   "slope": "3/5",
+   "boxes": "RWRRW",
+   "sliding": 2
+  }
+ },
+ "trap": "크고 무거운 상자만 미끄러진다",
+ "why": "무게가 크면 아래로 당기는 힘도, 바닥을 붙잡는 마찰도 똑같이 커져서 무게는 상관없어요. 기울기와 바닥 재질만 봐요"
+}

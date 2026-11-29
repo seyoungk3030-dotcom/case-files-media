@@ -2376,6 +2376,15 @@
    "date": "2026.12.25",
    "status": "QUEUED",
    "post_at": "2026-12-25T08:30:00Z"
+  },
+  {
+   "room": 216,
+   "title": "판자 위 상자",
+   "mechanic": "incline_boxes_slide_by_slope_vs_bottom_friction_mass_irrelevant_3d",
+   "answer": "0462",
+   "date": "2026.12.25",
+   "status": "QUEUED",
+   "post_at": "2026-12-25T11:30:00Z"
   }
  ],
  "extra": [
