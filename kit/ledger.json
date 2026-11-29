@@ -2394,6 +2394,15 @@
    "date": "2026.12.26",
    "status": "QUEUED",
    "post_at": "2026-12-26T02:30:00Z"
+  },
+  {
+   "room": 218,
+   "title": "계단 오르는 방법",
+   "mechanic": "stair_climb_stride_sizes_ways_sum_of_lower_steps_fibonacci_3d",
+   "answer": "5448",
+   "date": "2026.12.26",
+   "status": "QUEUED",
+   "post_at": "2026-12-26T08:30:00Z"
   }
  ],
  "extra": [
