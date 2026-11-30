@@ -2444,6 +2444,15 @@
    "date": "2026.12.26",
    "status": "QUEUED",
    "post_at": "2026-12-26T11:30:00Z"
+  },
+  {
+   "room": 220,
+   "title": "멀티탭 자리",
+   "mechanic": "power_strip_bulky_plugs_cover_neighbours_overhang_ends_max_count_3d",
+   "answer": "2534",
+   "date": "2026.12.27",
+   "status": "QUEUED",
+   "post_at": "2026-12-27T02:30:00Z"
   }
  ],
  "extra": [
