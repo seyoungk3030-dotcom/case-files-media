@@ -1953,8 +1953,10 @@
    "mechanic": "bookworm_shelf_first_page_right_edge_distance_3d",
    "answer": "2347",
    "date": "2026.12.10",
-   "status": "QUEUED",
-   "post_at": "2026-12-10T02:30:00Z"
+   "status": "SCHEDULED_IG",
+   "post_at": "2026-12-10T02:30:00Z",
+   "manual_browser": true,
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-10T02:30:00Z during Meta app restriction; reel only. Do not post via API."
   },
   {
    "room": 169,
@@ -1962,8 +1964,10 @@
    "mechanic": "train_tunnel_bridge_pass_time_includes_train_length_3d",
    "answer": "6943",
    "date": "2026.12.10",
-   "status": "QUEUED",
-   "post_at": "2026-12-10T08:30:00Z"
+   "status": "SCHEDULED_IG",
+   "post_at": "2026-12-10T08:30:00Z",
+   "manual_browser": true,
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-10T08:30:00Z during Meta app restriction; reel only. Do not post via API."
   },
   {
    "room": 170,
@@ -1971,8 +1975,10 @@
    "mechanic": "clock_hands_gap_ticks_hour_hand_creeps_3d",
    "answer": "4316",
    "date": "2026.12.10",
-   "status": "QUEUED",
-   "post_at": "2026-12-10T11:30:00Z"
+   "status": "SCHEDULED_IG",
+   "post_at": "2026-12-10T11:30:00Z",
+   "manual_browser": true,
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-10T11:30:00Z during Meta app restriction; reel only. Do not post via API."
   },
   {
    "room": 171,
@@ -1980,8 +1986,10 @@
    "mechanic": "tic_tac_toe_o_to_move_best_cell_win_before_block_3d",
    "answer": "3791",
    "date": "2026.12.11",
-   "status": "QUEUED",
-   "post_at": "2026-12-11T02:30:00Z"
+   "status": "SCHEDULED_IG",
+   "post_at": "2026-12-11T02:30:00Z",
+   "manual_browser": true,
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-11T02:30:00Z during Meta app restriction; reel only. Do not post via API."
   },
   {
    "room": 172,
@@ -1989,8 +1997,10 @@
    "mechanic": "glass_fill_height_vs_volume_cone_vee_cylinder_times_3d",
    "answer": "8943",
    "date": "2026.12.11",
-   "status": "QUEUED",
-   "post_at": "2026-12-11T08:30:00Z"
+   "status": "SCHEDULED_IG",
+   "post_at": "2026-12-11T08:30:00Z",
+   "manual_browser": true,
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-11T08:30:00Z during Meta app restriction; reel only. Do not post via API."
   },
   {
    "room": 173,
@@ -1998,8 +2008,10 @@
    "mechanic": "blank_keypad_calculator_vs_phone_layout_pressed_key_3d",
    "answer": "7381",
    "date": "2026.12.11",
-   "status": "QUEUED",
-   "post_at": "2026-12-11T11:30:00Z"
+   "status": "SCHEDULED_IG",
+   "post_at": "2026-12-11T11:30:00Z",
+   "manual_browser": true,
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-11T11:30:00Z during Meta app restriction; reel only. Do not post via API."
   },
   {
    "room": 174,
@@ -2007,8 +2019,10 @@
    "mechanic": "snail_well_climb_day_slide_night_escape_day_3d",
    "answer": "4735",
    "date": "2026.12.12",
-   "status": "QUEUED",
-   "post_at": "2026-12-12T02:30:00Z"
+   "status": "SCHEDULED_IG",
+   "post_at": "2026-12-12T02:30:00Z",
+   "manual_browser": true,
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-12T02:30:00Z during Meta app restriction; reel only. Do not post via API."
   },
   {
    "room": 175,
@@ -2016,8 +2030,10 @@
    "mechanic": "ruler_reading_offset_start_broken_margin_lefthand_length_3d",
    "answer": "7648",
    "date": "2026.12.12",
-   "status": "QUEUED",
-   "post_at": "2026-12-12T08:30:00Z"
+   "status": "SCHEDULED_IG",
+   "post_at": "2026-12-12T08:30:00Z",
+   "manual_browser": true,
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-12T08:30:00Z during Meta app restriction; reel only. Do not post via API."
   },
   {
    "room": 176,
@@ -2025,8 +2041,10 @@
    "mechanic": "chocolate_bar_snap_one_piece_count_cells_minus_one_3d",
    "answer": "5783",
    "date": "2026.12.12",
-   "status": "QUEUED",
-   "post_at": "2026-12-12T11:30:00Z"
+   "status": "SCHEDULED_IG",
+   "post_at": "2026-12-12T11:30:00Z",
+   "manual_browser": true,
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-12T11:30:00Z during Meta app restriction; reel only. Do not post via API."
   },
   {
    "room": 177,
@@ -2034,9 +2052,10 @@
    "mechanic": "stair_carpet_length_rise_plus_run_not_diagonal_3d",
    "answer": "2432",
    "date": "2026.12.13",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-13T02:30:00Z",
-   "note": "2026-11-17: replaced 밀물과 사다리 (repeated ROOM 109 tide-ladder mechanic); same answer so ROOM 178 prev stays valid"
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-13T02:30:00Z during Meta app restriction; reel only. Do not post via API.",
+   "manual_browser": true
   },
   {
    "room": 178,
