@@ -2430,6 +2430,15 @@
    "date": "2026.12.26",
    "status": "QUEUED",
    "post_at": "2026-12-26T08:30:00Z"
+  },
+  {
+   "room": 219,
+   "title": "미닫이 창문",
+   "mechanic": "sliding_window_rails_max_opening_width_minus_most_panels_one_rail_3d",
+   "answer": "2245",
+   "date": "2026.12.26",
+   "status": "QUEUED",
+   "post_at": "2026-12-26T11:30:00Z"
   }
  ],
  "extra": [
