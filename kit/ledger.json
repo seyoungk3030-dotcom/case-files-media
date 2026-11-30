@@ -2064,8 +2064,10 @@
    "mechanic": "lazy_susan_far_rim_arrow_front_dish_after_turn_3d",
    "answer": "7613",
    "date": "2026.12.13",
-   "status": "QUEUED",
-   "post_at": "2026-12-13T08:30:00Z"
+   "status": "SCHEDULED_IG",
+   "post_at": "2026-12-13T08:30:00Z",
+   "manual_browser": true,
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-13T08:30:00Z during Meta app restriction; reel only. Do not post via API."
   },
   {
    "room": 179,
@@ -2073,8 +2075,10 @@
    "mechanic": "price_stickers_successive_percent_not_additive_3d",
    "answer": "6249",
    "date": "2026.12.13",
-   "status": "QUEUED",
-   "post_at": "2026-12-13T11:30:00Z"
+   "status": "SCHEDULED_IG",
+   "post_at": "2026-12-13T11:30:00Z",
+   "manual_browser": true,
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-13T11:30:00Z during Meta app restriction; reel only. Do not post via API."
   },
   {
    "room": 180,
