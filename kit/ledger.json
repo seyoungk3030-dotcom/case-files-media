@@ -1685,7 +1685,7 @@
    "status": "SCHEDULED_IG",
    "post_at": "2026-12-01T11:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-01T11:30:00Z during Meta app restriction; reel only. Do not post via API."
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-01T11:30:00Z during Meta app restriction; reel only. Do not post via API. 12/1: scheduled caption edited to add loop-000 answer."
   },
   {
    "room": 144,
@@ -2100,9 +2100,8 @@
    "mechanic": "jar_lid_twist_lefty_loosey_upside_down_bottle_reversed_3d",
    "answer": "3403",
    "date": "2026.12.14",
-   "status": "SCHEDULED_IG",
+   "status": "QUEUED",
    "post_at": "2026-12-14T08:30:00Z",
-   "manual_browser": true,
    "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-14T08:30:00Z during Meta app restriction; reel only. Do not post via API."
   },
   {
