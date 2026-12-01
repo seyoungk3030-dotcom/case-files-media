@@ -1718,7 +1718,7 @@
    "status": "SCHEDULED_IG",
    "post_at": "2026-12-02T11:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-02T11:30:00Z during Meta app restriction; reel only. Do not post via API."
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-02T11:30:00Z during Meta app restriction; reel only. Do not post via API. 12/1: Instagram schedule swapped to re-rendered reel + new caption (79b6519)."
   },
   {
    "room": 147,
@@ -2598,9 +2598,11 @@
    "answer": 2,
    "dir": "rooms/loop-001",
    "video": "rooms/loop-001/loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-02T05:00:00Z",
-   "solution": "rooms/loop-001/notes/solution.txt"
+   "solution": "rooms/loop-001/notes/solution.txt",
+   "manual_browser": true,
+   "note": "scheduled by hand in instagram.com 2026-12-01"
   },
   {
    "id": "test-001",
@@ -2609,8 +2611,10 @@
    "mechanic": "test1_convex_spoon_upright_balloon_static_water_train_ball_metal_wood_same_temp_capped_straw",
    "dir": "rooms/test-001",
    "video": "rooms/test-001/test.mp4",
-   "status": "QUEUED",
-   "post_at": "2026-12-02T04:00:00Z"
+   "status": "SCHEDULED_IG",
+   "post_at": "2026-12-02T04:00:00Z",
+   "manual_browser": true,
+   "note": "scheduled by hand in instagram.com 2026-12-01"
   },
   {
    "id": "loop-002",
