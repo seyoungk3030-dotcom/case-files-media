@@ -1,0 +1,11 @@
+{
+ "answer": 2,
+ "options": [
+  "지금 바로 넣기",
+  "5분 뒤에 넣기",
+  "똑같다"
+ ],
+ "source": "Newton's law of cooling: loss rate is proportional to (T - T_room); keeping the coffee hotter while waiting loses more heat",
+ "why": "뜨거울수록 주변과 온도 차가 커서 열을 더 빨리 잃어요. 그래서 뜨거운 채로 5분 식힌 뒤 우유를 넣어야 더 차가워져요.",
+ "short": "뜨거울수록 열을 더 빨리 잃어요"
+}

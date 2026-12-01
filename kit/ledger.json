@@ -2623,6 +2623,7 @@
    "mechanic": "egg_end_to_end_squeeze_arch_shell_does_not_break_loop",
    "answer": 2,
    "dir": "rooms/loop-002",
+   "video": "rooms/loop-002/loop.mp4",
    "status": "QUEUED",
    "post_at": "2026-12-03T05:00:00Z",
    "solution": "rooms/loop-002/notes/solution.txt"
@@ -2634,6 +2635,7 @@
    "mechanic": "chopstick_in_packed_rice_jar_lifts_friction_loop",
    "answer": 2,
    "dir": "rooms/loop-003",
+   "video": "rooms/loop-003/loop.mp4",
    "status": "QUEUED",
    "post_at": "2026-12-04T05:00:00Z",
    "solution": "rooms/loop-003/notes/solution.txt"
@@ -2645,6 +2647,7 @@
    "mechanic": "coffee_milk_add_later_ends_cooler_newton_cooling_loop",
    "answer": 2,
    "dir": "rooms/loop-004",
+   "video": "rooms/loop-004/loop.mp4",
    "status": "QUEUED",
    "post_at": "2026-12-05T05:00:00Z",
    "solution": "rooms/loop-004/notes/solution.txt"
@@ -2656,6 +2659,7 @@
    "mechanic": "pot_lid_on_boils_sooner_less_evaporative_heat_loss_loop",
    "answer": 1,
    "dir": "rooms/loop-005",
+   "video": "rooms/loop-005/loop.mp4",
    "status": "QUEUED",
    "post_at": "2026-12-06T05:00:00Z",
    "solution": "rooms/loop-005/notes/solution.txt"
@@ -2667,6 +2671,7 @@
    "mechanic": "brim_full_glass_coins_surface_tension_dome_holds_many_loop",
    "answer": 2,
    "dir": "rooms/loop-006",
+   "video": "rooms/loop-006/loop.mp4",
    "status": "QUEUED",
    "post_at": "2026-12-07T05:00:00Z",
    "solution": "rooms/loop-006/notes/solution.txt"
@@ -2678,6 +2683,7 @@
    "mechanic": "rubber_band_fast_stretch_warms_entropic_elasticity_loop",
    "answer": 1,
    "dir": "rooms/loop-007",
+   "video": "rooms/loop-007/loop.mp4",
    "status": "QUEUED",
    "post_at": "2026-12-08T05:00:00Z",
    "solution": "rooms/loop-007/notes/solution.txt"

@@ -1,0 +1,11 @@
+{
+ "answer": 2,
+ "options": [
+  "1개만 넣어도 넘친다",
+  "10개 넘게 들어간다",
+  "딱 3개까지"
+ ],
+ "source": "surface tension lets water bulge above the rim; a 100-won coin displaces ~0.6 ml, and a full glass dome holds several ml before spilling",
+ "why": "물 표면이 얇은 막처럼 당겨져서 컵 위로 볼록하게 솟아도 버텨요. 그래서 동전을 살살 넣으면 10개 넘게 들어가도 안 넘쳐요.",
+ "short": "표면장력이 물을 볼록하게 버텨요"
+}

@@ -1,0 +1,11 @@
+{
+ "answer": 1,
+ "options": [
+  "뚜껑 덮은 냄비",
+  "뚜껑 연 냄비",
+  "똑같다"
+ ],
+ "source": "an open pot loses heat by evaporation and convection from the surface; a lid traps vapour and returns its latent heat",
+ "why": "뚜껑이 없으면 김으로 열이 계속 빠져나가요. 뚜껑을 덮으면 그 열이 냄비 안에 남아서 물이 더 빨리 끓어요.",
+ "short": "뚜껑이 김으로 새는 열을 막아요"
+}
