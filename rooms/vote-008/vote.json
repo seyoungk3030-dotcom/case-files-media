@@ -1,0 +1,28 @@
+{
+ "room": 1008,
+ "brand": "퇴근 후 사건파일 · 1분 투표",
+ "sprite": "/home/user/case-files-media/rooms/vote-008/.build-3d/spaghetti.png",
+ "sprite_w": 900,
+ "hook": "90%가 틀려요",
+ "question": [
+  "마른 스파게티 양 끝을 잡고",
+  "휘어서 부러뜨리면?"
+ ],
+ "caption": [
+  "양손으로 끝을 밀어 휘기만 해요"
+ ],
+ "options": {
+  "A": "두 조각",
+  "B": "세 조각+",
+  "C": "반반"
+ },
+ "answer": "B",
+ "count": 4,
+ "narration": {
+  "hook": "구십 퍼센트가 틀려요. 마른 스파게티 양 끝을 잡고 휘어서 부러뜨리면, 딱 두 조각일까요? 에이, 비, 씨 하나만!"
+ },
+ "end": [
+  "정답은 프로필에서",
+  "정답 풀이는 오늘 밤 ROOM에서"
+ ]
+}

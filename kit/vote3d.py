@@ -3,7 +3,7 @@ call to comment one letter. No answer in the reel: the answer goes out as replie
 Episode dir needs vote.json:
  {"room": 193, "sprite": "<abs png>", "hook": "대부분 틀려요", "question": ["line 1", "line 2"], "caption": ["under sprite", ...],
   "options": {"A": "9.2kg", "B": "8kg", "C": "5kg"}, "answer": "C", "count": 5,
-  "narration": {"hook": "..."}, optional "bg_video": "<abs mp4>"}
+  "narration": {"hook": "..."}, optional "bg_video": "<abs mp4>", optional "end": [two end-card lines]}
 Narration: Qwen3-TTS <ep>/.build-vote/hook.wav (+hook.txt) if it matches, else edge-tts.
 Usage: python3 vote3d.py <abs episode_dir>"""
 import asyncio, json, math, os, subprocess, sys, wave
@@ -51,7 +51,8 @@ def build(ep):
         t2 = text_layer(s, 54, S.WHITE, shadow=False); lay.alpha_composite(t2, (int(176 - t2.width / 2 + 10), 20))
         opts.append(lay)
     cta1 = text_layer('댓글에 A · B · C 하나만!', 70, S.MINT, glow=S.MINT)
-    end = [text_layer('정답은 댓글로 알려드려요', 66, S.YEL, glow=S.YEL), text_layer('팔로우하면 매일 새 문제', 52, S.WHITE, 'Bold')]
+    ends = v.get('end', ['정답은 댓글로 알려드려요', '팔로우하면 매일 새 문제'])   # week 2 (vote-008 on): ['정답은 프로필에서', ...]
+    end = [text_layer(ends[0], 66, S.YEL, glow=S.YEL), text_layer(ends[1], 52, S.WHITE, 'Bold')]
     nums = {n: text_layer(str(n), 120, S.WHITE) for n in range(COUNT + 1)}
     brand = pill(v.get('brand') or f'퇴근 후 사건파일 · ROOM {v["room"]:03d}', 30, (200, 212, 226), (16, 28, 44, 200))
     SY = 560 + spr.height / 2 * 0  # sprite centre
