@@ -4,7 +4,7 @@ the reel replays. One question, options 1/2/3, CTA "번호만 댓글로". No nar
 Episode dir needs loop.json:
  {"seed": 1, "sprite": "<abs png>", "sprite_w": 820, "hook": "상위 1%만 맞히는 문제", "question": ["line 1", "line 2"],
   "caption": "under sprite", "options": ["...", "...", "..."], "answer": 2, "cta": "번호만 댓글로!", "sub": "정답은 오늘 밤 ROOM에서",
-  "brand": "퇴근 후 사건파일"}
+  "brand": "퇴근 후 사건파일", "share": "틀릴 것 같은 친구한테 보내기 (optional, algorithm-playbook: sends)"}
 Usage: python3 -I loop3d.py <abs episode_dir>  → <ep>/loop.mp4 and .build-loop/qa-*.png"""
 import json, math, os, sys
 import numpy as np
@@ -26,8 +26,9 @@ def build(ep):
     rows = [option_row(i, s) for i, s in enumerate(v['options'])]
     cta = text_layer(v.get('cta', '번호만 댓글로!'), 78, S.MINT, glow=S.MINT)
     sub = text_layer(v.get('sub', ''), 44, (215, 225, 238), 'Bold') if v.get('sub') else None
+    share = text_layer(v['share'], 40, (255, 214, 140), 'Bold') if v.get('share') else None
     brand = pill(v.get('brand', '퇴근 후 사건파일'), 30, (200, 212, 226), (16, 28, 44, 200))
-    SY = 450 + spr.height / 2 + 10
+    SY = 450 + spr.height / 2 + 10 + max(0, (600 - spr.height) * 0.6)
     oy0 = SY + spr.height / 2 + (90 if cap else 40) + 60
 
     def frame(t):
@@ -42,6 +43,7 @@ def build(ep):
         cy = oy0 + len(rows) * 140 + 10
         put(fr, cta, W / 2, cy, 1 + 0.04 * math.sin(ph * 5)); 
         if sub: put(fr, sub, W / 2, cy + 88)
+        if share: put(fr, share, W / 2, cy + 150)
         d = ImageDraw.Draw(fr); x0, x1, y = 90, W - 90, H - 60   # loop timer bar (resets with the replay)
         d.rounded_rectangle([x0, y - 7, x1, y + 7], 7, fill=(255, 255, 255, 40))
         d.rounded_rectangle([x0, y - 7, x0 + (x1 - x0) * (t / LEN), y + 7], 7, fill=(*S.CORAL, 255) if t > LEN - 3 else (*S.MINT, 255))

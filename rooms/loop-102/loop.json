@@ -1,0 +1,4 @@
+{"seed": 102, "sprite": "/home/user/case-files-media/rooms/loop-102/.build-3d/towels.png", "sprite_w": 960, "hook": "10명 중 8명이 틀려요",
+ "question": ["펄펄 끓는 냄비 손잡이,", "어떤 수건으로 잡아야 덜 뜨거울까?"], "caption": "왼쪽 젖은 수건 · 오른쪽 마른 수건",
+ "options": ["젖은 수건", "마른 수건", "똑같다"], "answer": 2,
+ "cta": "번호만 댓글로!", "sub": "정답은 오늘 밤 ROOM에서", "share": "엄마한테도 보내서 물어보기"}

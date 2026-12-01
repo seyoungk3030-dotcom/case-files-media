@@ -2707,6 +2707,28 @@
    "video": "rooms/test-002/test.mp4",
    "status": "QUEUED",
    "post_at": "2026-12-05T04:00:00Z"
+  },
+  {
+   "id": "loop-101",
+   "kind": "loop",
+   "title": "닫힌 방 선풍기",
+   "answer": "2",
+   "dir": "rooms/loop-101",
+   "status": "QUEUED",
+   "post_at": "2026-12-02T02:30:00Z",
+   "manual_browser": true,
+   "note": "replaces the 11:30/17:30 ROOM slot (SY 12/1: switch now)"
+  },
+  {
+   "id": "loop-102",
+   "kind": "loop",
+   "title": "젖은 수건 vs 마른 수건",
+   "answer": "2",
+   "dir": "rooms/loop-102",
+   "status": "QUEUED",
+   "post_at": "2026-12-02T08:30:00Z",
+   "manual_browser": true,
+   "note": "replaces the 11:30/17:30 ROOM slot (SY 12/1: switch now)"
   }
  ]
 }

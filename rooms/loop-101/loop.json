@@ -1,0 +1,4 @@
+{"seed": 101, "sprite": "/home/user/case-files-media/rooms/loop-101/.build-3d/fan.png", "sprite_w": 640, "hook": "상위 1%만 맞히는 문제",
+ "question": ["아무도 없는 닫힌 방에서", "선풍기를 하루 종일 켜두면?"], "caption": "창문·문 모두 닫힘, 방 온도는?",
+ "options": ["방이 시원해진다", "방이 조금 더워진다", "온도 변화 없다"], "answer": 2,
+ "cta": "번호만 댓글로!", "sub": "정답은 오늘 밤 ROOM에서", "share": "틀릴 것 같은 친구한테 보내기"}
