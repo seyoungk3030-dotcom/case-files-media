@@ -2486,6 +2486,15 @@
    "date": "2026.12.28",
    "status": "QUEUED",
    "post_at": "2026-12-28T11:30:00Z"
+  },
+  {
+   "room": 224,
+   "title": "주차장 후진",
+   "mechanic": "parked_car_steer_then_reverse_rear_swings_to_steered_side_bicycle_model_cone_3d",
+   "answer": "8746",
+   "date": "2026.12.29",
+   "status": "QUEUED",
+   "post_at": "2026-12-29T11:30:00Z"
   }
  ],
  "extra": [
