@@ -2681,6 +2681,17 @@
    "status": "QUEUED",
    "post_at": "2026-12-08T05:00:00Z",
    "solution": "rooms/loop-007/notes/solution.txt"
+  },
+  {
+   "id": "loop-000",
+   "kind": "loop",
+   "title": "종이 두 장 사이 바람",
+   "answer": 2,
+   "dir": "rooms/loop-000",
+   "status": "SCHEDULED_IG",
+   "post_at": "2026-12-01T09:30:00Z",
+   "manual_browser": true,
+   "note": "SY wanted the new format to start today (12/1); sample loop-sample-paper.mp4 posted as extra 18:30 KST; answer added to ROOM 143 (20:30) caption."
   }
  ]
 }
