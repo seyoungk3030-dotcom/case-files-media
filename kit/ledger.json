@@ -2477,6 +2477,15 @@
    "date": "2026.12.27",
    "status": "QUEUED",
    "post_at": "2026-12-27T11:30:00Z"
+  },
+  {
+   "room": 223,
+   "title": "잔디 스프링클러",
+   "mechanic": "lawn_sprinkler_spins_opposite_to_jets_reaction_stake_after_turn_3d",
+   "answer": "7652",
+   "date": "2026.12.28",
+   "status": "QUEUED",
+   "post_at": "2026-12-28T11:30:00Z"
   }
  ],
  "extra": [
