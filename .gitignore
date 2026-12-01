@@ -4,3 +4,5 @@ __pycache__/
 .build-short/
 short.mp4
 .build-vote/
+.build-loop/
+.build-test/

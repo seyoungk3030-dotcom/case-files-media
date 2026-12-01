@@ -1,0 +1,4 @@
+{"seed": 11, "sprite": "/home/user/case-files-media/rooms/fmt-sample/.build-3d/paper.png", "sprite_w": 640, "hook": "상위 1%만 맞히는 문제",
+ "question": ["종이 두 장 사이로", "바람을 세게 불면?"], "caption": "아래에서 위로, 두 장 사이로만",
+ "options": ["양쪽으로 벌어진다", "서로 달라붙는다", "아무 변화 없다"], "answer": 2,
+ "cta": "번호만 댓글로!", "sub": "정답은 오늘 밤 ROOM에서"}
