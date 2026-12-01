@@ -1,0 +1,8 @@
+{"seed": 12, "series": "일상 물리 테스트", "no": 1, "promise": "5문제 다 맞히면 상위 1%",
+ "qs": [
+  {"sprite": "/home/user/case-files-media/rooms/fmt-sample/.build-3d/spoon.png", "q": ["숟가락 볼록한 뒷면에", "비친 내 얼굴은?"], "options": ["거꾸로 보인다", "안 보인다", "똑바로 보인다"], "answer": 3, "why": "볼록한 면은 작지만 똑바로, 오목한 안쪽이 거꾸로"},
+  {"sprite": "/home/user/case-files-media/rooms/fmt-sample/.build-3d/balloon.png", "q": ["머리에 문지른 풍선을", "물줄기에 가까이 대면?"], "options": ["물줄기가 밀려난다", "물줄기가 끌려온다", "아무 변화 없다"], "answer": 2, "why": "풍선의 정전기가 물줄기를 끌어당겨요"},
+  {"sprite": "/home/user/case-files-media/rooms/fmt-sample/.build-3d/train.png", "q": ["달리는 기차 안에서", "공을 위로 던지면?"], "options": ["내 손으로 돌아온다", "뒤쪽에 떨어진다", "앞쪽에 떨어진다"], "answer": 1, "why": "공도 기차와 같은 속도로 함께 가고 있어요"},
+  {"sprite": "/home/user/case-files-media/rooms/fmt-sample/.build-3d/chairs.png", "q": ["같은 방에 하루 둔", "철 의자와 나무 의자, 실제 온도는?"], "options": ["철이 더 차갑다", "똑같다", "나무가 더 차갑다"], "answer": 2, "why": "철은 손의 열을 빨리 뺏어서 차갑게 느껴질 뿐"},
+  {"sprite": "/home/user/case-files-media/rooms/fmt-sample/.build-3d/straw.png", "q": ["빨대 끝을 손가락으로 막고", "그대로 들어 올리면?"], "options": ["물이 다 쏟아진다", "반만 남는다", "빨대 안에 남는다"], "answer": 3, "why": "위가 막혀 공기가 못 들어가서 물이 버텨요"}
+ ]}

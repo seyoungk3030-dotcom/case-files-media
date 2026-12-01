@@ -1,0 +1,19 @@
+{
+ "seed": 21,
+ "sprite": "/home/user/case-files-media/rooms/loop-001/.build-3d/spaghetti.png",
+ "sprite_w": 900,
+ "hook": "10명 중 9명이 틀려요",
+ "question": [
+  "마른 스파게티 양 끝을 잡고",
+  "휘어서 부러뜨리면?"
+ ],
+ "caption": "양손으로 끝을 밀어 휘기만 해요",
+ "options": [
+  "딱 두 조각",
+  "세 조각 이상",
+  "반반이다"
+ ],
+ "answer": 2,
+ "cta": "번호만 댓글로!",
+ "sub": "정답은 오늘 밤 ROOM에서"
+}

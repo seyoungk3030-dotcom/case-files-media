@@ -2582,10 +2582,99 @@
    "mechanic": "dry_spaghetti_bend_breaks_into_three_plus_flexural_wave_vote",
    "answer": "B",
    "dir": "rooms/vote-008",
-   "status": "QUEUED",
+   "status": "HOLD",
    "post_at": "2026-12-02T05:00:00Z",
    "week2": true,
-   "solution": "rooms/vote-008/notes/solution.txt"
+   "solution": "rooms/vote-008/notes/solution.txt",
+   "note": "replaced by loop-001 (loop format from 12/2); unposted, spaghetti question moved to loop-001"
+  },
+  {
+   "id": "loop-001",
+   "kind": "loop",
+   "title": "스파게티 부러뜨리기",
+   "mechanic": "dry_spaghetti_bend_breaks_into_three_plus_flexural_wave_loop",
+   "answer": 2,
+   "dir": "rooms/loop-001",
+   "video": "rooms/loop-001/loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-02T05:00:00Z",
+   "solution": "rooms/loop-001/notes/solution.txt"
+  },
+  {
+   "id": "test-001",
+   "kind": "test",
+   "title": "일상 물리 테스트 1탄",
+   "mechanic": "test1_convex_spoon_upright_balloon_static_water_train_ball_metal_wood_same_temp_capped_straw",
+   "dir": "rooms/test-001",
+   "video": "rooms/test-001/test.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-02T04:00:00Z"
+  },
+  {
+   "id": "loop-002",
+   "kind": "loop",
+   "title": "달걀 세게 쥐기",
+   "mechanic": "egg_end_to_end_squeeze_arch_shell_does_not_break_loop",
+   "answer": 2,
+   "dir": "rooms/loop-002",
+   "status": "QUEUED",
+   "post_at": "2026-12-03T05:00:00Z",
+   "solution": "rooms/loop-002/notes/solution.txt"
+  },
+  {
+   "id": "loop-003",
+   "kind": "loop",
+   "title": "쌀병 젓가락",
+   "mechanic": "chopstick_in_packed_rice_jar_lifts_friction_loop",
+   "answer": 2,
+   "dir": "rooms/loop-003",
+   "status": "QUEUED",
+   "post_at": "2026-12-04T05:00:00Z",
+   "solution": "rooms/loop-003/notes/solution.txt"
+  },
+  {
+   "id": "loop-004",
+   "kind": "loop",
+   "title": "커피에 우유 언제",
+   "mechanic": "coffee_milk_add_later_ends_cooler_newton_cooling_loop",
+   "answer": 2,
+   "dir": "rooms/loop-004",
+   "status": "QUEUED",
+   "post_at": "2026-12-05T05:00:00Z",
+   "solution": "rooms/loop-004/notes/solution.txt"
+  },
+  {
+   "id": "loop-005",
+   "kind": "loop",
+   "title": "냄비 뚜껑",
+   "mechanic": "pot_lid_on_boils_sooner_less_evaporative_heat_loss_loop",
+   "answer": 1,
+   "dir": "rooms/loop-005",
+   "status": "QUEUED",
+   "post_at": "2026-12-06T05:00:00Z",
+   "solution": "rooms/loop-005/notes/solution.txt"
+  },
+  {
+   "id": "loop-006",
+   "kind": "loop",
+   "title": "물 가득 컵에 동전",
+   "mechanic": "brim_full_glass_coins_surface_tension_dome_holds_many_loop",
+   "answer": 2,
+   "dir": "rooms/loop-006",
+   "status": "QUEUED",
+   "post_at": "2026-12-07T05:00:00Z",
+   "solution": "rooms/loop-006/notes/solution.txt"
+  },
+  {
+   "id": "loop-007",
+   "kind": "loop",
+   "title": "고무줄 늘리기",
+   "mechanic": "rubber_band_fast_stretch_warms_entropic_elasticity_loop",
+   "answer": 1,
+   "dir": "rooms/loop-007",
+   "status": "QUEUED",
+   "post_at": "2026-12-08T05:00:00Z",
+   "solution": "rooms/loop-007/notes/solution.txt"
   }
  ]
 }
