@@ -1659,10 +1659,11 @@
    "mechanic": "pipe_tiles_clockwise_clicks_min_3d",
    "answer": "5847",
    "date": "2026.12.01",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-01T02:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-01T02:30:00Z during Meta app restriction; reel only. Do not post via API."
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-01T02:30:00Z during Meta app restriction; reel only. Do not post via API.",
+   "reel_url": "https://www.instagram.com/reel/DgY6Rn7zDy-/"
   },
   {
    "room": 142,
@@ -2570,10 +2571,11 @@
    "mechanic": "crushed_vs_block_ice_surface_area_cooling_rate_vote",
    "answer": "B",
    "dir": "rooms/vote-007",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-01T05:00:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-01T05:00:00Z during Meta app restriction. Do not post via API."
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-01T05:00:00Z during Meta app restriction. Do not post via API.",
+   "reel_url": "https://www.instagram.com/reel/DgZLgiPzSiS/"
   },
   {
    "id": "vote-008",
