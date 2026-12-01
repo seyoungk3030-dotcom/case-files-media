@@ -1,0 +1,78 @@
+{
+ "seed": 22,
+ "series": "일상 물리 테스트",
+ "no": 2,
+ "promise": "5문제 다 맞히면 상위 1%",
+ "qs": [
+  {
+   "sprite": "/home/user/case-files-media/rooms/test-002/.build-3d/faucet.png",
+   "q": [
+    "수도꼭지에서 졸졸 나오는",
+    "물줄기는 아래로 갈수록?"
+   ],
+   "options": [
+    "점점 굵어진다",
+    "점점 가늘어진다",
+    "굵기가 그대로다"
+   ],
+   "answer": 2,
+   "why": "떨어지며 빨라져서 더 가늘어져요"
+  },
+  {
+   "sprite": "/home/user/case-files-media/rooms/test-002/.build-3d/coin.png",
+   "q": [
+    "100원 동전에",
+    "말굽자석을 가까이 대면?"
+   ],
+   "options": [
+    "찰싹 붙는다",
+    "살짝 끌려온다",
+    "전혀 안 붙는다"
+   ],
+   "answer": 3,
+   "why": "100원은 구리·니켈이라 자석에 안 붙어요"
+  },
+  {
+   "sprite": "/home/user/case-files-media/rooms/test-002/.build-3d/orange.png",
+   "q": [
+    "껍질째 귤과 껍질 깐 귤,",
+    "물에 넣으면?"
+   ],
+   "options": [
+    "둘 다 뜬다",
+    "깐 귤만 가라앉는다",
+    "둘 다 가라앉는다"
+   ],
+   "answer": 2,
+   "why": "껍질 속 공기가 구명조끼 역할을 해요"
+  },
+  {
+   "sprite": "/home/user/case-files-media/rooms/test-002/.build-3d/chair.png",
+   "q": [
+    "돌아가는 회전의자에서",
+    "팔을 몸에 붙이면?"
+   ],
+   "options": [
+    "더 빨리 돈다",
+    "더 느려진다",
+    "속도 그대로다"
+   ],
+   "answer": 1,
+   "why": "피겨 스핀처럼 팔을 모으면 빨라져요"
+  },
+  {
+   "sprite": "/home/user/case-files-media/rooms/test-002/.build-3d/microwave.png",
+   "q": [
+    "얼음과 같은 양의 물,",
+    "전자레인지 30초 후 더 뜨거운 건?"
+   ],
+   "options": [
+    "얼음 쪽",
+    "물 쪽",
+    "똑같다"
+   ],
+   "answer": 2,
+   "why": "전자파는 얼음보다 물을 훨씬 잘 데워요"
+  }
+ ]
+}

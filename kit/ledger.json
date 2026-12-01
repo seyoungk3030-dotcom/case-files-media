@@ -2698,6 +2698,16 @@
    "post_at": "2026-12-01T09:30:00Z",
    "manual_browser": true,
    "note": "SY wanted the new format to start today (12/1); sample loop-sample-paper.mp4 posted as extra 18:30 KST; answer added to ROOM 143 (20:30) caption."
+  },
+  {
+   "id": "test-002",
+   "kind": "test",
+   "title": "일상 물리 테스트 2탄",
+   "mechanic": "test2_faucet_stream_narrows_100won_not_magnetic_peeled_tangerine_sinks_chair_arms_in_spins_faster_microwave_water_not_ice",
+   "dir": "rooms/test-002",
+   "video": "rooms/test-002/test.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-05T04:00:00Z"
   }
  ]
 }
