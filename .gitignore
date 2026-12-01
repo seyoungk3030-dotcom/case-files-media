@@ -3,3 +3,4 @@ __pycache__/
 .build-3d/
 .build-short/
 short.mp4
+.build-vote/
