@@ -1726,10 +1726,10 @@
    "mechanic": "raft_walk_center_of_mass_shift_3d",
    "answer": "5647",
    "date": "2026.12.03",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-03T02:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-03T02:30:00Z during Meta app restriction; reel only. Do not post via API."
+   "note": "slot replaced by loop-103 per SY 12/1 loop rule; unaired, back to idea pool"
   },
   {
    "room": 148,
@@ -1737,10 +1737,10 @@
    "mechanic": "abelian_sandpile_topple_count_3d",
    "answer": "6948",
    "date": "2026.12.03",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-03T08:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-03T08:30:00Z during Meta app restriction; reel only. Do not post via API."
+   "note": "slot replaced by loop-104 per SY 12/1 loop rule; unaired, back to idea pool"
   },
   {
    "room": 149,
@@ -1759,10 +1759,10 @@
    "mechanic": "tilted_glass_water_surface_level_mark_3d",
    "answer": "6497",
    "date": "2026.12.04",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-04T02:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-04T02:30:00Z during Meta app restriction; reel only. Do not post via API."
+   "note": "slot replaced by loop-105 per SY 12/1 loop rule; unaired, back to idea pool"
   },
   {
    "room": 151,
@@ -1770,10 +1770,10 @@
    "mechanic": "wason_selection_cards_to_turn_3d",
    "answer": "4265",
    "date": "2026.12.04",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-04T08:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-04T08:30:00Z during Meta app restriction; reel only. Do not post via API."
+   "note": "slot replaced by loop-106 per SY 12/1 loop rule; unaired, back to idea pool"
   },
   {
    "room": 152,
@@ -2736,7 +2736,7 @@
    "title": "배터리 0% 폰과 100% 폰 무게",
    "answer": "3",
    "dir": "rooms/loop-103",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-03T02:30:00Z",
    "manual_browser": true,
    "note": "replaces the 11:30/17:30 ROOM slot (SY 12/1: switch now)"
@@ -2747,7 +2747,7 @@
    "title": "충전기만 꽂아두면",
    "answer": "2",
    "dir": "rooms/loop-104",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-03T08:30:00Z",
    "manual_browser": true,
    "note": "replaces the 11:30/17:30 ROOM slot (SY 12/1: switch now)"
@@ -2758,7 +2758,7 @@
    "title": "포일 반짝이는 면",
    "answer": "3",
    "dir": "rooms/loop-105",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-04T02:30:00Z",
    "manual_browser": true,
    "note": "replaces the 11:30/17:30 ROOM slot (SY 12/1: switch now)"
@@ -2769,7 +2769,7 @@
    "title": "겨울 빨래",
    "answer": "2",
    "dir": "rooms/loop-106",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-04T08:30:00Z",
    "manual_browser": true,
    "note": "replaces the 11:30/17:30 ROOM slot (SY 12/1: switch now)"
