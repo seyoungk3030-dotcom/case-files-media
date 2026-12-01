@@ -1,0 +1,80 @@
+{
+ "unique_answer": "2860",
+ "codes_checked": 10000,
+ "boards": {
+  "A": {
+   "test": "stop",
+   "eggs": [
+    [
+     7,
+     "moving"
+    ],
+    [
+     2,
+     "still"
+    ],
+    [
+     5,
+     "moving"
+    ]
+   ],
+   "boiled": 2
+  },
+  "B": {
+   "test": "spin",
+   "eggs": [
+    [
+     4,
+     "stopped"
+    ],
+    [
+     8,
+     "fast"
+    ],
+    [
+     1,
+     "stopped"
+    ]
+   ],
+   "boiled": 8
+  },
+  "C": {
+   "test": "stand",
+   "eggs": [
+    [
+     3,
+     "lying"
+    ],
+    [
+     6,
+     "standing"
+    ],
+    [
+     9,
+     "lying"
+    ]
+   ],
+   "boiled": 6
+  },
+  "D": {
+   "test": "stop",
+   "eggs": [
+    [
+     1,
+     "moving"
+    ],
+    [
+     5,
+     "moving"
+    ],
+    [
+     0,
+     "still"
+    ]
+   ],
+   "boiled": 0
+  }
+ },
+ "trap": "멈췄다 뗐을 때 다시 도는 달걀이 삶은 달걀이다",
+ "why": "날달걀은 속의 액체가 계속 돌아서 멈췄다 놓으면 다시 돌고, 처음엔 출렁여서 빨리 멈춰요. 삶은 달걀은 한 덩어리라 오래·빠르게 돌고 세게 돌리면 일어서요"
+}
