@@ -73,6 +73,10 @@ class Scene:
             else:
                 self.icons[k] = pill(k, 64, (16, 28, 44), (*sh.get('legend_colors', {}).get(k, S.MINT), 245), (34, 10))
         self.brand = pill(f'퇴근 후 사건파일  ·  ROOM {room:03d}', 30, (200, 212, 226), (255, 255, 255, 26))
+        self.day = pill(f'30일 챌린지 DAY {sh["challenge_day"]}/30', 30, (16, 28, 44), (*S.CORAL, 245)) if sh.get('challenge_day') else None
+        vr = sh.get('vote_reveal')           # {"answer": "B", "text": "세 조각 이상", "why": "..."}: today's 14:00 vote, shown at the start
+        self.vote = [text_layer('오늘 2시 투표 정답', 44, S.WHITE, 'Bold'), text_layer(f'{vr["answer"]}  {vr["text"]}', 72, S.MINT, glow=S.MINT),
+                     text_layer(vr['why'], 34, (215, 225, 238), 'Bold')] if vr else None
         n = len(sh['hook'])
         self.hook = [text_layer(l, 70, S.YEL if i == n - 1 else S.WHITE) for i, l in enumerate(sh['hook'])]
         self.head_ans = text_layer('정답 공개', 84, S.MINT, glow=S.MINT)
@@ -126,7 +130,12 @@ class Scene:
     def draw(self, t, phase, pt):
         fr = self.bg_frame(t)
         off = int(t * 22) % H; fr.alpha_composite(self.bok.crop((0, off, W, off + H)))
-        put(fr, self.brand, W / 2, 86)
+        if self.day:
+            gap = 16; x0 = (W - self.brand.width - gap - self.day.width) / 2
+            put(fr, self.brand, x0 + self.brand.width / 2, 86); put(fr, self.day, x0 + self.brand.width + gap + self.day.width / 2, 86)
+        else:
+            put(fr, self.brand, W / 2, 86)
+        if t == 0: t = 2.5                  # frame 0 (the grid cover) shows the settled title and boards, not an empty background
         answer = phase in ('answer', 'cta')
         if answer:
             a = next(s for s in self.segs if s[0] == 'answer')[1]
@@ -149,8 +158,10 @@ class Scene:
                         put(fr, self.badges[key], left + dx, top + dy, sc * ease_out_back((t - self.reveal[j]) / 0.35))
         fr.alpha_composite(self.panel, (40, PANEL_Y))
         cy = PANEL_Y + 235
-        if phase in ('hook', 'rule'):
-            k = ease((t - 0.9) / 0.5)
+        if self.vote and phase == 'hook' and t < 3.0:
+            for i, (lay, y) in enumerate(zip(self.vote, (70, 175, 290))): put(fr, lay, W / 2, PANEL_Y + y, 1, 1 if t < 2.7 else max(0, (3.0 - t) / 0.3))
+        elif phase in ('hook', 'rule'):
+            k = ease((t - 0.9) / 0.5) if not self.vote else ease((t - 3.0) / 0.4)
             for i, lay in enumerate(self.rule): put(fr, lay, W / 2, PANEL_Y + 70 + i * 66, 1, k)
             self.legend_row(fr, t, PANEL_Y + 330, False)
         elif phase == 'count':
