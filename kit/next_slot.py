@@ -2,7 +2,7 @@
 import json, os
 from datetime import datetime, timedelta, timezone
 KIT = os.path.dirname(os.path.abspath(__file__))
-SLOTS = ((2, 30), (8, 30), (11, 30))  # 11:30, 17:30, 20:30 KST
+SLOTS = ((11, 30),)  # 20:30 KST only: from 12/2 the 11:30 and 17:30 slots are 10 s loop reels (SY 2026-12-01)
 END = datetime(2026, 12, 31, 15, 0, tzinfo=timezone.utc)  # end of 2026-12-31 KST
 now = datetime.now(timezone.utc)
 L = json.load(open(f'{KIT}/ledger.json'))
