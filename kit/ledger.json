@@ -1751,7 +1751,7 @@
    "status": "SCHEDULED_IG",
    "post_at": "2026-12-03T11:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-03T11:30:00Z during Meta app restriction; reel only. Do not post via API."
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-03T11:30:00Z during Meta app restriction; reel only. Do not post via API. | Rescheduled 12/1 with updated caption (DAY n/30 + loop answers); reel itself unchanged."
   },
   {
    "room": 150,
@@ -1784,7 +1784,7 @@
    "status": "SCHEDULED_IG",
    "post_at": "2026-12-04T11:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-04T11:30:00Z during Meta app restriction; reel only. Do not post via API."
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-04T11:30:00Z during Meta app restriction; reel only. Do not post via API. | Rescheduled 12/1 with updated caption (DAY n/30 + loop answers); reel itself unchanged."
   },
   {
    "room": 153,
@@ -2056,9 +2056,9 @@
    "mechanic": "stair_carpet_length_rise_plus_run_not_diagonal_3d",
    "answer": "2432",
    "date": "2026.12.13",
-   "status": "SCHEDULED_IG",
+   "status": "QUEUED",
    "post_at": "2026-12-13T02:30:00Z",
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-13T02:30:00Z during Meta app restriction; reel only. Do not post via API.",
+   "note": "Unscheduled 12/1 to free IG cap (~42) for loop-002/003/test-002; slot is an 11:30/17:30 loop slot under the 12/1 rule",
    "manual_browser": true
   },
   {
@@ -2067,10 +2067,10 @@
    "mechanic": "lazy_susan_far_rim_arrow_front_dish_after_turn_3d",
    "answer": "7613",
    "date": "2026.12.13",
-   "status": "SCHEDULED_IG",
+   "status": "QUEUED",
    "post_at": "2026-12-13T08:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-13T08:30:00Z during Meta app restriction; reel only. Do not post via API."
+   "note": "Unscheduled 12/1 to free IG cap (~42) for loop-002/003/test-002; slot is an 11:30/17:30 loop slot under the 12/1 rule"
   },
   {
    "room": 179,
@@ -2089,10 +2089,10 @@
    "mechanic": "piano_keys_find_do_left_of_two_black_group_pressed_note_3d",
    "answer": "6372",
    "date": "2026.12.14",
-   "status": "SCHEDULED_IG",
+   "status": "QUEUED",
    "post_at": "2026-12-14T02:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-14T02:30:00Z during Meta app restriction; reel only. Do not post via API."
+   "note": "Unscheduled 12/1 to free IG cap (~42) for loop-002/003/test-002; slot is an 11:30/17:30 loop slot under the 12/1 rule"
   },
   {
    "room": 181,
@@ -2623,9 +2623,10 @@
    "answer": 2,
    "dir": "rooms/loop-002",
    "video": "rooms/loop-002/loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-03T05:00:00Z",
-   "solution": "rooms/loop-002/notes/solution.txt"
+   "solution": "rooms/loop-002/notes/solution.txt",
+   "manual_browser": true
   },
   {
    "id": "loop-003",
@@ -2635,9 +2636,10 @@
    "answer": 2,
    "dir": "rooms/loop-003",
    "video": "rooms/loop-003/loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-04T05:00:00Z",
-   "solution": "rooms/loop-003/notes/solution.txt"
+   "solution": "rooms/loop-003/notes/solution.txt",
+   "manual_browser": true
   },
   {
    "id": "loop-004",
@@ -2705,8 +2707,9 @@
    "mechanic": "test2_faucet_stream_narrows_100won_not_magnetic_peeled_tangerine_sinks_chair_arms_in_spins_faster_microwave_water_not_ice",
    "dir": "rooms/test-002",
    "video": "rooms/test-002/test.mp4",
-   "status": "QUEUED",
-   "post_at": "2026-12-05T04:00:00Z"
+   "status": "SCHEDULED_IG",
+   "post_at": "2026-12-05T04:00:00Z",
+   "manual_browser": true
   },
   {
    "id": "loop-101",
