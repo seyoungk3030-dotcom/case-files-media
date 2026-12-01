@@ -1693,10 +1693,10 @@
    "mechanic": "yut_sticks_two_throws_steps_3d",
    "answer": "8157",
    "date": "2026.12.02",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-02T02:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-02T02:30:00Z during Meta app restriction; reel only. Do not post via API."
+   "note": "12/2 slot replaced by loop-101 per SY 12/1; unaired, back to idea pool"
   },
   {
    "room": 145,
@@ -1704,10 +1704,10 @@
    "mechanic": "baduk_capture_group_liberties_3d",
    "answer": "7495",
    "date": "2026.12.02",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-02T08:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-02T08:30:00Z during Meta app restriction; reel only. Do not post via API."
+   "note": "12/2 slot replaced by loop-102 per SY 12/1; unaired, back to idea pool"
   },
   {
    "room": 146,
@@ -1718,7 +1718,7 @@
    "status": "SCHEDULED_IG",
    "post_at": "2026-12-02T11:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-02T11:30:00Z during Meta app restriction; reel only. Do not post via API. 12/1: Instagram schedule swapped to re-rendered reel + new caption (79b6519)."
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-02T11:30:00Z during Meta app restriction; reel only. Do not post via API. 12/1: Instagram schedule swapped to re-rendered reel + new caption (79b6519). | Rescheduled 12/1 with final reel (DAY 1/30) and caption carrying loop answers."
   },
   {
    "room": 147,
@@ -2714,7 +2714,7 @@
    "title": "닫힌 방 선풍기",
    "answer": "2",
    "dir": "rooms/loop-101",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-02T02:30:00Z",
    "manual_browser": true,
    "note": "replaces the 11:30/17:30 ROOM slot (SY 12/1: switch now)"
@@ -2725,7 +2725,7 @@
    "title": "젖은 수건 vs 마른 수건",
    "answer": "2",
    "dir": "rooms/loop-102",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-02T08:30:00Z",
    "manual_browser": true,
    "note": "replaces the 11:30/17:30 ROOM slot (SY 12/1: switch now)"
