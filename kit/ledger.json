@@ -2088,8 +2088,10 @@
    "mechanic": "piano_keys_find_do_left_of_two_black_group_pressed_note_3d",
    "answer": "6372",
    "date": "2026.12.14",
-   "status": "QUEUED",
-   "post_at": "2026-12-14T02:30:00Z"
+   "status": "SCHEDULED_IG",
+   "post_at": "2026-12-14T02:30:00Z",
+   "manual_browser": true,
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-14T02:30:00Z during Meta app restriction; reel only. Do not post via API."
   },
   {
    "room": 181,
@@ -2097,8 +2099,10 @@
    "mechanic": "jar_lid_twist_lefty_loosey_upside_down_bottle_reversed_3d",
    "answer": "3403",
    "date": "2026.12.14",
-   "status": "QUEUED",
-   "post_at": "2026-12-14T08:30:00Z"
+   "status": "SCHEDULED_IG",
+   "post_at": "2026-12-14T08:30:00Z",
+   "manual_browser": true,
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-14T08:30:00Z during Meta app restriction; reel only. Do not post via API."
   },
   {
    "room": 182,
