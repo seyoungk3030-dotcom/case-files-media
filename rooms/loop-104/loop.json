@@ -1,0 +1,20 @@
+{
+ "seed": 104,
+ "sprite": "/home/user/case-files-media/rooms/loop-104/.build-3d/charger.png",
+ "sprite_w": 620,
+ "hook": "10명 중 7명이 틀려요",
+ "question": [
+  "폰은 빼고 충전기만",
+  "콘센트에 꽂아두면?"
+ ],
+ "caption": "케이블 끝에 아무것도 없음",
+ "options": [
+  "전기를 안 쓴다",
+  "아주 조금 쓴다",
+  "폰 충전만큼 쓴다"
+ ],
+ "answer": 2,
+ "cta": "번호만 댓글로!",
+ "sub": "정답은 오늘 밤 ROOM에서",
+ "share": "자취하는 친구한테 보내기"
+}

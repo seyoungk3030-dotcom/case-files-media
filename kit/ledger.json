@@ -2729,6 +2729,50 @@
    "post_at": "2026-12-02T08:30:00Z",
    "manual_browser": true,
    "note": "replaces the 11:30/17:30 ROOM slot (SY 12/1: switch now)"
+  },
+  {
+   "id": "loop-103",
+   "kind": "loop",
+   "title": "배터리 0% 폰과 100% 폰 무게",
+   "answer": "3",
+   "dir": "rooms/loop-103",
+   "status": "QUEUED",
+   "post_at": "2026-12-03T02:30:00Z",
+   "manual_browser": true,
+   "note": "replaces the 11:30/17:30 ROOM slot (SY 12/1: switch now)"
+  },
+  {
+   "id": "loop-104",
+   "kind": "loop",
+   "title": "충전기만 꽂아두면",
+   "answer": "2",
+   "dir": "rooms/loop-104",
+   "status": "QUEUED",
+   "post_at": "2026-12-03T08:30:00Z",
+   "manual_browser": true,
+   "note": "replaces the 11:30/17:30 ROOM slot (SY 12/1: switch now)"
+  },
+  {
+   "id": "loop-105",
+   "kind": "loop",
+   "title": "포일 반짝이는 면",
+   "answer": "3",
+   "dir": "rooms/loop-105",
+   "status": "QUEUED",
+   "post_at": "2026-12-04T02:30:00Z",
+   "manual_browser": true,
+   "note": "replaces the 11:30/17:30 ROOM slot (SY 12/1: switch now)"
+  },
+  {
+   "id": "loop-106",
+   "kind": "loop",
+   "title": "겨울 빨래",
+   "answer": "2",
+   "dir": "rooms/loop-106",
+   "status": "QUEUED",
+   "post_at": "2026-12-04T08:30:00Z",
+   "manual_browser": true,
+   "note": "replaces the 11:30/17:30 ROOM slot (SY 12/1: switch now)"
   }
  ]
 }

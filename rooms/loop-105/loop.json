@@ -1,0 +1,20 @@
+{
+ "seed": 105,
+ "sprite": "/home/user/case-files-media/rooms/loop-105/.build-3d/foil.png",
+ "sprite_w": 900,
+ "hook": "엄마도 헷갈리는 문제",
+ "question": [
+  "고구마를 포일로 쌀 때",
+  "반짝이는 면은 어디로?"
+ ],
+ "caption": "왼쪽 반짝이는 면 · 오른쪽 무광 면",
+ "options": [
+  "반짝이는 면이 안쪽",
+  "무광 면이 안쪽",
+  "상관없다"
+ ],
+ "answer": 3,
+ "cta": "번호만 댓글로!",
+ "sub": "정답은 오늘 밤 ROOM에서",
+ "share": "가족 단톡방에 보내서 물어보기"
+}
