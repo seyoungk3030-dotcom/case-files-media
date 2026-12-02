@@ -1794,10 +1794,10 @@
    "mechanic": "ants_on_stick_bounce_red_ant_fall_time_3d",
    "answer": "7395",
    "date": "2026.12.05",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-05T02:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-05T02:30:00Z during Meta app restriction; reel only. Do not post via API."
+   "note": "slot replaced by loop-107 per SY 12/1 loop rule; unaired, back to idea pool"
   },
   {
    "room": 154,
@@ -1805,10 +1805,10 @@
    "mechanic": "lights_out_3x3_min_presses_3d",
    "answer": "4253",
    "date": "2026.12.05",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-05T08:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-05T08:30:00Z during Meta app restriction; reel only. Do not post via API."
+   "note": "slot replaced by loop-108 per SY 12/1 loop rule; unaired, back to idea pool"
   },
   {
    "room": 155,
@@ -1827,10 +1827,10 @@
    "mechanic": "curling_end_score_closest_stones_3d",
    "answer": "1324",
    "date": "2026.12.06",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-06T02:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-06T02:30:00Z during Meta app restriction; reel only. Do not post via API."
+   "note": "slot replaced by loop-109 per SY 12/1 loop rule; unaired, back to idea pool"
   },
   {
    "room": 157,
@@ -1838,10 +1838,10 @@
    "mechanic": "paper_strip_fold_order_top_number_3d",
    "answer": "5273",
    "date": "2026.12.06",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-06T08:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-06T08:30:00Z during Meta app restriction; reel only. Do not post via API."
+   "note": "slot replaced by loop-110 per SY 12/1 loop rule; unaired, back to idea pool"
   },
   {
    "room": 158,
@@ -1860,10 +1860,10 @@
    "mechanic": "train_turntable_dead_end_siding_lifo_third_out_3d",
    "answer": "9564",
    "date": "2026.12.07",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-07T02:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-07T02:30:00Z during Meta app restriction; reel only. Do not post via API."
+   "note": "slot replaced by loop-111 per SY 12/1 loop rule; unaired, back to idea pool"
   },
   {
    "room": 160,
@@ -1871,10 +1871,10 @@
    "mechanic": "parking_lot_sliding_cars_min_moves_red_exit_3d",
    "answer": "3546",
    "date": "2026.12.07",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-07T08:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-07T08:30:00Z during Meta app restriction; reel only. Do not post via API."
+   "note": "slot replaced by loop-112 per SY 12/1 loop rule; unaired, back to idea pool"
   },
   {
    "room": 161,
@@ -2807,7 +2807,7 @@
    "title": "비 올 때 뛰기",
    "answer": "1",
    "dir": "rooms/loop-107",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-05T02:30:00Z",
    "manual_browser": true,
    "note": "replaces ROOM 153 in this slot (SY 12/1: switch now)"
@@ -2818,7 +2818,7 @@
    "title": "사과 소금물",
    "answer": "2",
    "dir": "rooms/loop-108",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-05T08:30:00Z",
    "manual_browser": true,
    "note": "replaces ROOM 154 in this slot (SY 12/1: switch now)"
@@ -2829,7 +2829,7 @@
    "title": "버터 바른 식빵",
    "answer": "2",
    "dir": "rooms/loop-109",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-06T02:30:00Z",
    "manual_browser": true,
    "note": "replaces ROOM 156 in this slot (SY 12/1: switch now)"
@@ -2840,7 +2840,7 @@
    "title": "선크림 SPF 30 vs 50",
    "answer": "2",
    "dir": "rooms/loop-110",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-06T08:30:00Z",
    "manual_browser": true,
    "note": "replaces ROOM 157 in this slot (SY 12/1: switch now)"
@@ -2851,7 +2851,7 @@
    "title": "핫팩 흔들기",
    "answer": "1",
    "dir": "rooms/loop-111",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-07T02:30:00Z",
    "manual_browser": true,
    "note": "replaces ROOM 159 in this slot (SY 12/1: switch now)"
@@ -2862,7 +2862,7 @@
    "title": "앱 모두 끄기",
    "answer": "2",
    "dir": "rooms/loop-112",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-07T08:30:00Z",
    "manual_browser": true,
    "note": "replaces ROOM 160 in this slot (SY 12/1: switch now)"
