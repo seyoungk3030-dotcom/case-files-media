@@ -1,0 +1,78 @@
+{
+ "seed": 43,
+ "series": "일상 물리 테스트",
+ "no": 3,
+ "promise": "5문제 다 맞히면 상위 1%",
+ "qs": [
+  {
+   "sprite": "/home/user/case-files-media/rooms/test-003/.build-3d/icefinger.png",
+   "q": [
+    "냉동실에서 막 꺼낸 얼음을",
+    "젖은 손가락으로 만지면?"
+   ],
+   "options": [
+    "미끄러진다",
+    "찰싹 달라붙는다",
+    "바로 녹아내린다"
+   ],
+   "answer": 2,
+   "why": "손가락의 물이 순간 얼어 붙어요"
+  },
+  {
+   "sprite": "/home/user/case-files-media/rooms/test-003/.build-3d/shell.png",
+   "q": [
+    "소라 껍데기를 귀에 대면",
+    "들리는 바다 소리는?"
+   ],
+   "options": [
+    "내 피가 흐르는 소리",
+    "안에 남은 파도 소리",
+    "주변 소리가 울리는 것"
+   ],
+   "answer": 3,
+   "why": "껍데기 속에서 주변 소리가 울려요"
+  },
+  {
+   "sprite": "/home/user/case-files-media/rooms/test-003/.build-3d/cloudy.png",
+   "q": [
+    "냉동실 얼음 가운데가",
+    "하얗게 흐린 이유는?"
+   ],
+   "options": [
+    "갇힌 공기 방울",
+    "수돗물 속 먼지",
+    "얼음 속 소금"
+   ],
+   "answer": 1,
+   "why": "마지막에 얼며 공기가 갇혀요"
+  },
+  {
+   "sprite": "/home/user/case-files-media/rooms/test-003/.build-3d/onion.png",
+   "q": [
+    "양파를 냉장고에 차갑게",
+    "두었다가 썰면?"
+   ],
+   "options": [
+    "눈물이 덜 난다",
+    "똑같이 맵다",
+    "더 맵다"
+   ],
+   "answer": 1,
+   "why": "차가우면 매운 기체가 덜 날아올라요"
+  },
+  {
+   "sprite": "/home/user/case-files-media/rooms/test-003/.build-3d/soda.png",
+   "q": [
+    "탄산음료에",
+    "소금을 한 꼬집 넣으면?"
+   ],
+   "options": [
+    "거품이 확 솟는다",
+    "김이 쏙 빠진다",
+    "아무 변화 없다"
+   ],
+   "answer": 1,
+   "why": "소금 알갱이가 거품의 씨앗이 돼요"
+  }
+ ]
+}

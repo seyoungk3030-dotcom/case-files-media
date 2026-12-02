@@ -2866,6 +2866,110 @@
    "post_at": "2026-12-07T08:30:00Z",
    "manual_browser": true,
    "note": "replaces ROOM 160 in this slot (SY 12/1: switch now)"
+  },
+  {
+   "id": "loop-008",
+   "kind": "loop",
+   "title": "비닐봉지에 연필",
+   "mechanic": "plastic_bag_water_pencil_pierced_polymer_seals_no_leak_loop",
+   "answer": 3,
+   "dir": "rooms/loop-008",
+   "video": "rooms/loop-008/loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-09T05:00:00Z",
+   "solution": "rooms/loop-008/notes/solution.txt"
+  },
+  {
+   "id": "loop-009",
+   "kind": "loop",
+   "title": "높은 산에서 라면",
+   "mechanic": "high_altitude_low_pressure_water_boils_cooler_ramen_undercooked_loop",
+   "answer": 2,
+   "dir": "rooms/loop-009",
+   "video": "rooms/loop-009/loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-10T05:00:00Z",
+   "solution": "rooms/loop-009/notes/solution.txt"
+  },
+  {
+   "id": "loop-010",
+   "kind": "loop",
+   "title": "냉동실에 풍선",
+   "mechanic": "inflated_balloon_in_freezer_gas_contracts_shrinks_charles_loop",
+   "answer": 1,
+   "dir": "rooms/loop-010",
+   "video": "rooms/loop-010/loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-11T05:00:00Z",
+   "solution": "rooms/loop-010/notes/solution.txt"
+  },
+  {
+   "id": "loop-011",
+   "kind": "loop",
+   "title": "바나나 옆 과일",
+   "mechanic": "banana_ethylene_gas_ripens_nearby_fruit_faster_loop",
+   "answer": 1,
+   "dir": "rooms/loop-011",
+   "video": "rooms/loop-011/loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-12T05:00:00Z",
+   "solution": "rooms/loop-011/notes/solution.txt"
+  },
+  {
+   "id": "loop-012",
+   "kind": "loop",
+   "title": "파스타 물에 기름",
+   "mechanic": "pasta_water_oil_floats_on_top_does_not_stop_sticking_loop",
+   "answer": 3,
+   "dir": "rooms/loop-012",
+   "video": "rooms/loop-012/loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-13T05:00:00Z",
+   "solution": "rooms/loop-012/notes/solution.txt"
+  },
+  {
+   "id": "loop-013",
+   "kind": "loop",
+   "title": "귤껍질과 풍선",
+   "mechanic": "citrus_peel_limonene_dissolves_balloon_rubber_pops_loop",
+   "answer": 2,
+   "dir": "rooms/loop-013",
+   "video": "rooms/loop-013/loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-14T05:00:00Z",
+   "solution": "rooms/loop-013/notes/solution.txt"
+  },
+  {
+   "id": "loop-014",
+   "kind": "loop",
+   "title": "하얗게 굳은 꿀",
+   "mechanic": "honey_crystallizes_white_glucose_not_spoiled_loop",
+   "answer": 1,
+   "dir": "rooms/loop-014",
+   "video": "rooms/loop-014/loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-15T05:00:00Z",
+   "solution": "rooms/loop-014/notes/solution.txt"
+  },
+  {
+   "id": "test-003",
+   "kind": "test",
+   "title": "일상 물리 테스트 3탄",
+   "mechanic": "test3_wet_finger_sticks_to_freezer_ice_shell_sea_sound_is_ambient_resonance_cloudy_ice_core_air_chilled_onion_less_tears_salt_in_soda_nucleation_fizz",
+   "dir": "rooms/test-003",
+   "video": "rooms/test-003/test.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-09T04:00:00Z"
+  },
+  {
+   "id": "test-004",
+   "kind": "test",
+   "title": "일상 물리 테스트 4탄",
+   "mechanic": "test4_horizon_moon_same_size_illusion_chip_bag_nitrogen_mosquito_prefers_dark_clothes_salt_water_raw_egg_floats_dry_ice_fog_sinks",
+   "dir": "rooms/test-004",
+   "video": "rooms/test-004/test.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-12T04:00:00Z"
   }
  ]
 }

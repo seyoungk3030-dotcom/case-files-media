@@ -1,0 +1,78 @@
+{
+ "seed": 44,
+ "series": "일상 물리 테스트",
+ "no": 4,
+ "promise": "5문제 다 맞히면 상위 1%",
+ "qs": [
+  {
+   "sprite": "/home/user/case-files-media/rooms/test-004/.build-3d/moon.png",
+   "q": [
+    "지평선 근처 보름달이",
+    "더 커 보이는 이유는?"
+   ],
+   "options": [
+    "눈의 착시",
+    "실제로 더 가까워서",
+    "공기가 확대해서"
+   ],
+   "answer": 1,
+   "why": "크기는 같아요, 뇌가 크게 느껴요"
+  },
+  {
+   "sprite": "/home/user/case-files-media/rooms/test-004/.build-3d/chips.png",
+   "q": [
+    "과자 봉지를",
+    "빵빵하게 채운 기체는?"
+   ],
+   "options": [
+    "그냥 공기",
+    "산소",
+    "질소"
+   ],
+   "answer": 3,
+   "why": "과자가 눅눅·산패되지 않게 질소를 넣어요"
+  },
+  {
+   "sprite": "/home/user/case-files-media/rooms/test-004/.build-3d/mosquito.png",
+   "q": [
+    "모기가 더 많이",
+    "달려드는 옷은?"
+   ],
+   "options": [
+    "검은 옷",
+    "흰 옷",
+    "상관없다"
+   ],
+   "answer": 1,
+   "why": "모기는 어두운 색을 더 잘 찾아요"
+  },
+  {
+   "sprite": "/home/user/case-files-media/rooms/test-004/.build-3d/eggsalt.png",
+   "q": [
+    "가라앉은 날달걀 컵에",
+    "소금을 듬뿍 녹이면?"
+   ],
+   "options": [
+    "계속 가라앉아 있다",
+    "껍데기가 녹는다",
+    "떠오른다"
+   ],
+   "answer": 3,
+   "why": "소금물이 달걀보다 무거워져 떠올라요"
+  },
+  {
+   "sprite": "/home/user/case-files-media/rooms/test-004/.build-3d/dryice.png",
+   "q": [
+    "드라이아이스에서 나온",
+    "하얀 연기는 어디로?"
+   ],
+   "options": [
+    "위로 올라간다",
+    "아래로 깔린다",
+    "제자리에 머문다"
+   ],
+   "answer": 2,
+   "why": "차갑고 무거운 기체라 아래로 흘러요"
+  }
+ ]
+}

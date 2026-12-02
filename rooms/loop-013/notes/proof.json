@@ -1,0 +1,12 @@
+{
+ "answer": 2,
+ "answer_text": "펑 터진다",
+ "options": [
+  "아무 일 없다",
+  "펑 터진다",
+  "쪼그라든다"
+ ],
+ "why": "귤껍질 즙에 든 리모넨이 풍선 고무를 녹여요. 팽팽한 고무가 약해진 곳이 버티지 못해 펑 터져요.",
+ "short": "껍질 속 리모넨이 고무를 녹여요",
+ "sprite_cmd": "python3 source/scene3d.py citrus"
+}

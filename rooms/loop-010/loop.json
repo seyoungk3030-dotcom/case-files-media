@@ -1,0 +1,21 @@
+{
+ "seed": 40,
+ "sprite": "/home/user/case-files-media/rooms/loop-010/.build-3d/freezer.png",
+ "sprite_w": 760,
+ "hook": "상위 1%만 맞히는 문제",
+ "question": [
+  "빵빵하게 분 풍선을",
+  "냉동실에 넣어두면?"
+ ],
+ "caption": "묶은 풍선 그대로 1시간",
+ "options": [
+  "쪼그라든다",
+  "펑 터진다",
+  "그대로다"
+ ],
+ "answer": 1,
+ "cta": "번호만 댓글로!",
+ "sub": "정답은 오늘 밤 ROOM에서",
+ "brand": "퇴근 후 사건파일",
+ "share": "틀릴 것 같은 친구한테 보내기"
+}

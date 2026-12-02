@@ -1,0 +1,21 @@
+{
+ "seed": 41,
+ "sprite": "/home/user/case-files-media/rooms/loop-011/.build-3d/banana.png",
+ "sprite_w": 760,
+ "hook": "10명 중 8명이 모르는 사실",
+ "question": [
+  "덜 익은 토마토를",
+  "바나나 옆에 두면?"
+ ],
+ "caption": "같은 그릇에 이틀",
+ "options": [
+  "더 빨리 익는다",
+  "더 늦게 익는다",
+  "상관없다"
+ ],
+ "answer": 1,
+ "cta": "번호만 댓글로!",
+ "sub": "정답은 오늘 밤 ROOM에서",
+ "brand": "퇴근 후 사건파일",
+ "share": "틀릴 것 같은 친구한테 보내기"
+}

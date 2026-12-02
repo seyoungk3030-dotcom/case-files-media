@@ -1,0 +1,12 @@
+{
+ "answer": 2,
+ "answer_text": "덜 익는다",
+ "options": [
+  "더 잘 익는다",
+  "덜 익는다",
+  "똑같다"
+ ],
+ "why": "높은 곳은 기압이 낮아서 물이 100도보다 낮은 온도에서 끓어요. 끓어도 물이 덜 뜨거워서 면이 덜 익어요.",
+ "short": "기압이 낮아 물이 덜 뜨겁게 끓어요",
+ "sprite_cmd": "python3 source/scene3d.py mountain"
+}

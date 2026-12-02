@@ -1,0 +1,12 @@
+{
+ "answer": 1,
+ "answer_text": "쪼그라든다",
+ "options": [
+  "쪼그라든다",
+  "펑 터진다",
+  "그대로다"
+ ],
+ "why": "공기는 차가워지면 부피가 줄어들어요. 그래서 풍선이 쪼그라들고, 꺼내서 따뜻해지면 다시 부풀어요.",
+ "short": "차가워진 공기는 부피가 줄어요",
+ "sprite_cmd": "python3 source/scene3d.py freezer"
+}
