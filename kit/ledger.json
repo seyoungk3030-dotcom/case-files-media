@@ -2497,6 +2497,15 @@
    "date": "2026.12.29",
    "status": "QUEUED",
    "post_at": "2026-12-29T11:30:00Z"
+  },
+  {
+   "room": 225,
+   "title": "실 전화기",
+   "mechanic": "cup_string_phone_only_taut_unpinched_strings_carry_sound_3d",
+   "answer": "4576",
+   "date": "2026.12.30",
+   "status": "QUEUED",
+   "post_at": "2026-12-30T11:30:00Z"
   }
  ],
  "extra": [
