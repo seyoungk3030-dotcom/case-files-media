@@ -2669,9 +2669,10 @@
    "answer": 2,
    "dir": "rooms/loop-004",
    "video": "rooms/loop-004/loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-05T05:00:00Z",
-   "solution": "rooms/loop-004/notes/solution.txt"
+   "solution": "rooms/loop-004/notes/solution.txt",
+   "manual_browser": true
   },
   {
    "id": "loop-005",
@@ -2681,9 +2682,10 @@
    "answer": 1,
    "dir": "rooms/loop-005",
    "video": "rooms/loop-005/loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-06T05:00:00Z",
-   "solution": "rooms/loop-005/notes/solution.txt"
+   "solution": "rooms/loop-005/notes/solution.txt",
+   "manual_browser": true
   },
   {
    "id": "loop-006",
@@ -2693,9 +2695,10 @@
    "answer": 2,
    "dir": "rooms/loop-006",
    "video": "rooms/loop-006/loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-07T05:00:00Z",
-   "solution": "rooms/loop-006/notes/solution.txt"
+   "solution": "rooms/loop-006/notes/solution.txt",
+   "manual_browser": true
   },
   {
    "id": "loop-007",
