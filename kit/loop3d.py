@@ -27,7 +27,7 @@ def build(ep):
     cta = text_layer(v.get('cta', '번호만 댓글로!'), 78, S.MINT, glow=S.MINT)
     sub = text_layer(v.get('sub', ''), 44, (215, 225, 238), 'Bold') if v.get('sub') else None
     share = text_layer(v['share'], 40, (255, 214, 140), 'Bold') if v.get('share') else None
-    brand = pill(v.get('brand', '퇴근 후 사건파일'), 30, (200, 212, 226), (16, 28, 44, 200))
+    brand = pill(v.get('brand', '퇴근 후 사건파일 · 상식퀴즈'), 30, (200, 212, 226), (16, 28, 44, 200))
     SY = 450 + spr.height / 2 + 10 + max(0, (600 - spr.height) * 0.6)
     oy0 = SY + spr.height / 2 + (90 if cap else 40) + 60
 
