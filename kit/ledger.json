@@ -1893,10 +1893,10 @@
    "mechanic": "log_pile_pull_one_support_chain_roll_count_3d",
    "answer": "5445",
    "date": "2026.12.08",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-08T02:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-08T02:30:00Z during Meta app restriction; reel only. Do not post via API."
+   "note": "slot replaced by loop-113 per SY 12/1 loop rule; unaired, back to idea pool"
   },
   {
    "room": 163,
@@ -1904,10 +1904,10 @@
    "mechanic": "sock_drawer_blind_draw_worst_case_guarantee_3d",
    "answer": "4957",
    "date": "2026.12.08",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-08T08:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-08T08:30:00Z during Meta app restriction; reel only. Do not post via API."
+   "note": "slot replaced by loop-114 per SY 12/1 loop rule; unaired, back to idea pool"
   },
   {
    "room": 164,
@@ -1918,7 +1918,7 @@
    "status": "SCHEDULED_IG",
    "post_at": "2026-12-08T11:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-08T11:30:00Z during Meta app restriction; reel only. Do not post via API."
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-08T11:30:00Z during Meta app restriction; reel only. Do not post via API. | 12/2 12:20 KST: rescheduled with re-cut reel + caption f0bd15f."
   },
   {
    "room": 165,
@@ -1926,10 +1926,10 @@
    "mechanic": "frying_pan_pancakes_both_sides_min_minutes_3d",
    "answer": "3733",
    "date": "2026.12.09",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-09T02:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-09T02:30:00Z during Meta app restriction; reel only. Do not post via API."
+   "note": "slot replaced by loop-115 per SY 12/1 loop rule; unaired, back to idea pool"
   },
   {
    "room": 166,
@@ -1937,10 +1937,10 @@
    "mechanic": "tree_planting_open_path_vs_closed_loop_count_3d",
    "answer": "5686",
    "date": "2026.12.09",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-09T08:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-09T08:30:00Z during Meta app restriction; reel only. Do not post via API."
+   "note": "slot replaced by loop-116 per SY 12/1 loop rule; unaired, back to idea pool"
   },
   {
    "room": 167,
@@ -2977,7 +2977,7 @@
    "title": "숟가락 탄산",
    "answer": "2",
    "dir": "rooms/loop-113",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-08T02:30:00Z",
    "manual_browser": true,
    "note": "replaces ROOM 162 in this slot (SY 12/1: switch now)"
@@ -2988,7 +2988,7 @@
    "title": "손 씻는 물 온도",
    "answer": "3",
    "dir": "rooms/loop-114",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-08T08:30:00Z",
    "manual_browser": true,
    "note": "replaces ROOM 163 in this slot (SY 12/1: switch now)"
@@ -2999,7 +2999,7 @@
    "title": "차 안 물병",
    "answer": "1",
    "dir": "rooms/loop-115",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-09T02:30:00Z",
    "manual_browser": true,
    "note": "replaces ROOM 165 in this slot (SY 12/1: switch now)"
@@ -3010,7 +3010,7 @@
    "title": "겨울 공회전",
    "answer": "3",
    "dir": "rooms/loop-116",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-09T08:30:00Z",
    "manual_browser": true,
    "note": "replaces ROOM 166 in this slot (SY 12/1: switch now)"
