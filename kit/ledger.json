@@ -1951,7 +1951,7 @@
    "status": "SCHEDULED_IG",
    "post_at": "2026-12-09T11:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-09T11:30:00Z during Meta app restriction; reel only. Do not post via API."
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-09T11:30:00Z during Meta app restriction; reel only. Do not post via API. | 12/2 12:25 KST: rescheduled with re-cut reel 2225b75 + caption 0c7c9fa."
   },
   {
    "room": 168,
