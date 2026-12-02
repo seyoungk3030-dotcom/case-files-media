@@ -1,0 +1,20 @@
+{
+ "seed": 111,
+ "sprite": "/home/user/case-files-media/rooms/loop-111/.build-3d/warmer.png",
+ "sprite_w": 700,
+ "hook": "10명 중 7명이 틀려요",
+ "question": [
+  "붙이는 핫팩을",
+  "막 뜯고 흔들면?"
+ ],
+ "caption": "뜯자마자 좌우로 흔들기",
+ "options": [
+  "더 빨리 뜨거워진다",
+  "아무 차이 없다",
+  "오히려 식는다"
+ ],
+ "answer": 1,
+ "cta": "번호만 댓글로!",
+ "sub": "정답은 오늘 밤 ROOM에서",
+ "share": "추위 타는 친구한테 보내기"
+}

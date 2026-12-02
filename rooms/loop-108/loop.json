@@ -1,0 +1,20 @@
+{
+ "seed": 108,
+ "sprite": "/home/user/case-files-media/rooms/loop-108/.build-3d/apple.png",
+ "sprite_w": 900,
+ "hook": "10명 중 7명이 틀려요",
+ "question": [
+  "깎아둔 사과를",
+  "소금물에 잠깐 담그면?"
+ ],
+ "caption": "왼쪽 그냥 두기 · 오른쪽 소금물",
+ "options": [
+  "더 빨리 갈색이 된다",
+  "갈색이 덜 된다",
+  "아무 차이 없다"
+ ],
+ "answer": 2,
+ "cta": "번호만 댓글로!",
+ "sub": "정답은 오늘 밤 ROOM에서",
+ "share": "엄마한테도 보내서 물어보기"
+}

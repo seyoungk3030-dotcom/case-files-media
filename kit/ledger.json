@@ -2800,6 +2800,72 @@
    "post_at": "2026-12-04T08:30:00Z",
    "manual_browser": true,
    "note": "replaces the 11:30/17:30 ROOM slot (SY 12/1: switch now)"
+  },
+  {
+   "id": "loop-107",
+   "kind": "loop",
+   "title": "비 올 때 뛰기",
+   "answer": "1",
+   "dir": "rooms/loop-107",
+   "status": "QUEUED",
+   "post_at": "2026-12-05T02:30:00Z",
+   "manual_browser": true,
+   "note": "replaces ROOM 153 in this slot (SY 12/1: switch now)"
+  },
+  {
+   "id": "loop-108",
+   "kind": "loop",
+   "title": "사과 소금물",
+   "answer": "2",
+   "dir": "rooms/loop-108",
+   "status": "QUEUED",
+   "post_at": "2026-12-05T08:30:00Z",
+   "manual_browser": true,
+   "note": "replaces ROOM 154 in this slot (SY 12/1: switch now)"
+  },
+  {
+   "id": "loop-109",
+   "kind": "loop",
+   "title": "버터 바른 식빵",
+   "answer": "2",
+   "dir": "rooms/loop-109",
+   "status": "QUEUED",
+   "post_at": "2026-12-06T02:30:00Z",
+   "manual_browser": true,
+   "note": "replaces ROOM 156 in this slot (SY 12/1: switch now)"
+  },
+  {
+   "id": "loop-110",
+   "kind": "loop",
+   "title": "선크림 SPF 30 vs 50",
+   "answer": "2",
+   "dir": "rooms/loop-110",
+   "status": "QUEUED",
+   "post_at": "2026-12-06T08:30:00Z",
+   "manual_browser": true,
+   "note": "replaces ROOM 157 in this slot (SY 12/1: switch now)"
+  },
+  {
+   "id": "loop-111",
+   "kind": "loop",
+   "title": "핫팩 흔들기",
+   "answer": "1",
+   "dir": "rooms/loop-111",
+   "status": "QUEUED",
+   "post_at": "2026-12-07T02:30:00Z",
+   "manual_browser": true,
+   "note": "replaces ROOM 159 in this slot (SY 12/1: switch now)"
+  },
+  {
+   "id": "loop-112",
+   "kind": "loop",
+   "title": "앱 모두 끄기",
+   "answer": "2",
+   "dir": "rooms/loop-112",
+   "status": "QUEUED",
+   "post_at": "2026-12-07T08:30:00Z",
+   "manual_browser": true,
+   "note": "replaces ROOM 160 in this slot (SY 12/1: switch now)"
   }
  ]
 }
