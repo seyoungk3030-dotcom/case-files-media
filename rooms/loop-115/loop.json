@@ -1,0 +1,20 @@
+{
+ "seed": 115,
+ "sprite": "/home/user/case-files-media/rooms/loop-115/.build-3d/bottle.png",
+ "sprite_w": 640,
+ "hook": "상위 1%만 맞히는 문제",
+ "question": [
+  "햇빛 드는 차 안에",
+  "둔 투명 물병, 생기는 일은?"
+ ],
+ "caption": "한여름 아니어도, 시트 위에 눕혀둔 물병",
+ "options": [
+  "빛을 모아 시트를 그을린다",
+  "아무 일 없다",
+  "물이 끓어 터진다"
+ ],
+ "answer": 1,
+ "cta": "번호만 댓글로!",
+ "sub": "정답은 오늘 밤 ROOM에서",
+ "share": "차에 물병 두는 친구한테 보내기"
+}

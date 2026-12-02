@@ -1,0 +1,20 @@
+{
+ "seed": 113,
+ "sprite": "/home/user/case-files-media/rooms/loop-113/.build-3d/soda.png",
+ "sprite_w": 420,
+ "hook": "상위 1%만 맞히는 문제",
+ "question": [
+  "김 안 빠지게",
+  "병 입구에 숟가락 꽂으면?"
+ ],
+ "caption": "먹다 남은 탄산음료, 숟가락을 꽂아 냉장고에",
+ "options": [
+  "김이 덜 빠진다",
+  "아무 차이 없다",
+  "김이 더 빨리 빠진다"
+ ],
+ "answer": 2,
+ "cta": "번호만 댓글로!",
+ "sub": "정답은 오늘 밤 ROOM에서",
+ "share": "숟가락 꽂는 친구한테 보내기"
+}

@@ -2970,6 +2970,50 @@
    "video": "rooms/test-004/test.mp4",
    "status": "QUEUED",
    "post_at": "2026-12-12T04:00:00Z"
+  },
+  {
+   "id": "loop-113",
+   "kind": "loop",
+   "title": "숟가락 탄산",
+   "answer": "2",
+   "dir": "rooms/loop-113",
+   "status": "QUEUED",
+   "post_at": "2026-12-08T02:30:00Z",
+   "manual_browser": true,
+   "note": "replaces ROOM 162 in this slot (SY 12/1: switch now)"
+  },
+  {
+   "id": "loop-114",
+   "kind": "loop",
+   "title": "손 씻는 물 온도",
+   "answer": "3",
+   "dir": "rooms/loop-114",
+   "status": "QUEUED",
+   "post_at": "2026-12-08T08:30:00Z",
+   "manual_browser": true,
+   "note": "replaces ROOM 163 in this slot (SY 12/1: switch now)"
+  },
+  {
+   "id": "loop-115",
+   "kind": "loop",
+   "title": "차 안 물병",
+   "answer": "1",
+   "dir": "rooms/loop-115",
+   "status": "QUEUED",
+   "post_at": "2026-12-09T02:30:00Z",
+   "manual_browser": true,
+   "note": "replaces ROOM 165 in this slot (SY 12/1: switch now)"
+  },
+  {
+   "id": "loop-116",
+   "kind": "loop",
+   "title": "겨울 공회전",
+   "answer": "3",
+   "dir": "rooms/loop-116",
+   "status": "QUEUED",
+   "post_at": "2026-12-09T08:30:00Z",
+   "manual_browser": true,
+   "note": "replaces ROOM 166 in this slot (SY 12/1: switch now)"
   }
  ]
 }
