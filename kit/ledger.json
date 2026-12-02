@@ -2506,6 +2506,15 @@
    "date": "2026.12.30",
    "status": "QUEUED",
    "post_at": "2026-12-30T11:30:00Z"
+  },
+  {
+   "room": 226,
+   "title": "굴러가는 종이컵",
+   "mechanic": "paper_cup_rolls_in_circle_around_apex_toward_narrow_bottom_can_straight_3d",
+   "answer": "3672",
+   "date": "2026.12.31",
+   "status": "QUEUED",
+   "post_at": "2026-12-31T11:30:00Z"
   }
  ],
  "extra": [

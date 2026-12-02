@@ -1,0 +1,26 @@
+{
+ "unique_answer": "3672",
+ "codes_checked": 10000,
+ "cone_half_angle_deg": 12.04,
+ "roll_radius": 1.342,
+ "boards": {
+  "A": {
+   "kind": "cup",
+   "reached": 3
+  },
+  "B": {
+   "kind": "can",
+   "reached": 6
+  },
+  "C": {
+   "kind": "cup",
+   "reached": 7
+  },
+  "D": {
+   "kind": "cup",
+   "reached": 2
+  }
+ },
+ "trap": "컵도 똑바로 굴러간다 / 넓은 입구 쪽으로 휜다",
+ "why": "종이컵은 위가 넓고 아래가 좁아서 옆으로 눕히면 바닥 쪽 끝(꼭짓점)을 중심으로 빙글 돌아요. 그래서 좁은 바닥 쪽으로 휘어 굴러가고, 원통인 캔만 똑바로 가요"
+}
