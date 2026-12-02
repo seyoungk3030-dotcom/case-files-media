@@ -72,7 +72,7 @@ class Scene:
                 v = trim(Image.open(f'{B}/icon-{k}.png').convert('RGBA')); self.icons[k] = v.resize((int(v.width * 150 / v.height), 150), Image.LANCZOS)
             else:
                 self.icons[k] = pill(k, 64, (16, 28, 44), (*sh.get('legend_colors', {}).get(k, S.MINT), 245), (34, 10))
-        self.brand = pill(f'퇴근 후 사건파일  ·  ROOM {room:03d}', 30, (200, 212, 226), (255, 255, 255, 26))
+        self.brand = pill(f'퇴근 후 사건파일  ·  상식퀴즈  ·  ROOM {room:03d}', 30, (200, 212, 226), (255, 255, 255, 26))
         self.day = pill(f'30일 챌린지 DAY {sh["challenge_day"]}/30', 30, (16, 28, 44), (*S.CORAL, 245)) if sh.get('challenge_day') else None
         vr = sh.get('vote_reveal')           # {"answer": "B", "text": "세 조각 이상", "why": "..."}: today's 14:00 vote, shown at the start
         self.vote = [text_layer('오늘 2시 투표 정답', 44, S.WHITE, 'Bold'), text_layer(f'{vr["answer"]}  {vr["text"]}', 72, S.MINT, glow=S.MINT),

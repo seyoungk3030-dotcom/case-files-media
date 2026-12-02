@@ -19,7 +19,7 @@ def build(ep):
     bg, bok = background(v.get('seed', 2))
     title = text_layer(f"{v['series']} {v['no']}탄", 76, S.YEL, glow=S.YEL)
     prom = text_layer(v['promise'], 44, S.WHITE, 'Bold')
-    brand = pill(v.get('brand', '퇴근 후 사건파일'), 28, (200, 212, 226), (16, 28, 44, 200))
+    brand = pill(v.get('brand', '퇴근 후 사건파일 · 상식퀴즈'), 28, (200, 212, 226), (16, 28, 44, 200))
     Q = []
     for i, q in enumerate(qs):
         spr = trim(Image.open(q['sprite']).convert('RGBA')); h = 520
