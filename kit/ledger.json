@@ -3038,6 +3038,42 @@
    "post_at": "2026-12-09T08:30:00Z",
    "manual_browser": true,
    "note": "replaces ROOM 166 in this slot (SY 12/1: switch now)"
+  },
+  {
+   "id": "loop-015",
+   "kind": "loop",
+   "title": "얼음물 컵 물방울",
+   "mechanic": "cold_glass_outside_droplets_condensed_air_vapor_not_leak_loop",
+   "answer": 2,
+   "dir": "rooms/loop-015",
+   "video": "rooms/loop-015/loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-16T05:00:00Z",
+   "solution": "rooms/loop-015/notes/solution.txt"
+  },
+  {
+   "id": "loop-016",
+   "kind": "loop",
+   "title": "열쇠로 정전기",
+   "mechanic": "static_shock_touch_doorknob_with_key_spark_at_key_not_fingertip_loop",
+   "answer": 2,
+   "dir": "rooms/loop-016",
+   "video": "rooms/loop-016/loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-17T05:00:00Z",
+   "solution": "rooms/loop-016/notes/solution.txt"
+  },
+  {
+   "id": "loop-017",
+   "kind": "loop",
+   "title": "초록색 감자",
+   "mechanic": "potato_green_skin_sprouts_solanine_toxin_cut_out_loop",
+   "answer": 2,
+   "dir": "rooms/loop-017",
+   "video": "rooms/loop-017/loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-18T05:00:00Z",
+   "solution": "rooms/loop-017/notes/solution.txt"
   }
  ]
 }

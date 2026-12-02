@@ -1,0 +1,14 @@
+{
+ "answer": 2,
+ "answer_text": "독이 생긴 것",
+ "options": [
+  "햇볕에 잘 익은 것",
+  "독이 생긴 것",
+  "더 달아진 것"
+ ],
+ "why": "초록색은 빛을 받아 생긴 엽록소인데, 그 옆에 솔라닌이라는 독도 함께 늘어나요. 초록 부분과 싹은 넉넉히 도려내고, 너무 넓으면 버려요.",
+ "short": "초록 부분과 싹 주변에 독(솔라닌)이 늘어난 것",
+ "sprite_cmd": "python3 rooms/loop-015/source/scene3d.py potato",
+ "title": "초록색 감자",
+ "mechanic": "potato_green_skin_sprouts_solanine_toxin_cut_out_loop"
+}

@@ -1,0 +1,14 @@
+{
+ "answer": 2,
+ "answer_text": "거의 안 따끔하다",
+ "options": [
+  "더 세게 따끔하다",
+  "거의 안 따끔하다",
+  "열쇠가 자석이 된다"
+ ],
+ "why": "모인 전기가 열쇠 끝에서 튀어 나가요. 불꽃은 그대로 생기지만 손가락 피부 한 점이 아니라 열쇠를 쥔 손바닥 전체로 흘러서 거의 안 따끔해요.",
+ "short": "전기가 열쇠 끝으로 튀고 손바닥 전체로 퍼져서",
+ "sprite_cmd": "python3 rooms/loop-015/source/scene3d.py keyspark",
+ "title": "열쇠로 정전기",
+ "mechanic": "static_shock_touch_doorknob_with_key_spark_at_key_not_fingertip_loop"
+}

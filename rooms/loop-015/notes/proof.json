@@ -1,0 +1,14 @@
+{
+ "answer": 2,
+ "answer_text": "공기 속 수증기",
+ "options": [
+  "컵에서 샌 물",
+  "공기 속 수증기",
+  "얼음이 녹아 스며 나온 물"
+ ],
+ "why": "공기 속 수증기가 차가운 컵에 닿아 물방울이 된 거예요. 컵이 새는 게 아니라서 비닐로 감싼 컵 바깥에도 똑같이 맺혀요.",
+ "short": "공기 속 수증기가 차가운 컵에 닿은 것",
+ "sprite_cmd": "python3 rooms/loop-015/source/scene3d.py sweat",
+ "title": "얼음물 컵 물방울",
+ "mechanic": "cold_glass_outside_droplets_condensed_air_vapor_not_leak_loop"
+}

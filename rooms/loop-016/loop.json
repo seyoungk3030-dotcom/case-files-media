@@ -1,0 +1,21 @@
+{
+ "seed": 152,
+ "sprite": "/home/user/case-files-media/rooms/loop-015/.build-3d/keyspark.png",
+ "sprite_w": 760,
+ "hook": "겨울마다 당하는 것",
+ "question": [
+  "정전기 심한 날, 열쇠를 쥐고",
+  "문고리에 먼저 대면?"
+ ],
+ "caption": "맨손 대신 쇠 열쇠 끝으로 톡",
+ "options": [
+  "더 세게 따끔하다",
+  "거의 안 따끔하다",
+  "열쇠가 자석이 된다"
+ ],
+ "answer": 2,
+ "cta": "번호만 댓글로!",
+ "sub": "정답은 오늘 밤 ROOM에서",
+ "brand": "퇴근 후 사건파일",
+ "share": "틀릴 것 같은 친구한테 보내기"
+}
