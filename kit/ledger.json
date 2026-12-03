@@ -3120,6 +3120,16 @@
    "status": "QUEUED",
    "post_at": "2026-12-21T05:00:00Z",
    "solution": "rooms/loop-020/notes/solution.txt"
+  },
+  {
+   "id": "test-006",
+   "kind": "test",
+   "title": "일상 물리 테스트 6탄",
+   "mechanic": "test6_rainbow_opposite_sun_burn_cool_running_water_not_ice_great_wall_not_visible_from_orbit_pencil_graphite_carbon_not_lead_wrinkly_fingers_nerve_vasoconstriction",
+   "dir": "rooms/test-006",
+   "video": "rooms/test-006/test.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-19T04:00:00Z"
   }
  ]
 }

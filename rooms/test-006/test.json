@@ -1,0 +1,78 @@
+{
+ "seed": 46,
+ "series": "일상 물리 테스트",
+ "no": 6,
+ "promise": "5문제 다 맞히면 상위 1%",
+ "qs": [
+  {
+   "sprite": "/home/user/case-files-media/rooms/test-006/.build-3d/rainbow.png",
+   "q": [
+    "비 갠 오후, 무지개는",
+    "어느 쪽 하늘에 뜰까?"
+   ],
+   "options": [
+    "해가 있는 쪽",
+    "머리 바로 위",
+    "해 반대쪽"
+   ],
+   "answer": 3,
+   "why": "빗방울에 꺾인 햇빛이 해 반대쪽으로 돌아와요"
+  },
+  {
+   "sprite": "/home/user/case-files-media/rooms/test-006/.build-3d/burn.png",
+   "q": [
+    "뜨거운 물에 손을 데었다면",
+    "가장 먼저 할 일은?"
+   ],
+   "options": [
+    "얼음을 바로 댄다",
+    "흐르는 찬물에 식힌다",
+    "치약을 바른다"
+   ],
+   "answer": 2,
+   "why": "찬물에 15분쯤 식혀요, 얼음은 피부를 더 다쳐요"
+  },
+  {
+   "sprite": "/home/user/case-files-media/rooms/test-006/.build-3d/wall.png",
+   "q": [
+    "우주 정거장에서",
+    "만리장성이 맨눈으로 보일까?"
+   ],
+   "options": [
+    "맨눈으로는 안 보인다",
+    "또렷하게 보인다",
+    "밤에만 보인다"
+   ],
+   "answer": 1,
+   "why": "폭이 좁고 땅 색과 비슷해 거의 안 보여요"
+  },
+  {
+   "sprite": "/home/user/case-files-media/rooms/test-006/.build-3d/pencil.png",
+   "q": [
+    "연필심은",
+    "무엇으로 만들까?"
+   ],
+   "options": [
+    "납",
+    "철",
+    "흑연(탄소)"
+   ],
+   "answer": 3,
+   "why": "흑연은 다이아몬드와 같은 탄소예요, 납은 없어요"
+  },
+  {
+   "sprite": "/home/user/case-files-media/rooms/test-006/.build-3d/prune.png",
+   "q": [
+    "목욕하면 손가락이",
+    "쭈글쭈글해지는 이유는?"
+   ],
+   "options": [
+    "물을 먹어 불어서",
+    "신경이 혈관을 조여서",
+    "피부가 녹아서"
+   ],
+   "answer": 2,
+   "why": "신경이 혈관을 줄여 주름이 생겨요"
+  }
+ ]
+}
