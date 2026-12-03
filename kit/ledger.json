@@ -3084,6 +3084,42 @@
    "video": "rooms/test-005/test.mp4",
    "status": "QUEUED",
    "post_at": "2026-12-16T04:00:00Z"
+  },
+  {
+   "id": "loop-018",
+   "kind": "loop",
+   "title": "언 고기 해동",
+   "mechanic": "frozen_meat_thaw_sealed_cold_water_beats_room_air_conduction_loop",
+   "answer": 2,
+   "dir": "rooms/loop-018",
+   "video": "rooms/loop-018/loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-19T05:00:00Z",
+   "solution": "rooms/loop-018/notes/solution.txt"
+  },
+  {
+   "id": "loop-019",
+   "kind": "loop",
+   "title": "무딘 칼",
+   "mechanic": "dull_knife_needs_more_force_slips_more_dangerous_than_sharp_loop",
+   "answer": 1,
+   "dir": "rooms/loop-019",
+   "video": "rooms/loop-019/loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-20T05:00:00Z",
+   "solution": "rooms/loop-019/notes/solution.txt"
+  },
+  {
+   "id": "loop-020",
+   "kind": "loop",
+   "title": "리모컨과 카메라",
+   "mechanic": "tv_remote_infrared_led_visible_through_phone_camera_loop",
+   "answer": 3,
+   "dir": "rooms/loop-020",
+   "video": "rooms/loop-020/loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-21T05:00:00Z",
+   "solution": "rooms/loop-020/notes/solution.txt"
   }
  ]
 }

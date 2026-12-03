@@ -1,0 +1,14 @@
+{
+ "answer": 2,
+ "answer_text": "비닐에 밀봉해 찬물에",
+ "options": [
+  "식탁 위 실온에",
+  "비닐에 밀봉해 찬물에",
+  "냉장실에"
+ ],
+ "why": "물은 공기보다 열을 훨씬 잘 전해서 찬물이 실온 공기보다 빨리 녹여요. 차가워서 세균도 덜 자라요. 물은 30분마다 갈아주세요.",
+ "short": "물이 공기보다 열을 잘 전해서 찬물이 더 빨리, 안전하게",
+ "sprite_cmd": "python3 rooms/loop-018/source/scene3d.py thaw",
+ "title": "언 고기 해동",
+ "mechanic": "frozen_meat_thaw_sealed_cold_water_beats_room_air_conduction_loop"
+}

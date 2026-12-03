@@ -1,0 +1,21 @@
+{
+ "seed": 154,
+ "sprite": "/home/user/case-files-media/rooms/loop-018/.build-3d/thaw.png",
+ "sprite_w": 760,
+ "hook": "대부분 틀리게 하는 것",
+ "question": [
+  "꽁꽁 언 고기,",
+  "가장 빨리 안전하게 녹이려면?"
+ ],
+ "caption": "저녁 1시간 전, 급할 때",
+ "options": [
+  "식탁 위 실온에",
+  "비닐에 밀봉해 찬물에",
+  "냉장실에"
+ ],
+ "answer": 2,
+ "cta": "번호만 댓글로!",
+ "sub": "정답은 오늘 밤 ROOM에서",
+ "brand": "퇴근 후 사건파일 · 상식퀴즈",
+ "share": "틀릴 것 같은 친구한테 보내기"
+}

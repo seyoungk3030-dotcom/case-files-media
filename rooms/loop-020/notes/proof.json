@@ -1,0 +1,14 @@
+{
+ "answer": 3,
+ "answer_text": "앞쪽 불빛이 깜빡인다",
+ "options": [
+  "폰 화면이 꺼진다",
+  "아무것도 안 보인다",
+  "앞쪽 불빛이 깜빡인다"
+ ],
+ "why": "리모컨은 눈에 안 보이는 적외선을 쏘는데, 대부분의 폰 카메라는 이 빛을 잡아서 보랏빛으로 깜빡이게 보여줘요. 리모컨 건전지 확인할 때 써보세요.",
+ "short": "눈에 안 보이는 적외선을 카메라는 보랏빛으로 잡아요",
+ "sprite_cmd": "python3 rooms/loop-018/source/scene3d.py remote",
+ "title": "리모컨과 카메라",
+ "mechanic": "tv_remote_infrared_led_visible_through_phone_camera_loop"
+}

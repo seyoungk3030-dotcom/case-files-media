@@ -1,0 +1,21 @@
+{
+ "seed": 156,
+ "sprite": "/home/user/case-files-media/rooms/loop-018/.build-3d/remote.png",
+ "sprite_w": 760,
+ "hook": "99%가 처음 보는 것",
+ "question": [
+  "리모컨을 폰 카메라로 비추고",
+  "버튼을 누르면?"
+ ],
+ "caption": "카메라 화면으로 리모컨 앞쪽을 봐요",
+ "options": [
+  "폰 화면이 꺼진다",
+  "아무것도 안 보인다",
+  "앞쪽 불빛이 깜빡인다"
+ ],
+ "answer": 3,
+ "cta": "번호만 댓글로!",
+ "sub": "정답은 오늘 밤 ROOM에서",
+ "brand": "퇴근 후 사건파일 · 상식퀴즈",
+ "share": "틀릴 것 같은 친구한테 보내기"
+}

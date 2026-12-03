@@ -1,0 +1,14 @@
+{
+ "answer": 1,
+ "answer_text": "무딘 칼",
+ "options": [
+  "무딘 칼",
+  "잘 드는 칼",
+  "똑같다"
+ ],
+ "why": "무딘 칼은 힘을 세게 줘야 해서 껍질 위에서 미끄러지기 쉬워요. 미끄러진 칼에 손을 베이니까 오히려 무딘 칼이 더 위험해요.",
+ "short": "힘을 세게 줘야 해서 미끄러지기 쉬워요",
+ "sprite_cmd": "python3 rooms/loop-018/source/scene3d.py knives",
+ "title": "무딘 칼",
+ "mechanic": "dull_knife_needs_more_force_slips_more_dangerous_than_sharp_loop"
+}
