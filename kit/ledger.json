@@ -3074,6 +3074,16 @@
    "status": "QUEUED",
    "post_at": "2026-12-18T05:00:00Z",
    "solution": "rooms/loop-017/notes/solution.txt"
+  },
+  {
+   "id": "test-005",
+   "kind": "test",
+   "title": "일상 물리 테스트 5탄",
+   "mechanic": "test5_sky_blue_scattering_blanket_slows_ice_melt_plane_window_breather_hole_sun_nearest_star_boiling_bubbles_are_steam",
+   "dir": "rooms/test-005",
+   "video": "rooms/test-005/test.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-16T04:00:00Z"
   }
  ]
 }

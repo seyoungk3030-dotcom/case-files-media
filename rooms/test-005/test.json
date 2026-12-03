@@ -1,0 +1,78 @@
+{
+ "seed": 45,
+ "series": "일상 물리 테스트",
+ "no": 5,
+ "promise": "5문제 다 맞히면 상위 1%",
+ "qs": [
+  {
+   "sprite": "/home/user/case-files-media/rooms/test-005/.build-3d/sky.png",
+   "q": [
+    "맑은 날 하늘이",
+    "파랗게 보이는 이유는?"
+   ],
+   "options": [
+    "바다가 비쳐서",
+    "공기가 파란빛을 흩어서",
+    "우주가 파래서"
+   ],
+   "answer": 2,
+   "why": "공기 알갱이가 파란빛을 사방으로 흩뿌려요"
+  },
+  {
+   "sprite": "/home/user/case-files-media/rooms/test-005/.build-3d/blanket.png",
+   "q": [
+    "얼음에 두꺼운 이불을",
+    "덮어두면?"
+   ],
+   "options": [
+    "더 빨리 녹는다",
+    "똑같다",
+    "더 천천히 녹는다"
+   ],
+   "answer": 3,
+   "why": "이불은 열을 막아요, 바깥 열도 못 들어가요"
+  },
+  {
+   "sprite": "/home/user/case-files-media/rooms/test-005/.build-3d/planewin.png",
+   "q": [
+    "비행기 창문 아래쪽",
+    "작은 구멍의 역할은?"
+   ],
+   "options": [
+    "공기 압력 맞추기",
+    "장식용 무늬",
+    "산소 넣는 곳"
+   ],
+   "answer": 1,
+   "why": "창 사이 압력을 맞추고 김 서림을 막아요"
+  },
+  {
+   "sprite": "/home/user/case-files-media/rooms/test-005/.build-3d/nearstar.png",
+   "q": [
+    "지구에서",
+    "가장 가까운 별은?"
+   ],
+   "options": [
+    "북극성",
+    "태양",
+    "시리우스"
+   ],
+   "answer": 2,
+   "why": "태양도 스스로 빛나는 별이에요"
+  },
+  {
+   "sprite": "/home/user/case-files-media/rooms/test-005/.build-3d/boil.png",
+   "q": [
+    "물이 펄펄 끓을 때",
+    "올라오는 거품의 정체는?"
+   ],
+   "options": [
+    "물속에 있던 공기",
+    "수소 기체",
+    "수증기"
+   ],
+   "answer": 3,
+   "why": "물이 기체로 변한 수증기예요"
+  }
+ ]
+}
