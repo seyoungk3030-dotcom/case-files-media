@@ -1717,10 +1717,11 @@
    "mechanic": "two_balloon_paradox_small_empties_into_big_3d",
    "answer": "4867",
    "date": "2026.12.02",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-02T11:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-02T11:30:00Z during Meta app restriction; reel only. Do not post via API. 12/1: Instagram schedule swapped to re-rendered reel + new caption (79b6519). | Rescheduled 12/1 with final reel (DAY 1/30) and caption carrying loop answers."
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-02T11:30:00Z during Meta app restriction; reel only. Do not post via API. 12/1: Instagram schedule swapped to re-rendered reel + new caption (79b6519). | Rescheduled 12/1 with final reel (DAY 1/30) and caption carrying loop answers.",
+   "reel_url": "https://www.instagram.com/reel/Dgcc6KLTYRJ/"
   },
   {
    "room": 147,
@@ -1750,10 +1751,11 @@
    "mechanic": "street_lamp_shadow_tip_similar_triangles_3d",
    "answer": "3846",
    "date": "2026.12.03",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-03T11:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-03T11:30:00Z during Meta app restriction; reel only. Do not post via API. | Rescheduled 12/1 with updated caption (DAY n/30 + loop answers); | 12/1 16:25 KST: re-cut reel (603dfad, DAY badge) swapped into IG."
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-03T11:30:00Z during Meta app restriction; reel only. Do not post via API. | Rescheduled 12/1 with updated caption (DAY n/30 + loop answers); | 12/1 16:25 KST: re-cut reel (603dfad, DAY badge) swapped into IG.",
+   "reel_url": "https://www.instagram.com/reel/DgfBt8AT4kj/"
   },
   {
    "room": 150,
@@ -2663,10 +2665,11 @@
    "answer": 2,
    "dir": "rooms/loop-002",
    "video": "rooms/loop-002/loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-03T05:00:00Z",
    "solution": "rooms/loop-002/notes/solution.txt",
-   "manual_browser": true
+   "manual_browser": true,
+   "reel_url": "https://www.instagram.com/reel/DgeVBYVT-FU/"
   },
   {
    "id": "loop-003",
@@ -2774,10 +2777,11 @@
    "title": "젖은 수건 vs 마른 수건",
    "answer": "2",
    "dir": "rooms/loop-102",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-02T08:30:00Z",
    "manual_browser": true,
-   "note": "replaces the 11:30/17:30 ROOM slot (SY 12/1: switch now)"
+   "note": "replaces the 11:30/17:30 ROOM slot (SY 12/1: switch now)",
+   "reel_url": "https://www.instagram.com/reel/DgcIU2nTnTC/"
   },
   {
    "id": "loop-103",
@@ -2785,10 +2789,11 @@
    "title": "배터리 0% 폰과 100% 폰 무게",
    "answer": "3",
    "dir": "rooms/loop-103",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-03T02:30:00Z",
    "manual_browser": true,
-   "note": "replaces the 11:30/17:30 ROOM slot (SY 12/1: switch now)"
+   "note": "replaces the 11:30/17:30 ROOM slot (SY 12/1: switch now)",
+   "reel_url": "https://www.instagram.com/reel/DgeD8a_zz9v/"
   },
   {
    "id": "loop-104",
@@ -2796,10 +2801,11 @@
    "title": "충전기만 꽂아두면",
    "answer": "2",
    "dir": "rooms/loop-104",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-03T08:30:00Z",
    "manual_browser": true,
-   "note": "replaces the 11:30/17:30 ROOM slot (SY 12/1: switch now)"
+   "note": "replaces the 11:30/17:30 ROOM slot (SY 12/1: switch now)",
+   "reel_url": "https://www.instagram.com/reel/DgetILXTkap/"
   },
   {
    "id": "loop-105",
@@ -2910,7 +2916,7 @@
    "answer": 2,
    "dir": "rooms/loop-009",
    "video": "rooms/loop-009/loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-10T05:00:00Z",
    "solution": "rooms/loop-009/notes/solution.txt"
   },
@@ -2922,7 +2928,7 @@
    "answer": 1,
    "dir": "rooms/loop-010",
    "video": "rooms/loop-010/loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-11T05:00:00Z",
    "solution": "rooms/loop-010/notes/solution.txt"
   },
@@ -2934,7 +2940,7 @@
    "answer": 1,
    "dir": "rooms/loop-011",
    "video": "rooms/loop-011/loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-12T05:00:00Z",
    "solution": "rooms/loop-011/notes/solution.txt"
   },
@@ -2946,7 +2952,7 @@
    "answer": 3,
    "dir": "rooms/loop-012",
    "video": "rooms/loop-012/loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-13T05:00:00Z",
    "solution": "rooms/loop-012/notes/solution.txt"
   },
@@ -2958,7 +2964,7 @@
    "answer": 2,
    "dir": "rooms/loop-013",
    "video": "rooms/loop-013/loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-14T05:00:00Z",
    "solution": "rooms/loop-013/notes/solution.txt"
   },
@@ -2992,7 +2998,7 @@
    "mechanic": "test4_horizon_moon_same_size_illusion_chip_bag_nitrogen_mosquito_prefers_dark_clothes_salt_water_raw_egg_floats_dry_ice_fog_sinks",
    "dir": "rooms/test-004",
    "video": "rooms/test-004/test.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-12T04:00:00Z"
   },
   {
