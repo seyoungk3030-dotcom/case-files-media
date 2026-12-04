@@ -2679,10 +2679,11 @@
    "answer": 2,
    "dir": "rooms/loop-003",
    "video": "rooms/loop-003/loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-04T05:00:00Z",
    "solution": "rooms/loop-003/notes/solution.txt",
-   "manual_browser": true
+   "manual_browser": true,
+   "reel_url": "https://www.instagram.com/reel/Dgg55qQT9QK/"
   },
   {
    "id": "loop-004",
@@ -2813,10 +2814,11 @@
    "title": "포일 반짝이는 면",
    "answer": "3",
    "dir": "rooms/loop-105",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-04T02:30:00Z",
    "manual_browser": true,
-   "note": "replaces the 11:30/17:30 ROOM slot (SY 12/1: switch now)"
+   "note": "replaces the 11:30/17:30 ROOM slot (SY 12/1: switch now)",
+   "reel_url": "https://www.instagram.com/reel/DggotSszL5g/"
   },
   {
    "id": "loop-106",
