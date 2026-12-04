@@ -3174,6 +3174,16 @@
    "status": "QUEUED",
    "post_at": "2026-12-24T05:00:00Z",
    "solution": "rooms/loop-023/notes/solution.txt"
+  },
+  {
+   "id": "test-007",
+   "kind": "test",
+   "title": "일상 물리 테스트 7탄",
+   "mechanic": "test7_sound_faster_in_water_iron_vs_feather_1kg_same_soap_grabs_oil_and_water_sea_salt_from_rivers_lightning_strikes_same_place_again",
+   "dir": "rooms/test-007",
+   "video": "rooms/test-007/test.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-23T04:00:00Z"
   }
  ]
 }

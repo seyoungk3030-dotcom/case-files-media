@@ -1,0 +1,78 @@
+{
+ "seed": 47,
+ "series": "일상 물리 테스트",
+ "no": 7,
+ "promise": "5문제 다 맞히면 상위 1%",
+ "qs": [
+  {
+   "sprite": "/home/user/case-files-media/rooms/test-007/.build-3d/underwater.png",
+   "q": [
+    "물속에서 들리는 소리는",
+    "공기 중보다?"
+   ],
+   "options": [
+    "더 빨리 전해진다",
+    "더 느리게 전해진다",
+    "아예 안 전해진다"
+   ],
+   "answer": 1,
+   "why": "물속에선 소리가 공기보다 4배쯤 빨라요"
+  },
+  {
+   "sprite": "/home/user/case-files-media/rooms/test-007/.build-3d/scale.png",
+   "q": [
+    "쇠 1kg과 깃털 1kg,",
+    "더 무거운 쪽은?"
+   ],
+   "options": [
+    "쇠",
+    "깃털",
+    "똑같다"
+   ],
+   "answer": 3,
+   "why": "둘 다 1kg이라 무게는 똑같아요"
+  },
+  {
+   "sprite": "/home/user/case-files-media/rooms/test-007/.build-3d/soap.png",
+   "q": [
+    "비누가 기름때를",
+    "지우는 원리는?"
+   ],
+   "options": [
+    "기름을 녹여 없애서",
+    "물·기름을 둘 다 잡아서",
+    "거품이 문질러서"
+   ],
+   "answer": 2,
+   "why": "한쪽은 기름, 한쪽은 물을 잡아 씻겨 나가요"
+  },
+  {
+   "sprite": "/home/user/case-files-media/rooms/test-007/.build-3d/sea.png",
+   "q": [
+    "바닷물이",
+    "짠 이유는?"
+   ],
+   "options": [
+    "강물이 소금기를 날라서",
+    "물고기가 소금을 내뿜어서",
+    "바닥에 소금 광산이 있어서"
+   ],
+   "answer": 1,
+   "why": "강물이 바위의 소금기를 녹여 바다에 쌓여요"
+  },
+  {
+   "sprite": "/home/user/case-files-media/rooms/test-007/.build-3d/lightning.png",
+   "q": [
+    "번개는 같은 곳에",
+    "다시 칠 수 있을까?"
+   ],
+   "options": [
+    "절대 안 친다",
+    "1년 뒤에만 친다",
+    "여러 번 칠 수 있다"
+   ],
+   "answer": 3,
+   "why": "높은 탑은 1년에 수십 번도 맞아요"
+  }
+ ]
+}
