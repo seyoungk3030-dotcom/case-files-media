@@ -3136,6 +3136,42 @@
    "video": "rooms/test-006/test.mp4",
    "status": "QUEUED",
    "post_at": "2026-12-19T04:00:00Z"
+  },
+  {
+   "id": "loop-021",
+   "kind": "loop",
+   "title": "한파 수도꼭지",
+   "mechanic": "tap_trickle_running_water_resists_freezing_pipes_loop",
+   "answer": 1,
+   "dir": "rooms/loop-021",
+   "video": "rooms/loop-021/loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-22T05:00:00Z",
+   "solution": "rooms/loop-021/notes/solution.txt"
+  },
+  {
+   "id": "loop-022",
+   "kind": "loop",
+   "title": "꽉 채운 페트병",
+   "mechanic": "full_pet_bottle_water_expands_9_percent_on_freezing_bulges_bursts_loop",
+   "answer": 3,
+   "dir": "rooms/loop-022",
+   "video": "rooms/loop-022/loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-23T05:00:00Z",
+   "solution": "rooms/loop-022/notes/solution.txt"
+  },
+  {
+   "id": "loop-023",
+   "kind": "loop",
+   "title": "귤과 노란 손",
+   "mechanic": "tangerine_beta_carotene_yellow_palms_harmless_not_liver_loop",
+   "answer": 2,
+   "dir": "rooms/loop-023",
+   "video": "rooms/loop-023/loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-24T05:00:00Z",
+   "solution": "rooms/loop-023/notes/solution.txt"
   }
  ]
 }

@@ -1,0 +1,21 @@
+{
+ "seed": 158,
+ "sprite": "/home/user/case-files-media/rooms/loop-021/.build-3d/petbottle.png",
+ "sprite_w": 720,
+ "hook": "한 번쯤 해본 실수",
+ "question": [
+  "물을 꽉 채운 페트병을",
+  "냉동실에 넣으면?"
+ ],
+ "caption": "뚜껑까지 꽉 닫고 하룻밤",
+ "options": [
+  "얼면서 쪼그라든다",
+  "모양 그대로 언다",
+  "부풀어 터질 수 있다"
+ ],
+ "answer": 3,
+ "cta": "번호만 댓글로!",
+ "sub": "정답은 오늘 밤 ROOM에서",
+ "brand": "퇴근 후 사건파일 · 상식퀴즈",
+ "share": "틀릴 것 같은 친구한테 보내기"
+}

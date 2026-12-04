@@ -1,0 +1,14 @@
+{
+ "answer": 1,
+ "answer_text": "잘 안 언다",
+ "options": [
+  "잘 안 언다",
+  "더 빨리 언다",
+  "상관없다"
+ ],
+ "why": "흐르는 물은 계속 새 물이 들어와서 열을 잃을 틈이 적고, 얼음이 자리 잡기 어려워요. 그래서 한파 때는 수도를 연필심 굵기로 틀어두라고 해요.",
+ "short": "계속 흐르는 물은 얼 틈이 없어서",
+ "sprite_cmd": "python3 rooms/loop-021/source/scene3d.py pipe",
+ "title": "한파 수도꼭지",
+ "mechanic": "tap_trickle_running_water_resists_freezing_pipes_loop"
+}

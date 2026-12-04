@@ -1,0 +1,14 @@
+{
+ "answer": 2,
+ "answer_text": "귤 색소가 쌓인 것",
+ "options": [
+  "간이 나빠진 것",
+  "귤 색소가 쌓인 것",
+  "비타민C가 넘친 것"
+ ],
+ "why": "귤의 노란 색소 베타카로틴이 피부에 쌓여 손바닥이 노래져요. 몸에 해롭지 않고 덜 먹으면 저절로 돌아와요. 눈 흰자까지 노랗다면 병원에 가요.",
+ "short": "귤 색소(베타카로틴)가 피부에 쌓인 것",
+ "sprite_cmd": "python3 rooms/loop-021/source/scene3d.py tangerine",
+ "title": "귤과 노란 손",
+ "mechanic": "tangerine_beta_carotene_yellow_palms_harmless_not_liver_loop"
+}

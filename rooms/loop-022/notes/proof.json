@@ -1,0 +1,14 @@
+{
+ "answer": 3,
+ "answer_text": "부풀어 터질 수 있다",
+ "options": [
+  "얼면서 쪼그라든다",
+  "모양 그대로 언다",
+  "부풀어 터질 수 있다"
+ ],
+ "why": "물은 얼음이 되면 부피가 약 9% 늘어나요. 빈틈이 없으면 병이 부풀다 터질 수 있으니 조금 덜어내고 얼려요.",
+ "short": "물은 얼면 부피가 9% 늘어나서",
+ "sprite_cmd": "python3 rooms/loop-021/source/scene3d.py petbottle",
+ "title": "꽉 채운 페트병",
+ "mechanic": "full_pet_bottle_water_expands_9_percent_on_freezing_bulges_bursts_loop"
+}
