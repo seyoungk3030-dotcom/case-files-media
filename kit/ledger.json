@@ -3184,6 +3184,42 @@
    "video": "rooms/test-007/test.mp4",
    "status": "QUEUED",
    "post_at": "2026-12-23T04:00:00Z"
+  },
+  {
+   "id": "loop-024",
+   "kind": "loop",
+   "title": "눈 오는 날 고요함",
+   "mechanic": "fresh_snow_porous_absorbs_sound_quiet_snowy_day_loop",
+   "answer": 2,
+   "dir": "rooms/loop-024",
+   "video": "rooms/loop-024/loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-25T05:00:00Z",
+   "solution": "rooms/loop-024/notes/solution.txt"
+  },
+  {
+   "id": "loop-025",
+   "kind": "loop",
+   "title": "한파와 폰 배터리",
+   "mechanic": "phone_battery_cold_slow_chemistry_temporary_shutdown_recovers_warm_loop",
+   "answer": 1,
+   "dir": "rooms/loop-025",
+   "video": "rooms/loop-025/loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-26T05:00:00Z",
+   "solution": "rooms/loop-025/notes/solution.txt"
+  },
+  {
+   "id": "loop-026",
+   "kind": "loop",
+   "title": "갈색 달걀 흰 달걀",
+   "mechanic": "egg_shell_color_breed_only_nutrition_same_loop",
+   "answer": 3,
+   "dir": "rooms/loop-026",
+   "video": "rooms/loop-026/loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-27T05:00:00Z",
+   "solution": "rooms/loop-026/notes/solution.txt"
   }
  ]
 }

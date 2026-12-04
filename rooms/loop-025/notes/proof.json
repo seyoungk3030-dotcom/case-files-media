@@ -1,0 +1,14 @@
+{
+ "answer": 1,
+ "answer_text": "추워서 잠깐 힘이 약해진 것",
+ "options": [
+  "추워서 잠깐 힘이 약해진 것",
+  "배터리가 망가진 것",
+  "앱이 많이 돌아서"
+ ],
+ "why": "배터리는 화학 반응으로 전기를 만드는데 추우면 반응이 느려져 힘이 약해져요. 따뜻한 곳에서 데우면 대부분 다시 켜지고 잔량도 돌아와요.",
+ "short": "추우면 배터리 반응이 느려져서, 데우면 돌아와요",
+ "sprite_cmd": "python3 rooms/loop-024/source/scene3d.py coldphone",
+ "title": "한파와 폰 배터리",
+ "mechanic": "phone_battery_cold_slow_chemistry_temporary_shutdown_recovers_warm_loop"
+}

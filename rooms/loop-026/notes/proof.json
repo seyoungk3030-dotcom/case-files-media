@@ -1,0 +1,14 @@
+{
+ "answer": 3,
+ "answer_text": "거의 없다",
+ "options": [
+  "갈색이 더 많다",
+  "흰색이 더 많다",
+  "거의 없다"
+ ],
+ "why": "껍데기 색은 닭의 품종에 따라 정해져요. 같은 먹이를 먹으면 속의 영양은 거의 같아요. 영양은 색보다 신선도와 사료가 좌우해요.",
+ "short": "껍데기 색은 닭 품종 차이일 뿐",
+ "sprite_cmd": "python3 rooms/loop-024/source/scene3d.py eggs",
+ "title": "갈색 달걀 흰 달걀",
+ "mechanic": "egg_shell_color_breed_only_nutrition_same_loop"
+}

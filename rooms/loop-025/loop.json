@@ -1,0 +1,21 @@
+{
+ "seed": 161,
+ "sprite": "/home/user/case-files-media/rooms/loop-024/.build-3d/coldphone.png",
+ "sprite_w": 720,
+ "hook": "겨울마다 놀라는 것",
+ "question": [
+  "배터리 50%였던 폰이",
+  "한파에 갑자기 꺼졌다면?"
+ ],
+ "caption": "영하 12도 출근길",
+ "options": [
+  "추워서 잠깐 힘이 약해진 것",
+  "배터리가 망가진 것",
+  "앱이 많이 돌아서"
+ ],
+ "answer": 1,
+ "cta": "번호만 댓글로!",
+ "sub": "정답은 오늘 밤 ROOM에서",
+ "brand": "퇴근 후 사건파일 · 상식퀴즈",
+ "share": "틀릴 것 같은 친구한테 보내기"
+}

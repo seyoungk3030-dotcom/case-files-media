@@ -1,0 +1,21 @@
+{
+ "seed": 160,
+ "sprite": "/home/user/case-files-media/rooms/loop-024/.build-3d/snowday.png",
+ "sprite_w": 720,
+ "hook": "크리스마스 상식 테스트",
+ "question": [
+  "눈이 펑펑 오는 날,",
+  "동네가 유난히 조용한 이유는?"
+ ],
+ "caption": "함박눈 쌓인 저녁",
+ "options": [
+  "다들 집에 있어서",
+  "눈이 소리를 빨아들여서",
+  "공기가 얼어서"
+ ],
+ "answer": 2,
+ "cta": "번호만 댓글로!",
+ "sub": "정답은 오늘 밤 ROOM에서",
+ "brand": "퇴근 후 사건파일 · 상식퀴즈",
+ "share": "틀릴 것 같은 친구한테 보내기"
+}

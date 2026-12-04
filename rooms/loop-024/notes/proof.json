@@ -1,0 +1,14 @@
+{
+ "answer": 2,
+ "answer_text": "눈이 소리를 빨아들여서",
+ "options": [
+  "다들 집에 있어서",
+  "눈이 소리를 빨아들여서",
+  "공기가 얼어서"
+ ],
+ "why": "쌓인 눈은 눈송이 사이에 빈틈이 많아서 스펀지처럼 소리를 빨아들여요. 그래서 함박눈 온 날은 소리가 멀리 못 가고 조용해져요.",
+ "short": "눈송이 사이 빈틈이 소리를 빨아들여서",
+ "sprite_cmd": "python3 rooms/loop-024/source/scene3d.py snowday",
+ "title": "눈 오는 날 고요함",
+ "mechanic": "fresh_snow_porous_absorbs_sound_quiet_snowy_day_loop"
+}
