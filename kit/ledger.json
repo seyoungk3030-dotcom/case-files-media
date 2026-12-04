@@ -2049,7 +2049,7 @@
    "mechanic": "chocolate_bar_snap_one_piece_count_cells_minus_one_3d",
    "answer": "5783",
    "date": "2026.12.12",
-   "status": "SCHEDULED_IG",
+   "status": "QUEUED",
    "post_at": "2026-12-12T11:30:00Z",
    "manual_browser": true,
    "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-12T11:30:00Z during Meta app restriction; reel only. Do not post via API."
@@ -2082,7 +2082,7 @@
    "mechanic": "price_stickers_successive_percent_not_additive_3d",
    "answer": "6249",
    "date": "2026.12.13",
-   "status": "SCHEDULED_IG",
+   "status": "QUEUED",
    "post_at": "2026-12-13T11:30:00Z",
    "manual_browser": true,
    "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-13T11:30:00Z during Meta app restriction; reel only. Do not post via API."
@@ -2954,7 +2954,7 @@
    "answer": 3,
    "dir": "rooms/loop-012",
    "video": "rooms/loop-012/loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "QUEUED",
    "post_at": "2026-12-13T05:00:00Z",
    "solution": "rooms/loop-012/notes/solution.txt"
   },
