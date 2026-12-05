@@ -1,0 +1,21 @@
+{
+ "seed": 165,
+ "sprite": "/home/user/case-files-media/rooms/loop-027/.build-3d/saltice.png",
+ "sprite_w": 740,
+ "hook": "겨울 길에서 매일 보는 것",
+ "question": [
+  "빙판길에 소금을 뿌리면",
+  "얼음이 녹는 이유는?"
+ ],
+ "caption": "해가 없는 영하 5도 밤에도",
+ "options": [
+  "소금이 열을 내서",
+  "어는 온도가 낮아져서",
+  "얼음이 깨져서"
+ ],
+ "answer": 2,
+ "cta": "번호만 댓글로!",
+ "sub": "정답은 오늘 밤 ROOM에서",
+ "brand": "퇴근 후 사건파일 · 상식퀴즈",
+ "share": "틀릴 것 같은 친구한테 보내기"
+}

@@ -1,0 +1,14 @@
+{
+ "answer": 3,
+ "answer_text": "거의 차이 없다",
+ "options": [
+  "거품이 확 줄어든다",
+  "더 많이 넘친다",
+  "거의 차이 없다"
+ ],
+ "why": "실험해 보니 두드려도 넘치는 양은 거의 같았어요. 정말 효과 있는 건 따기 전에 몇 분 가만히 두는 거예요. 그사이 거품이 위로 올라가 터져요.",
+ "short": "효과 있는 건 기다리기",
+ "sprite_cmd": "python3 rooms/loop-027/source/scene3d.py tapcan",
+ "title": "흔든 캔 두드리기",
+ "mechanic": "shaken_can_tapping_myth_no_effect_waiting_works_loop"
+}

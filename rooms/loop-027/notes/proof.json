@@ -1,0 +1,14 @@
+{
+ "answer": 2,
+ "answer_text": "에어컨 켜고 히터",
+ "options": [
+  "히터만 세게",
+  "에어컨 켜고 히터",
+  "창문 닫고 기다리기"
+ ],
+ "why": "에어컨은 공기 속 습기를 빼줘요. 히터와 같이 켜면 따뜻하고 마른 바람이 유리의 김을 빨리 없애요. 바깥 공기 모드로 두면 더 빨라요.",
+ "short": "에어컨이 습기를 빼줘서",
+ "sprite_cmd": "python3 rooms/loop-027/source/scene3d.py windshield",
+ "title": "차 앞유리 김",
+ "mechanic": "car_windshield_fog_ac_dehumidifies_with_heater_loop"
+}

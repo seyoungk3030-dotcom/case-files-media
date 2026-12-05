@@ -1,0 +1,21 @@
+{
+ "seed": 163,
+ "sprite": "/home/user/case-files-media/rooms/loop-027/.build-3d/windshield.png",
+ "sprite_w": 740,
+ "hook": "겨울 아침마다 겪는 것",
+ "question": [
+  "차 앞유리에 김이 꽉,",
+  "가장 빨리 없애는 법은?"
+ ],
+ "caption": "추운 겨울 아침, 차에 타자마자",
+ "options": [
+  "히터만 세게",
+  "에어컨 켜고 히터",
+  "창문 닫고 기다리기"
+ ],
+ "answer": 2,
+ "cta": "번호만 댓글로!",
+ "sub": "정답은 오늘 밤 ROOM에서",
+ "brand": "퇴근 후 사건파일 · 상식퀴즈",
+ "share": "틀릴 것 같은 친구한테 보내기"
+}

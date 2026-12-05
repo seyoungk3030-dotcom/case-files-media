@@ -3230,6 +3230,54 @@
    "video": "rooms/test-008/test.mp4",
    "status": "QUEUED",
    "post_at": "2026-12-26T04:00:00Z"
+  },
+  {
+   "id": "loop-027",
+   "kind": "loop",
+   "title": "차 앞유리 김",
+   "mechanic": "car_windshield_fog_ac_dehumidifies_with_heater_loop",
+   "answer": 2,
+   "dir": "rooms/loop-027",
+   "video": "rooms/loop-027/loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-28T05:00:00Z",
+   "solution": "rooms/loop-027/notes/solution.txt"
+  },
+  {
+   "id": "loop-028",
+   "kind": "loop",
+   "title": "언 쇠기둥과 혀",
+   "mechanic": "frozen_metal_pole_tongue_saliva_freezes_sticks_loop",
+   "answer": 2,
+   "dir": "rooms/loop-028",
+   "video": "rooms/loop-028/loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-29T05:00:00Z",
+   "solution": "rooms/loop-028/notes/solution.txt"
+  },
+  {
+   "id": "loop-029",
+   "kind": "loop",
+   "title": "빙판길 소금",
+   "mechanic": "road_salt_freezing_point_depression_melts_ice_below_zero_loop",
+   "answer": 2,
+   "dir": "rooms/loop-029",
+   "video": "rooms/loop-029/loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-30T05:00:00Z",
+   "solution": "rooms/loop-029/notes/solution.txt"
+  },
+  {
+   "id": "loop-030",
+   "kind": "loop",
+   "title": "흔든 캔 두드리기",
+   "mechanic": "shaken_can_tapping_myth_no_effect_waiting_works_loop",
+   "answer": 3,
+   "dir": "rooms/loop-030",
+   "video": "rooms/loop-030/loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-31T05:00:00Z",
+   "solution": "rooms/loop-030/notes/solution.txt"
   }
  ]
 }

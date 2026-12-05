@@ -1,0 +1,21 @@
+{
+ "seed": 164,
+ "sprite": "/home/user/case-files-media/rooms/loop-027/.build-3d/pole.png",
+ "sprite_w": 740,
+ "hook": "절대 따라 하면 안 되는 것",
+ "question": [
+  "영하의 쇠기둥에",
+  "젖은 혀를 대면?"
+ ],
+ "caption": "영하 10도, 꽁꽁 언 쇠 난간",
+ "options": [
+  "그냥 차갑다",
+  "혀가 달라붙는다",
+  "쇠가 따뜻해진다"
+ ],
+ "answer": 2,
+ "cta": "번호만 댓글로!",
+ "sub": "정답은 오늘 밤 ROOM에서",
+ "brand": "퇴근 후 사건파일 · 상식퀴즈",
+ "share": "틀릴 것 같은 친구한테 보내기"
+}

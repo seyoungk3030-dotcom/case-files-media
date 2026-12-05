@@ -1,0 +1,14 @@
+{
+ "answer": 2,
+ "answer_text": "혀가 달라붙는다",
+ "options": [
+  "그냥 차갑다",
+  "혀가 달라붙는다",
+  "쇠가 따뜻해진다"
+ ],
+ "why": "쇠는 열을 아주 빨리 빼앗아요. 혀의 침이 순식간에 얼어서 접착제처럼 붙어요. 억지로 떼지 말고 미지근한 물을 부어 녹여야 해요.",
+ "short": "침이 순식간에 얼어서",
+ "sprite_cmd": "python3 rooms/loop-027/source/scene3d.py pole",
+ "title": "언 쇠기둥과 혀",
+ "mechanic": "frozen_metal_pole_tongue_saliva_freezes_sticks_loop"
+}

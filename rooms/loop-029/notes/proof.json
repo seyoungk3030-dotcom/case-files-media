@@ -1,0 +1,14 @@
+{
+ "answer": 2,
+ "answer_text": "어는 온도가 낮아져서",
+ "options": [
+  "소금이 열을 내서",
+  "어는 온도가 낮아져서",
+  "얼음이 깨져서"
+ ],
+ "why": "소금이 녹은 물은 0도보다 훨씬 낮아야 얼어요. 그래서 영하에서도 얼음이 녹아 소금물이 돼요. 아주 추운 날엔 효과가 약해져요.",
+ "short": "물이 어는 온도가 내려가서",
+ "sprite_cmd": "python3 rooms/loop-027/source/scene3d.py saltice",
+ "title": "빙판길 소금",
+ "mechanic": "road_salt_freezing_point_depression_melts_ice_below_zero_loop"
+}
