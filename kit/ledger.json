@@ -3278,6 +3278,16 @@
    "status": "QUEUED",
    "post_at": "2026-12-31T05:00:00Z",
    "solution": "rooms/loop-030/notes/solution.txt"
+  },
+  {
+   "id": "test-009",
+   "kind": "test",
+   "title": "일상 물리 테스트 9탄",
+   "mechanic": "test9_star_twinkle_atmosphere_banana_is_herb_blood_always_red_goldfish_months_memory_penguins_southern_hemisphere",
+   "dir": "rooms/test-009",
+   "video": "rooms/test-009/test.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-30T04:00:00Z"
   }
  ]
 }

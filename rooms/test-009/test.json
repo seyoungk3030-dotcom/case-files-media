@@ -1,0 +1,78 @@
+{
+ "seed": 49,
+ "series": "일상 물리 테스트",
+ "no": 9,
+ "promise": "5문제 다 맞히면 상위 1%",
+ "qs": [
+  {
+   "sprite": "/home/user/case-files-media/rooms/test-009/.build-3d/stars.png",
+   "q": [
+    "밤하늘의 별이",
+    "반짝반짝 깜빡이는 이유는?"
+   ],
+   "options": [
+    "공기가 흔들려서",
+    "별이 깜빡여서",
+    "구름이 지나가서"
+   ],
+   "answer": 1,
+   "why": "지구 대기가 흔들려 별빛이 떨려 보여요"
+  },
+  {
+   "sprite": "/home/user/case-files-media/rooms/test-009/.build-3d/banana.png",
+   "q": [
+    "바나나가 열리는",
+    "바나나 나무의 정체는?"
+   ],
+   "options": [
+    "단단한 나무",
+    "덩굴 식물",
+    "아주 큰 풀"
+   ],
+   "answer": 3,
+   "why": "줄기는 잎이 겹겹이 말린 큰 풀이에요"
+  },
+  {
+   "sprite": "/home/user/case-files-media/rooms/test-009/.build-3d/blood.png",
+   "q": [
+    "파랗게 보이는 손목 혈관,",
+    "그 속 피의 색은?"
+   ],
+   "options": [
+    "파란색",
+    "빨간색",
+    "보라색"
+   ],
+   "answer": 2,
+   "why": "피는 늘 빨개요, 피부 때문에 파래 보일 뿐"
+  },
+  {
+   "sprite": "/home/user/case-files-media/rooms/test-009/.build-3d/goldfish.png",
+   "q": [
+    "금붕어의 기억력은",
+    "정말 3초일까?"
+   ],
+   "options": [
+    "3초가 맞다",
+    "1초도 안 된다",
+    "몇 달도 기억한다"
+   ],
+   "answer": 3,
+   "why": "실험에서 몇 달 전 훈련도 기억했어요"
+  },
+  {
+   "sprite": "/home/user/case-files-media/rooms/test-009/.build-3d/penguin.png",
+   "q": [
+    "펭귄은",
+    "주로 어디에 살까?"
+   ],
+   "options": [
+    "남반구",
+    "북극",
+    "남극과 북극 둘 다"
+   ],
+   "answer": 1,
+   "why": "야생 펭귄은 거의 다 남반구에 살아요"
+  }
+ ]
+}
