@@ -3220,6 +3220,16 @@
    "status": "QUEUED",
    "post_at": "2026-12-27T05:00:00Z",
    "solution": "rooms/loop-026/notes/solution.txt"
+  },
+  {
+   "id": "test-008",
+   "kind": "test",
+   "title": "일상 물리 테스트 8탄",
+   "mechanic": "test8_warm_cola_foams_more_space_candle_spherical_flame_tooth_enamel_hardest_mirror_faint_green_cats_cant_taste_sweet",
+   "dir": "rooms/test-008",
+   "video": "rooms/test-008/test.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-26T04:00:00Z"
   }
  ]
 }

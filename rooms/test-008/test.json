@@ -1,0 +1,78 @@
+{
+ "seed": 48,
+ "series": "일상 물리 테스트",
+ "no": 8,
+ "promise": "5문제 다 맞히면 상위 1%",
+ "qs": [
+  {
+   "sprite": "/home/user/case-files-media/rooms/test-008/.build-3d/cola.png",
+   "q": [
+    "차가운 콜라와 따뜻한 콜라,",
+    "열 때 더 넘치는 쪽은?"
+   ],
+   "options": [
+    "따뜻한 콜라",
+    "차가운 콜라",
+    "똑같다"
+   ],
+   "answer": 1,
+   "why": "따뜻하면 탄산이 덜 녹아 있어 확 빠져나와요"
+  },
+  {
+   "sprite": "/home/user/case-files-media/rooms/test-008/.build-3d/spacecandle.png",
+   "q": [
+    "우주 정거장에서",
+    "촛불을 켜면 불꽃 모양은?"
+   ],
+   "options": [
+    "위로 길쭉하다",
+    "아예 안 켜진다",
+    "둥근 공 모양"
+   ],
+   "answer": 3,
+   "why": "무중력에선 뜨거운 공기가 위로 안 올라가요"
+  },
+  {
+   "sprite": "/home/user/case-files-media/rooms/test-008/.build-3d/tooth.png",
+   "q": [
+    "사람 몸에서",
+    "가장 단단한 곳은?"
+   ],
+   "options": [
+    "치아 겉면",
+    "허벅지뼈",
+    "손톱"
+   ],
+   "answer": 1,
+   "why": "치아 법랑질이 뼈보다 훨씬 단단해요"
+  },
+  {
+   "sprite": "/home/user/case-files-media/rooms/test-008/.build-3d/mirror.png",
+   "q": [
+    "거울을 아주 두껍게 쌓으면",
+    "보이는 거울의 색은?"
+   ],
+   "options": [
+    "은색",
+    "투명",
+    "연한 초록"
+   ],
+   "answer": 3,
+   "why": "거울은 초록빛을 조금 더 반사해요"
+  },
+  {
+   "sprite": "/home/user/case-files-media/rooms/test-008/.build-3d/catcake.png",
+   "q": [
+    "고양이는",
+    "단맛을 느낄까?"
+   ],
+   "options": [
+    "사람보다 잘 느낀다",
+    "거의 못 느낀다",
+    "사람과 똑같다"
+   ],
+   "answer": 2,
+   "why": "고양이는 단맛 감지 유전자가 고장 나 있어요"
+  }
+ ]
+}
