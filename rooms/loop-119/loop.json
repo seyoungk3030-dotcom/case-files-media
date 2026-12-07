@@ -1,0 +1,20 @@
+{
+ "seed": 119,
+ "sprite": "/home/user/case-files-media/rooms/loop-119/.build-3d/rice.png",
+ "sprite_w": 600,
+ "hook": "상위 1%만 맞히는 문제",
+ "question": [
+  "물에 빠진 폰,",
+  "쌀통에 넣어두면?"
+ ],
+ "caption": "전원 끄고 하루 동안 쌀 속에",
+ "options": [
+  "물기를 쫙 빨아들인다",
+  "그냥 두는 것과 비슷하다",
+  "완전히 고쳐진다"
+ ],
+ "answer": 2,
+ "cta": "번호만 댓글로!",
+ "sub": "정답은 오늘 밤 9시 정답 모음에서",
+ "share": "쌀통부터 찾는 친구한테 보내기"
+}

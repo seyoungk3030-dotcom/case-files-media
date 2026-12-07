@@ -1,0 +1,20 @@
+{
+ "seed": 118,
+ "sprite": "/home/user/case-files-media/rooms/loop-118/.build-3d/phone.png",
+ "sprite_w": 600,
+ "hook": "상위 1%만 맞히는 문제",
+ "question": [
+  "폰을 밤새",
+  "충전기에 꽂아두면?"
+ ],
+ "caption": "자는 동안 8시간 내내 충전 중",
+ "options": [
+  "배터리가 터질 수 있다",
+  "100%에서 알아서 멈춘다",
+  "배터리가 2배 빨리 닳는다"
+ ],
+ "answer": 2,
+ "cta": "번호만 댓글로!",
+ "sub": "정답은 오늘 밤 9시 정답 모음에서",
+ "share": "밤새 충전하는 친구한테 보내기"
+}

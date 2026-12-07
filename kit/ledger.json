@@ -3288,6 +3288,50 @@
    "video": "rooms/test-009/test.mp4",
    "status": "QUEUED",
    "post_at": "2026-12-30T04:00:00Z"
+  },
+  {
+   "id": "loop-117",
+   "kind": "loop",
+   "title": "빈 전자레인지",
+   "answer": "2",
+   "dir": "rooms/loop-117",
+   "status": "QUEUED",
+   "post_at": "2026-12-10T02:30:00Z",
+   "manual_browser": true,
+   "note": "replaces ROOM 168 in this slot (SY 12/1: switch now)"
+  },
+  {
+   "id": "loop-118",
+   "kind": "loop",
+   "title": "밤새 충전",
+   "answer": "2",
+   "dir": "rooms/loop-118",
+   "status": "QUEUED",
+   "post_at": "2026-12-10T08:30:00Z",
+   "manual_browser": true,
+   "note": "replaces ROOM 169 in this slot (SY 12/1: switch now)"
+  },
+  {
+   "id": "loop-119",
+   "kind": "loop",
+   "title": "쌀통 속 폰",
+   "answer": "2",
+   "dir": "rooms/loop-119",
+   "status": "QUEUED",
+   "post_at": "2026-12-11T02:30:00Z",
+   "manual_browser": true,
+   "note": "replaces ROOM 171 in this slot (SY 12/1: switch now)"
+  },
+  {
+   "id": "loop-120",
+   "kind": "loop",
+   "title": "커피와 수분",
+   "answer": "2",
+   "dir": "rooms/loop-120",
+   "status": "QUEUED",
+   "post_at": "2026-12-11T08:30:00Z",
+   "manual_browser": true,
+   "note": "replaces ROOM 172 in this slot (SY 12/1: switch now)"
   }
  ]
 }

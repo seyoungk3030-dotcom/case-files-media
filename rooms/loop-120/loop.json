@@ -1,0 +1,20 @@
+{
+ "seed": 120,
+ "sprite": "/home/user/case-files-media/rooms/loop-120/.build-3d/coffee.png",
+ "sprite_w": 680,
+ "hook": "상위 1%만 맞히는 문제",
+ "question": [
+  "커피 한 잔,",
+  "몸의 수분은?"
+ ],
+ "caption": "평소처럼 하루 한두 잔",
+ "options": [
+  "물보다 더 빠져나간다",
+  "물처럼 수분이 채워진다",
+  "수분과 상관없다"
+ ],
+ "answer": 2,
+ "cta": "번호만 댓글로!",
+ "sub": "정답은 오늘 밤 9시 정답 모음에서",
+ "share": "커피는 물 아니라는 친구한테 보내기"
+}
