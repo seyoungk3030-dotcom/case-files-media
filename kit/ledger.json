@@ -2743,10 +2743,11 @@
    "answer": 1,
    "dir": "rooms/loop-007",
    "video": "rooms/loop-007/loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-08T05:00:00Z",
    "solution": "rooms/loop-007/notes/solution.txt",
-   "manual_browser": true
+   "manual_browser": true,
+   "reel_url": "https://www.instagram.com/reel/DgrM_Euz3vd/"
   },
   {
    "id": "loop-000",
@@ -3028,10 +3029,11 @@
    "title": "숟가락 탄산",
    "answer": "2",
    "dir": "rooms/loop-113",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-08T02:30:00Z",
    "manual_browser": true,
-   "note": "replaces ROOM 162 in this slot (SY 12/1: switch now)"
+   "note": "replaces ROOM 162 in this slot (SY 12/1: switch now)",
+   "reel_url": "https://www.instagram.com/reel/Dgq741WTyjr/"
   },
   {
    "id": "loop-114",
@@ -3086,9 +3088,10 @@
    "answer": 2,
    "dir": "rooms/loop-016",
    "video": "rooms/loop-016/loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-17T05:00:00Z",
-   "solution": "rooms/loop-016/notes/solution.txt"
+   "solution": "rooms/loop-016/notes/solution.txt",
+   "manual_browser": true
   },
   {
    "id": "loop-017",
@@ -3098,9 +3101,10 @@
    "answer": 2,
    "dir": "rooms/loop-017",
    "video": "rooms/loop-017/loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-18T05:00:00Z",
-   "solution": "rooms/loop-017/notes/solution.txt"
+   "solution": "rooms/loop-017/notes/solution.txt",
+   "manual_browser": true
   },
   {
    "id": "test-005",
@@ -3155,8 +3159,9 @@
    "mechanic": "test6_rainbow_opposite_sun_burn_cool_running_water_not_ice_great_wall_not_visible_from_orbit_pencil_graphite_carbon_not_lead_wrinkly_fingers_nerve_vasoconstriction",
    "dir": "rooms/test-006",
    "video": "rooms/test-006/test.mp4",
-   "status": "QUEUED",
-   "post_at": "2026-12-19T04:00:00Z"
+   "status": "SCHEDULED_IG",
+   "post_at": "2026-12-19T04:00:00Z",
+   "manual_browser": true
   },
   {
    "id": "loop-021",
