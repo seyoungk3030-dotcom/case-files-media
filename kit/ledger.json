@@ -2204,8 +2204,9 @@
    "mechanic": "rope_around_ball_lift_gap_independent_of_size_3d",
    "answer": "3518",
    "date": "2026.12.17",
-   "status": "QUEUED",
-   "post_at": "2026-12-17T08:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-17T08:30:00Z",
+   "hold_reason": "11:30/17:30 KST are loop slots since 12/2 (SY 12/1); kept from auto-posting"
   },
   {
    "room": 192,
@@ -2222,8 +2223,9 @@
    "mechanic": "produce_drying_water_percent_dry_mass_constant_weight_3d",
    "answer": "5349",
    "date": "2026.12.18",
-   "status": "QUEUED",
-   "post_at": "2026-12-18T02:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-18T02:30:00Z",
+   "hold_reason": "11:30/17:30 KST are loop slots since 12/2 (SY 12/1); kept from auto-posting"
   },
   {
    "room": 194,
@@ -2231,8 +2233,9 @@
    "mechanic": "store_deal_half_price_real_discount_over_items_taken_3d",
    "answer": "3251",
    "date": "2026.12.18",
-   "status": "QUEUED",
-   "post_at": "2026-12-18T08:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-18T08:30:00Z",
+   "hold_reason": "11:30/17:30 KST are loop slots since 12/2 (SY 12/1); kept from auto-posting"
   },
   {
    "room": 195,
@@ -2249,8 +2252,9 @@
    "mechanic": "fuel_economy_kmL_gain_vs_litres_saved_reciprocal_3d",
    "answer": "5251",
    "date": "2026.12.19",
-   "status": "QUEUED",
-   "post_at": "2026-12-19T02:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-19T02:30:00Z",
+   "hold_reason": "11:30/17:30 KST are loop slots since 12/2 (SY 12/1); kept from auto-posting"
   },
   {
    "room": 197,
@@ -2258,8 +2262,9 @@
    "mechanic": "rolling_wheel_point_ground_speed_top_double_contact_zero_3d",
    "answer": "6028",
    "date": "2026.12.19",
-   "status": "QUEUED",
-   "post_at": "2026-12-19T08:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-19T08:30:00Z",
+   "hold_reason": "11:30/17:30 KST are loop slots since 12/2 (SY 12/1); kept from auto-posting"
   },
   {
    "room": 198,
@@ -2276,8 +2281,9 @@
    "mechanic": "ladder_slide_down_wall_top_drop_pythagoras_not_equal_pull_3d",
    "answer": "1214",
    "date": "2026.12.20",
-   "status": "QUEUED",
-   "post_at": "2026-12-20T02:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-20T02:30:00Z",
+   "hold_reason": "11:30/17:30 KST are loop slots since 12/2 (SY 12/1); kept from auto-posting"
   },
   {
    "room": 200,
@@ -2285,8 +2291,9 @@
    "mechanic": "river_hat_overboard_water_frame_catch_time_current_irrelevant_3d",
    "answer": "4734",
    "date": "2026.12.20",
-   "status": "QUEUED",
-   "post_at": "2026-12-20T08:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-20T08:30:00Z",
+   "hold_reason": "11:30/17:30 KST are loop slots since 12/2 (SY 12/1); kept from auto-posting"
   },
   {
    "room": 201,
@@ -2303,8 +2310,9 @@
    "mechanic": "fall_time_sqrt_height_sideways_throw_and_weight_irrelevant_3d",
    "answer": "3142",
    "date": "2026.12.21",
-   "status": "QUEUED",
-   "post_at": "2026-12-21T02:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-21T02:30:00Z",
+   "hold_reason": "11:30/17:30 KST are loop slots since 12/2 (SY 12/1); kept from auto-posting"
   },
   {
    "room": 203,
@@ -2312,8 +2320,9 @@
    "mechanic": "monty_hall_host_opens_goat_switch_doubles_win_rate_3d",
    "answer": "3663",
    "date": "2026.12.21",
-   "status": "QUEUED",
-   "post_at": "2026-12-21T08:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-21T08:30:00Z",
+   "hold_reason": "11:30/17:30 KST are loop slots since 12/2 (SY 12/1); kept from auto-posting"
   },
   {
    "room": 204,
@@ -2330,8 +2339,9 @@
    "mechanic": "bike_chain_front_rear_teeth_ratio_wheel_turns_not_one_to_one_3d",
    "answer": "4215",
    "date": "2026.12.22",
-   "status": "QUEUED",
-   "post_at": "2026-12-22T02:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-22T02:30:00Z",
+   "hold_reason": "11:30/17:30 KST are loop slots since 12/2 (SY 12/1); kept from auto-posting"
   },
   {
    "room": 206,
@@ -2339,8 +2349,9 @@
    "mechanic": "boat_throw_stone_overboard_water_level_drops_archimedes_3d",
    "answer": "3078",
    "date": "2026.12.22",
-   "status": "QUEUED",
-   "post_at": "2026-12-22T08:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-22T08:30:00Z",
+   "hold_reason": "11:30/17:30 KST are loop slots since 12/2 (SY 12/1); kept from auto-posting"
   },
   {
    "room": 207,
@@ -2357,8 +2368,9 @@
    "mechanic": "swing_pendulum_period_sqrt_length_mass_amplitude_irrelevant_3d",
    "answer": "3324",
    "date": "2026.12.23",
-   "status": "QUEUED",
-   "post_at": "2026-12-23T02:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-23T02:30:00Z",
+   "hold_reason": "11:30/17:30 KST are loop slots since 12/2 (SY 12/1); kept from auto-posting"
   },
   {
    "room": 209,
@@ -2366,8 +2378,9 @@
    "mechanic": "car_braking_skid_distance_speed_squared_not_linear_3d",
    "answer": "8124",
    "date": "2026.12.23",
-   "status": "QUEUED",
-   "post_at": "2026-12-23T08:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-23T08:30:00Z",
+   "hold_reason": "11:30/17:30 KST are loop slots since 12/2 (SY 12/1); kept from auto-posting"
   },
   {
    "room": 210,
@@ -2384,8 +2397,9 @@
    "mechanic": "hose_thumb_jet_speed_flow_over_area_continuity_3d",
    "answer": "1468",
    "date": "2026.12.24",
-   "status": "QUEUED",
-   "post_at": "2026-12-24T02:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-24T02:30:00Z",
+   "hold_reason": "11:30/17:30 KST are loop slots since 12/2 (SY 12/1); kept from auto-posting"
   },
   {
    "room": 212,
@@ -2393,8 +2407,9 @@
    "mechanic": "bus_window_rain_slant_relative_velocity_speed_ratio_3d",
    "answer": "3869",
    "date": "2026.12.24",
-   "status": "QUEUED",
-   "post_at": "2026-12-24T08:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-24T08:30:00Z",
+   "hold_reason": "11:30/17:30 KST are loop slots since 12/2 (SY 12/1); kept from auto-posting"
   },
   {
    "room": 213,
@@ -2411,8 +2426,9 @@
    "mechanic": "two_dice_sum_ordered_pairs_red_blue_not_unordered_count_3d",
    "answer": "4263",
    "date": "2026.12.25",
-   "status": "QUEUED",
-   "post_at": "2026-12-25T02:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-25T02:30:00Z",
+   "hold_reason": "11:30/17:30 KST are loop slots since 12/2 (SY 12/1); kept from auto-posting"
   },
   {
    "room": 215,
@@ -2420,8 +2436,9 @@
    "mechanic": "capped_jug_holes_flow_only_if_air_can_enter_neck_or_top_hole_3d",
    "answer": "3052",
    "date": "2026.12.25",
-   "status": "QUEUED",
-   "post_at": "2026-12-25T08:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-25T08:30:00Z",
+   "hold_reason": "11:30/17:30 KST are loop slots since 12/2 (SY 12/1); kept from auto-posting"
   },
   {
    "room": 216,
@@ -2438,8 +2455,9 @@
    "mechanic": "carousel_horse_speed_proportional_to_radius_same_turn_time_3d",
    "answer": "3213",
    "date": "2026.12.26",
-   "status": "QUEUED",
-   "post_at": "2026-12-26T02:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-26T02:30:00Z",
+   "hold_reason": "11:30/17:30 KST are loop slots since 12/2 (SY 12/1); kept from auto-posting"
   },
   {
    "room": 218,
@@ -2447,8 +2465,9 @@
    "mechanic": "stair_climb_stride_sizes_ways_sum_of_lower_steps_fibonacci_3d",
    "answer": "5448",
    "date": "2026.12.26",
-   "status": "QUEUED",
-   "post_at": "2026-12-26T08:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-26T08:30:00Z",
+   "hold_reason": "11:30/17:30 KST are loop slots since 12/2 (SY 12/1); kept from auto-posting"
   },
   {
    "room": 219,
@@ -2465,8 +2484,9 @@
    "mechanic": "power_strip_bulky_plugs_cover_neighbours_overhang_ends_max_count_3d",
    "answer": "2534",
    "date": "2026.12.27",
-   "status": "QUEUED",
-   "post_at": "2026-12-27T02:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-27T02:30:00Z",
+   "hold_reason": "11:30/17:30 KST are loop slots since 12/2 (SY 12/1); kept from auto-posting"
   },
   {
    "room": 221,
@@ -2474,8 +2494,9 @@
    "mechanic": "bookshelf_min_swaps_to_sort_misplaced_minus_cycles_3d",
    "answer": "2354",
    "date": "2026.12.27",
-   "status": "QUEUED",
-   "post_at": "2026-12-27T08:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-27T08:30:00Z",
+   "hold_reason": "11:30/17:30 KST are loop slots since 12/2 (SY 12/1); kept from auto-posting"
   },
   {
    "room": 222,

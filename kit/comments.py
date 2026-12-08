@@ -7,14 +7,16 @@ reply only when a newer guess was added in it after our last reply (a second try
 
 Usage: python3 -I kit/comments.py [--dry-run]
 """
-import json, os, random, re, sys
+import json, os, random, re, sys, time
 
 KIT = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, KIT)
 import publish as p
 
 ROOMS = os.path.join(os.path.dirname(KIT), 'rooms')
-MAX_REPLIES = 30
+# SY 2026-12-08: "자동 답글 너무 막 빨리 하지 말고 천천히" -> few replies per hourly run, minutes apart
+MAX_REPLIES = 3
+GAP_SECONDS = (120, 200)
 
 RIGHT = ['🎉 정답! 사건 해결이에요. 매일 3번 새 사건이 열리니 팔로우하고 다음 방도 도전해 주세요 🔓',
          '🎉 정확해요! 탐정 실력 인정이에요 👏 다음 사건도 놓치지 않게 팔로우해 두세요 🔔',
@@ -91,6 +93,8 @@ def main(dry):
             msg = message(g, ans)
             print(f"ROOM {int(r.group(1)):03d} {'OK ' if g == ans else 'try'} -> {msg}")
             if not dry:
+                if sent:
+                    time.sleep(random.randint(*GAP_SECONDS))
                 p.call(f"/{c['id']}/replies", {'message': msg})
             sent += 1
             if sent >= MAX_REPLIES:
