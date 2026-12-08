@@ -3319,10 +3319,10 @@
    "title": "빈 전자레인지",
    "answer": "2",
    "dir": "rooms/loop-117",
-   "status": "SCHEDULED_IG",
-   "post_at": "2026-12-10T02:30:00Z",
+   "status": "HOLD",
+   "post_at": null,
    "manual_browser": true,
-   "note": "replaces ROOM 168 in this slot (SY 12/1: switch now)"
+   "note": "moved out of 12/10 11:30 for the daily test slot (SY 12/8); reuse in a later 17:30 slot"
   },
   {
    "id": "loop-118",
@@ -3400,6 +3400,18 @@
    "post_at": "2026-12-13T08:30:00Z",
    "manual_browser": true,
    "note": "replaces ROOM 178 in this slot (SY 12/1: switch now) | 12/8 16:15 KST: swapped in by hand (instagram.com 콘텐츠 예약)."
+  },
+  {
+   "id": "grid-001",
+   "kind": "test-slot",
+   "title": "다른 오리 찾기",
+   "answer": "E6",
+   "dir": "rooms/grid-001",
+   "file": "grid.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-10T02:30:00Z",
+   "manual_browser": true,
+   "note": "daily 11:30 test slot (SY 12/8): copy of @kinopistudio0506 find-the-odd-one grid, coordinate answer; replaces loop-117"
   }
  ]
 }

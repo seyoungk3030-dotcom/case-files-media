@@ -1,0 +1,13 @@
+{
+ "seed": 201,
+ "sprite": "/home/user/case-files-media/rooms/grid-001/.build-3d/duck.png",
+ "odd": "/home/user/case-files-media/rooms/grid-001/.build-3d/duck-odd.png",
+ "cols": 6,
+ "rows": 7,
+ "answer": "E6",
+ "hook": "천재만 5초 안에 찾는다",
+ "question": "딱 하나 다른 오리는?",
+ "cta": "좌표만 댓글로! (예: A1)",
+ "sub": "정답은 오늘 밤 9시 정답 모음에서",
+ "share": "못 찾을 것 같은 친구 태그하기"
+}
