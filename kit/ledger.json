@@ -1965,7 +1965,7 @@
    "mechanic": "bookworm_shelf_first_page_right_edge_distance_3d",
    "answer": "2347",
    "date": "2026.12.10",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-10T02:30:00Z",
    "manual_browser": true,
    "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-10T02:30:00Z during Meta app restriction; reel only. Do not post via API."
@@ -1976,7 +1976,7 @@
    "mechanic": "train_tunnel_bridge_pass_time_includes_train_length_3d",
    "answer": "6943",
    "date": "2026.12.10",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-10T08:30:00Z",
    "manual_browser": true,
    "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-10T08:30:00Z during Meta app restriction; reel only. Do not post via API."
@@ -1998,7 +1998,7 @@
    "mechanic": "tic_tac_toe_o_to_move_best_cell_win_before_block_3d",
    "answer": "3791",
    "date": "2026.12.11",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-11T02:30:00Z",
    "manual_browser": true,
    "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-11T02:30:00Z during Meta app restriction; reel only. Do not post via API."
@@ -2009,7 +2009,7 @@
    "mechanic": "glass_fill_height_vs_volume_cone_vee_cylinder_times_3d",
    "answer": "8943",
    "date": "2026.12.11",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-11T08:30:00Z",
    "manual_browser": true,
    "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-11T08:30:00Z during Meta app restriction; reel only. Do not post via API."
@@ -3310,7 +3310,7 @@
    "title": "빈 전자레인지",
    "answer": "2",
    "dir": "rooms/loop-117",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-10T02:30:00Z",
    "manual_browser": true,
    "note": "replaces ROOM 168 in this slot (SY 12/1: switch now)"
@@ -3321,7 +3321,7 @@
    "title": "밤새 충전",
    "answer": "1",
    "dir": "rooms/loop-118",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-10T08:30:00Z",
    "manual_browser": true,
    "note": "replaces ROOM 169 in this slot (SY 12/1: switch now)"
@@ -3332,7 +3332,7 @@
    "title": "쌀통 속 폰",
    "answer": "2",
    "dir": "rooms/loop-119",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-11T02:30:00Z",
    "manual_browser": true,
    "note": "replaces ROOM 171 in this slot (SY 12/1: switch now)"
@@ -3343,7 +3343,7 @@
    "title": "커피와 수분",
    "answer": "3",
    "dir": "rooms/loop-120",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-11T08:30:00Z",
    "manual_browser": true,
    "note": "replaces ROOM 172 in this slot (SY 12/1: switch now)"
