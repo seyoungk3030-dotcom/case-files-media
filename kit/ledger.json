@@ -2053,7 +2053,7 @@
    "mechanic": "chocolate_bar_snap_one_piece_count_cells_minus_one_3d",
    "answer": "5783",
    "date": "2026.12.12",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-12T11:30:00Z",
    "manual_browser": true,
    "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-12T11:30:00Z during Meta app restriction; reel only. Do not post via API."
@@ -2064,7 +2064,7 @@
    "mechanic": "stair_carpet_length_rise_plus_run_not_diagonal_3d",
    "answer": "2432",
    "date": "2026.12.13",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-13T02:30:00Z",
    "note": "Unscheduled 12/1 to free IG cap (~42) for loop-002/003/test-002; slot is an 11:30/17:30 loop slot under the 12/1 rule",
    "manual_browser": true
@@ -2075,7 +2075,7 @@
    "mechanic": "lazy_susan_far_rim_arrow_front_dish_after_turn_3d",
    "answer": "7613",
    "date": "2026.12.13",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-13T08:30:00Z",
    "manual_browser": true,
    "note": "Unscheduled 12/1 to free IG cap (~42) for loop-002/003/test-002; slot is an 11:30/17:30 loop slot under the 12/1 rule"
@@ -2086,7 +2086,7 @@
    "mechanic": "price_stickers_successive_percent_not_additive_3d",
    "answer": "6249",
    "date": "2026.12.13",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-13T11:30:00Z",
    "manual_browser": true,
    "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-13T11:30:00Z during Meta app restriction; reel only. Do not post via API."
@@ -2097,7 +2097,7 @@
    "mechanic": "piano_keys_find_do_left_of_two_black_group_pressed_note_3d",
    "answer": "6372",
    "date": "2026.12.14",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-14T02:30:00Z",
    "manual_browser": true,
    "note": "Unscheduled 12/1 to free IG cap (~42) for loop-002/003/test-002; slot is an 11:30/17:30 loop slot under the 12/1 rule"
@@ -2108,7 +2108,7 @@
    "mechanic": "jar_lid_twist_lefty_loosey_upside_down_bottle_reversed_3d",
    "answer": "3403",
    "date": "2026.12.14",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-14T08:30:00Z",
    "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-14T08:30:00Z during Meta app restriction; reel only. Do not post via API."
   },
@@ -2118,7 +2118,7 @@
    "mechanic": "shoes_left_right_pairs_top_view_mirror_shape_3d",
    "answer": "2310",
    "date": "2026.12.14",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-14T11:30:00Z"
   },
   {
@@ -2969,7 +2969,7 @@
    "answer": 3,
    "dir": "rooms/loop-012",
    "video": "rooms/loop-012/loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-13T05:00:00Z",
    "solution": "rooms/loop-012/notes/solution.txt"
   },
@@ -2981,7 +2981,7 @@
    "answer": 2,
    "dir": "rooms/loop-013",
    "video": "rooms/loop-013/loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-14T05:00:00Z",
    "solution": "rooms/loop-013/notes/solution.txt"
   },
