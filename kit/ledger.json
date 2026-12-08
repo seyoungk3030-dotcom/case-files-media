@@ -1785,10 +1785,11 @@
    "mechanic": "mancala_sow_capture_store_count_3d",
    "answer": "5376",
    "date": "2026.12.04",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-04T11:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-04T11:30:00Z during Meta app restriction; reel only. Do not post via API. | Rescheduled 12/1 with updated caption (DAY n/30 + loop answers); | 12/1 16:25 KST: re-cut reel (603dfad, DAY badge) swapped into IG."
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-04T11:30:00Z during Meta app restriction; reel only. Do not post via API. | Rescheduled 12/1 with updated caption (DAY n/30 + loop answers); | 12/1 16:25 KST: re-cut reel (603dfad, DAY badge) swapped into IG.",
+   "reel_url": "https://www.instagram.com/reel/Dghmf99zD0I/"
   },
   {
    "room": 153,
@@ -1818,10 +1819,11 @@
    "mechanic": "champagne_tower_overflow_full_glasses_3d",
    "answer": "6384",
    "date": "2026.12.05",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-05T11:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-05T11:30:00Z during Meta app restriction; reel only. Do not post via API. | 12/1 16:25 KST: re-cut reel (603dfad, DAY badge) swapped into IG. | 12/2 10:50 KST: rescheduled with re-cut reel + caption 862e9a2 (loop answers)."
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-05T11:30:00Z during Meta app restriction; reel only. Do not post via API. | 12/1 16:25 KST: re-cut reel (603dfad, DAY badge) swapped into IG. | 12/2 10:50 KST: rescheduled with re-cut reel + caption 862e9a2 (loop answers).",
+   "reel_url": "https://www.instagram.com/reel/DgkLVEFTGkL/"
   },
   {
    "room": 156,
@@ -1851,10 +1853,11 @@
    "mechanic": "fuse_two_flames_meet_post_thick_slow_3d",
    "answer": "8476",
    "date": "2026.12.06",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-06T11:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-06T11:30:00Z during Meta app restriction; reel only. Do not post via API. | 12/2 10:50 KST: rescheduled with re-cut reel + caption 862e9a2 (loop answers)."
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-06T11:30:00Z during Meta app restriction; reel only. Do not post via API. | 12/2 10:50 KST: rescheduled with re-cut reel + caption 862e9a2 (loop answers).",
+   "reel_url": "https://www.instagram.com/reel/DgmwBIbzIQm/"
   },
   {
    "room": 159,
@@ -1884,10 +1887,11 @@
    "mechanic": "ladder_lottery_marble_crossbars_bin_3d",
    "answer": "8655",
    "date": "2026.12.07",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-07T11:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-07T11:30:00Z during Meta app restriction; reel only. Do not post via API. | 12/2 10:50 KST: rescheduled with re-cut reel + caption 862e9a2 (loop answers)."
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-07T11:30:00Z during Meta app restriction; reel only. Do not post via API. | 12/2 10:50 KST: rescheduled with re-cut reel + caption 862e9a2 (loop answers).",
+   "reel_url": "https://www.instagram.com/reel/DgpU6MfTDdQ/"
   },
   {
    "room": 162,
@@ -2693,10 +2697,11 @@
    "answer": 2,
    "dir": "rooms/loop-004",
    "video": "rooms/loop-004/loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-05T05:00:00Z",
    "solution": "rooms/loop-004/notes/solution.txt",
-   "manual_browser": true
+   "manual_browser": true,
+   "reel_url": "https://www.instagram.com/reel/Dgjenz1zVeK/"
   },
   {
    "id": "loop-005",
@@ -2706,10 +2711,11 @@
    "answer": 1,
    "dir": "rooms/loop-005",
    "video": "rooms/loop-005/loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-06T05:00:00Z",
    "solution": "rooms/loop-005/notes/solution.txt",
-   "manual_browser": true
+   "manual_browser": true,
+   "reel_url": "https://www.instagram.com/reel/DgmDY88TnIy/"
   },
   {
    "id": "loop-006",
@@ -2719,10 +2725,11 @@
    "answer": 2,
    "dir": "rooms/loop-006",
    "video": "rooms/loop-006/loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-07T05:00:00Z",
    "solution": "rooms/loop-006/notes/solution.txt",
-   "manual_browser": true
+   "manual_browser": true,
+   "reel_url": "https://www.instagram.com/reel/DgooRWgzfy6/"
   },
   {
    "id": "loop-007",
@@ -2756,9 +2763,10 @@
    "mechanic": "test2_faucet_stream_narrows_100won_not_magnetic_peeled_tangerine_sinks_chair_arms_in_spins_faster_microwave_water_not_ice",
    "dir": "rooms/test-002",
    "video": "rooms/test-002/test.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-05T04:00:00Z",
-   "manual_browser": true
+   "manual_browser": true,
+   "reel_url": "https://www.instagram.com/reel/DgjXzHUT9eP/"
   },
   {
    "id": "loop-101",
@@ -2826,10 +2834,11 @@
    "title": "겨울 빨래",
    "answer": "2",
    "dir": "rooms/loop-106",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-04T08:30:00Z",
    "manual_browser": true,
-   "note": "replaces the 11:30/17:30 ROOM slot (SY 12/1: switch now)"
+   "note": "replaces the 11:30/17:30 ROOM slot (SY 12/1: switch now)",
+   "reel_url": "https://www.instagram.com/reel/DghR4yfTvR0/"
   },
   {
    "id": "loop-107",
@@ -2837,10 +2846,11 @@
    "title": "비 올 때 뛰기",
    "answer": "1",
    "dir": "rooms/loop-107",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-05T02:30:00Z",
    "manual_browser": true,
-   "note": "replaces ROOM 153 in this slot (SY 12/1: switch now)"
+   "note": "replaces ROOM 153 in this slot (SY 12/1: switch now)",
+   "reel_url": "https://www.instagram.com/reel/DgjNbTrTOR-/"
   },
   {
    "id": "loop-108",
@@ -2848,10 +2858,11 @@
    "title": "사과 소금물",
    "answer": "2",
    "dir": "rooms/loop-108",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-05T08:30:00Z",
    "manual_browser": true,
-   "note": "replaces ROOM 154 in this slot (SY 12/1: switch now)"
+   "note": "replaces ROOM 154 in this slot (SY 12/1: switch now)",
+   "reel_url": "https://www.instagram.com/reel/Dgj2n59zCnG/"
   },
   {
    "id": "loop-109",
@@ -2859,10 +2870,11 @@
    "title": "버터 바른 식빵",
    "answer": "2",
    "dir": "rooms/loop-109",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-06T02:30:00Z",
    "manual_browser": true,
-   "note": "replaces ROOM 156 in this slot (SY 12/1: switch now)"
+   "note": "replaces ROOM 156 in this slot (SY 12/1: switch now)",
+   "reel_url": "https://www.instagram.com/reel/DglyUymzIdT/"
   },
   {
    "id": "loop-110",
@@ -2870,10 +2882,11 @@
    "title": "선크림 SPF 30 vs 50",
    "answer": "2",
    "dir": "rooms/loop-110",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-06T08:30:00Z",
    "manual_browser": true,
-   "note": "replaces ROOM 157 in this slot (SY 12/1: switch now)"
+   "note": "replaces ROOM 157 in this slot (SY 12/1: switch now)",
+   "reel_url": "https://www.instagram.com/reel/Dgmbg2IzNYH/"
   },
   {
    "id": "loop-111",
@@ -2881,10 +2894,11 @@
    "title": "핫팩 흔들기",
    "answer": "1",
    "dir": "rooms/loop-111",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-07T02:30:00Z",
    "manual_browser": true,
-   "note": "replaces ROOM 159 in this slot (SY 12/1: switch now)"
+   "note": "replaces ROOM 159 in this slot (SY 12/1: switch now)",
+   "reel_url": "https://www.instagram.com/reel/DgoXGWuT-Mc/"
   },
   {
    "id": "loop-112",
@@ -2892,10 +2906,11 @@
    "title": "앱 모두 끄기",
    "answer": "2",
    "dir": "rooms/loop-112",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-07T08:30:00Z",
    "manual_browser": true,
-   "note": "replaces ROOM 160 in this slot (SY 12/1: switch now)"
+   "note": "replaces ROOM 160 in this slot (SY 12/1: switch now)",
+   "reel_url": "https://www.instagram.com/reel/DgpASH6zFTB/"
   },
   {
    "id": "loop-008",
