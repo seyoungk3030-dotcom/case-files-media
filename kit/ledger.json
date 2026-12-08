@@ -2195,7 +2195,7 @@
    "mechanic": "round_trip_average_speed_harmonic_not_mean_3d",
    "answer": "3658",
    "date": "2026.12.17",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-17T02:30:00Z"
   },
   {
