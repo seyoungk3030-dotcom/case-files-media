@@ -3347,6 +3347,50 @@
    "post_at": "2026-12-11T08:30:00Z",
    "manual_browser": true,
    "note": "replaces ROOM 172 in this slot (SY 12/1: switch now)"
+  },
+  {
+   "id": "loop-121",
+   "kind": "loop",
+   "title": "검은 천 흰 천",
+   "answer": "3",
+   "dir": "rooms/loop-121",
+   "status": "QUEUED",
+   "post_at": "2026-12-12T02:30:00Z",
+   "manual_browser": true,
+   "note": "replaces ROOM 174 in this slot (SY 12/1: switch now)"
+  },
+  {
+   "id": "loop-122",
+   "kind": "loop",
+   "title": "엘리베이터 점프",
+   "answer": "2",
+   "dir": "rooms/loop-122",
+   "status": "QUEUED",
+   "post_at": "2026-12-12T08:30:00Z",
+   "manual_browser": true,
+   "note": "replaces ROOM 175 in this slot (SY 12/1: switch now)"
+  },
+  {
+   "id": "loop-123",
+   "kind": "loop",
+   "title": "차 안 헬륨 풍선",
+   "answer": "2",
+   "dir": "rooms/loop-123",
+   "status": "QUEUED",
+   "post_at": "2026-12-13T02:30:00Z",
+   "manual_browser": true,
+   "note": "replaces ROOM 177 in this slot (SY 12/1: switch now)"
+  },
+  {
+   "id": "loop-124",
+   "kind": "loop",
+   "title": "5초 규칙",
+   "answer": "2",
+   "dir": "rooms/loop-124",
+   "status": "QUEUED",
+   "post_at": "2026-12-13T08:30:00Z",
+   "manual_browser": true,
+   "note": "replaces ROOM 178 in this slot (SY 12/1: switch now)"
   }
  ]
 }

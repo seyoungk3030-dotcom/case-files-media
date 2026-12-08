@@ -1,0 +1,20 @@
+{
+ "seed": 124,
+ "sprite": "/home/user/case-files-media/rooms/loop-124/.build-3d/cookie.png",
+ "sprite_w": 640,
+ "hook": "상위 1%만 맞히는 문제",
+ "question": [
+  "바닥에 떨어진 과자,",
+  "5초 안에 주우면?"
+ ],
+ "caption": "깨끗해 보이는 부엌 바닥",
+ "options": [
+  "세균이 안 묻는다",
+  "떨어지자마자 묻는다",
+  "10초부터 묻는다"
+ ],
+ "answer": 2,
+ "cta": "번호만 댓글로!",
+ "sub": "정답은 오늘 밤 9시 정답 모음에서",
+ "share": "5초 규칙 믿는 친구한테 보내기"
+}

@@ -1,0 +1,20 @@
+{
+ "seed": 123,
+ "sprite": "/home/user/case-files-media/rooms/loop-123/.build-3d/car.png",
+ "sprite_w": 680,
+ "hook": "상위 1%만 맞히는 문제",
+ "question": [
+  "차가 출발하는 순간,",
+  "헬륨 풍선은 어디로?"
+ ],
+ "caption": "창문 닫힌 차 안에 떠 있는 풍선",
+ "options": [
+  "뒤로 쏠린다",
+  "앞으로 간다",
+  "그대로 있다"
+ ],
+ "answer": 2,
+ "cta": "번호만 댓글로!",
+ "sub": "정답은 오늘 밤 9시 정답 모음에서",
+ "share": "풍선 들고 차 타는 친구한테 보내기"
+}

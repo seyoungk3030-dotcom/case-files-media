@@ -1,0 +1,20 @@
+{
+ "seed": 122,
+ "sprite": "/home/user/case-files-media/rooms/loop-122/.build-3d/elev.png",
+ "sprite_w": 480,
+ "hook": "상위 1%만 맞히는 문제",
+ "question": [
+  "추락하는 엘리베이터,",
+  "바닥 직전에 점프하면?"
+ ],
+ "caption": "딱 맞춰 뛰었다고 쳐도",
+ "options": [
+  "살 수 있다",
+  "거의 소용없다",
+  "더 크게 다친다"
+ ],
+ "answer": 2,
+ "cta": "번호만 댓글로!",
+ "sub": "정답은 오늘 밤 9시 정답 모음에서",
+ "share": "점프하면 산다는 친구한테 보내기"
+}
