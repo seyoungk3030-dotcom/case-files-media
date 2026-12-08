@@ -2127,7 +2127,7 @@
    "mechanic": "door_hinges_visible_pull_vs_handle_style_trap_3d",
    "answer": "2403",
    "date": "2026.12.15",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-15T02:30:00Z"
   },
   {
@@ -2136,7 +2136,7 @@
    "mechanic": "book_torn_sheets_two_pages_per_leaf_count_sheets_3d",
    "answer": "4321",
    "date": "2026.12.15",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-15T08:30:00Z"
   },
   {
@@ -2145,7 +2145,7 @@
    "mechanic": "elevator_missing_floor_buttons_no_zero_real_floors_climbed_3d",
    "answer": "4526",
    "date": "2026.12.15",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-15T11:30:00Z"
   },
   {
@@ -2168,7 +2168,7 @@
    "mechanic": "full_body_mirror_half_height_distance_irrelevant_3d",
    "answer": "2434",
    "date": "2026.12.16",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-16T02:30:00Z"
   },
   {
@@ -2177,7 +2177,7 @@
    "mechanic": "toilet_roll_days_left_area_not_diameter_3d",
    "answer": "3564",
    "date": "2026.12.16",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-16T08:30:00Z"
   },
   {
@@ -2186,7 +2186,7 @@
    "mechanic": "heated_ring_hole_grows_balls_pass_3d",
    "answer": "3124",
    "date": "2026.12.16",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-16T11:30:00Z"
   },
   {
@@ -2993,7 +2993,7 @@
    "answer": 1,
    "dir": "rooms/loop-014",
    "video": "rooms/loop-014/loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-15T05:00:00Z",
    "solution": "rooms/loop-014/notes/solution.txt"
   },
@@ -3070,7 +3070,7 @@
    "answer": 2,
    "dir": "rooms/loop-015",
    "video": "rooms/loop-015/loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-16T05:00:00Z",
    "solution": "rooms/loop-015/notes/solution.txt"
   },
@@ -3105,7 +3105,7 @@
    "mechanic": "test5_sky_blue_scattering_blanket_slows_ice_melt_plane_window_breather_hole_sun_nearest_star_boiling_bubbles_are_steam",
    "dir": "rooms/test-005",
    "video": "rooms/test-005/test.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-16T04:00:00Z"
   },
   {
