@@ -2031,10 +2031,11 @@
    "mechanic": "snail_well_climb_day_slide_night_escape_day_3d",
    "answer": "4735",
    "date": "2026.12.12",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-12T02:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-12T02:30:00Z during Meta app restriction; reel only. Do not post via API."
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-12T02:30:00Z during Meta app restriction; reel only. Do not post via API.",
+   "hold_reason": "12/8: slot given to loop-121..124 (build thread request)"
   },
   {
    "room": 175,
@@ -2042,10 +2043,11 @@
    "mechanic": "ruler_reading_offset_start_broken_margin_lefthand_length_3d",
    "answer": "7648",
    "date": "2026.12.12",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-12T08:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-12T08:30:00Z during Meta app restriction; reel only. Do not post via API."
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-12T08:30:00Z during Meta app restriction; reel only. Do not post via API.",
+   "hold_reason": "12/8: slot given to loop-121..124 (build thread request)"
   },
   {
    "room": 176,
@@ -2056,7 +2058,7 @@
    "status": "SCHEDULED_IG",
    "post_at": "2026-12-12T11:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-12T11:30:00Z during Meta app restriction; reel only. Do not post via API."
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-12T11:30:00Z during Meta app restriction; reel only. Do not post via API. | 12/8 16:15 KST: re-scheduled in IG with new caption (loop 121-124 answers)."
   },
   {
    "room": 177,
@@ -2064,10 +2066,11 @@
    "mechanic": "stair_carpet_length_rise_plus_run_not_diagonal_3d",
    "answer": "2432",
    "date": "2026.12.13",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-13T02:30:00Z",
    "note": "Unscheduled 12/1 to free IG cap (~42) for loop-002/003/test-002; slot is an 11:30/17:30 loop slot under the 12/1 rule",
-   "manual_browser": true
+   "manual_browser": true,
+   "hold_reason": "12/8: slot given to loop-121..124 (build thread request)"
   },
   {
    "room": 178,
@@ -2075,10 +2078,11 @@
    "mechanic": "lazy_susan_far_rim_arrow_front_dish_after_turn_3d",
    "answer": "7613",
    "date": "2026.12.13",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-13T08:30:00Z",
    "manual_browser": true,
-   "note": "Unscheduled 12/1 to free IG cap (~42) for loop-002/003/test-002; slot is an 11:30/17:30 loop slot under the 12/1 rule"
+   "note": "Unscheduled 12/1 to free IG cap (~42) for loop-002/003/test-002; slot is an 11:30/17:30 loop slot under the 12/1 rule",
+   "hold_reason": "12/8: slot given to loop-121..124 (build thread request)"
   },
   {
    "room": 179,
@@ -2089,7 +2093,7 @@
    "status": "SCHEDULED_IG",
    "post_at": "2026-12-13T11:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-13T11:30:00Z during Meta app restriction; reel only. Do not post via API."
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-13T11:30:00Z during Meta app restriction; reel only. Do not post via API. | 12/8 16:15 KST: re-scheduled in IG with new caption (loop 121-124 answers)."
   },
   {
    "room": 180,
@@ -3354,10 +3358,10 @@
    "title": "검은 천 흰 천",
    "answer": "3",
    "dir": "rooms/loop-121",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-12T02:30:00Z",
    "manual_browser": true,
-   "note": "replaces ROOM 174 in this slot (SY 12/1: switch now)"
+   "note": "replaces ROOM 174 in this slot (SY 12/1: switch now) | 12/8 16:15 KST: swapped in by hand (instagram.com 콘텐츠 예약)."
   },
   {
    "id": "loop-122",
@@ -3365,10 +3369,10 @@
    "title": "엘리베이터 점프",
    "answer": "2",
    "dir": "rooms/loop-122",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-12T08:30:00Z",
    "manual_browser": true,
-   "note": "replaces ROOM 175 in this slot (SY 12/1: switch now)"
+   "note": "replaces ROOM 175 in this slot (SY 12/1: switch now) | 12/8 16:15 KST: swapped in by hand (instagram.com 콘텐츠 예약)."
   },
   {
    "id": "loop-123",
@@ -3376,10 +3380,10 @@
    "title": "차 안 헬륨 풍선",
    "answer": "2",
    "dir": "rooms/loop-123",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-13T02:30:00Z",
    "manual_browser": true,
-   "note": "replaces ROOM 177 in this slot (SY 12/1: switch now)"
+   "note": "replaces ROOM 177 in this slot (SY 12/1: switch now) | 12/8 16:15 KST: swapped in by hand (instagram.com 콘텐츠 예약)."
   },
   {
    "id": "loop-124",
@@ -3387,10 +3391,10 @@
    "title": "5초 규칙",
    "answer": "2",
    "dir": "rooms/loop-124",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-13T08:30:00Z",
    "manual_browser": true,
-   "note": "replaces ROOM 178 in this slot (SY 12/1: switch now)"
+   "note": "replaces ROOM 178 in this slot (SY 12/1: switch now) | 12/8 16:15 KST: swapped in by hand (instagram.com 콘텐츠 예약)."
   }
  ]
 }
