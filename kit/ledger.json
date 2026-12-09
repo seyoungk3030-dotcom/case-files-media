@@ -1921,10 +1921,11 @@
    "mechanic": "jigsaw_tab_blank_rotate_no_flip_fit_3d",
    "answer": "8759",
    "date": "2026.12.08",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-08T11:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-08T11:30:00Z during Meta app restriction; reel only. Do not post via API. | 12/2 12:20 KST: rescheduled with re-cut reel + caption f0bd15f."
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-08T11:30:00Z during Meta app restriction; reel only. Do not post via API. | 12/2 12:20 KST: rescheduled with re-cut reel + caption f0bd15f.",
+   "reel_url": "https://www.instagram.com/reel/Dgr5tf4zk8u/"
   },
   {
    "room": 165,
@@ -3041,10 +3042,11 @@
    "title": "손 씻는 물 온도",
    "answer": "3",
    "dir": "rooms/loop-114",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-08T08:30:00Z",
    "manual_browser": true,
-   "note": "replaces ROOM 163 in this slot (SY 12/1: switch now)"
+   "note": "replaces ROOM 163 in this slot (SY 12/1: switch now)",
+   "reel_url": "https://www.instagram.com/reel/DgrlFtRTB0F/"
   },
   {
    "id": "loop-115",
