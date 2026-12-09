@@ -2926,10 +2926,11 @@
    "answer": 3,
    "dir": "rooms/loop-008",
    "video": "rooms/loop-008/loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-09T05:00:00Z",
    "solution": "rooms/loop-008/notes/solution.txt",
-   "manual_browser": true
+   "manual_browser": true,
+   "reel_url": "https://www.instagram.com/reel/Dgtx1mqT4-p/"
   },
   {
    "id": "loop-009",
@@ -3010,9 +3011,10 @@
    "mechanic": "test3_wet_finger_sticks_to_freezer_ice_shell_sea_sound_is_ambient_resonance_cloudy_ice_core_air_chilled_onion_less_tears_salt_in_soda_nucleation_fizz",
    "dir": "rooms/test-003",
    "video": "rooms/test-003/test.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-09T04:00:00Z",
-   "manual_browser": true
+   "manual_browser": true,
+   "reel_url": "https://www.instagram.com/reel/DgtrAGxTI1v/"
   },
   {
    "id": "test-004",
@@ -3054,10 +3056,11 @@
    "title": "차 안 물병",
    "answer": "1",
    "dir": "rooms/loop-115",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-09T02:30:00Z",
    "manual_browser": true,
-   "note": "replaces ROOM 165 in this slot (SY 12/1: switch now)"
+   "note": "replaces ROOM 165 in this slot (SY 12/1: switch now)",
+   "reel_url": "https://www.instagram.com/reel/Dgtgtq3zs7y/"
   },
   {
    "id": "loop-116",
