@@ -3346,10 +3346,10 @@
    "title": "쌀통 속 폰",
    "answer": "2",
    "dir": "rooms/loop-119",
-   "status": "SCHEDULED_IG",
-   "post_at": "2026-12-11T02:30:00Z",
+   "status": "HOLD",
+   "post_at": null,
    "manual_browser": true,
-   "note": "replaces ROOM 171 in this slot (SY 12/1: switch now)"
+   "note": "moved out of 11:30 for the daily test slot (SY 12/8); reuse in a later 17:30 slot"
   },
   {
    "id": "loop-120",
@@ -3368,10 +3368,10 @@
    "title": "검은 천 흰 천",
    "answer": "3",
    "dir": "rooms/loop-121",
-   "status": "SCHEDULED_IG",
-   "post_at": "2026-12-12T02:30:00Z",
+   "status": "HOLD",
+   "post_at": null,
    "manual_browser": true,
-   "note": "replaces ROOM 174 in this slot (SY 12/1: switch now) | 12/8 16:15 KST: swapped in by hand (instagram.com 콘텐츠 예약)."
+   "note": "moved out of 11:30 for the daily test slot (SY 12/8); reuse in a later 17:30 slot"
   },
   {
    "id": "loop-122",
@@ -3390,10 +3390,10 @@
    "title": "차 안 헬륨 풍선",
    "answer": "2",
    "dir": "rooms/loop-123",
-   "status": "SCHEDULED_IG",
-   "post_at": "2026-12-13T02:30:00Z",
+   "status": "HOLD",
+   "post_at": null,
    "manual_browser": true,
-   "note": "replaces ROOM 177 in this slot (SY 12/1: switch now) | 12/8 16:15 KST: swapped in by hand (instagram.com 콘텐츠 예약)."
+   "note": "moved out of 11:30 for the daily test slot (SY 12/8); reuse in a later 17:30 slot"
   },
   {
    "id": "loop-124",
@@ -3417,6 +3417,42 @@
    "post_at": "2026-12-10T02:30:00Z",
    "manual_browser": true,
    "note": "daily 11:30 test slot (SY 12/8): copy of @kinopistudio0506 find-the-odd-one grid, coordinate answer; replaces loop-117"
+  },
+  {
+   "id": "seq-001",
+   "kind": "test-slot",
+   "title": "수열 2 3 5 9 17",
+   "answer": "3",
+   "dir": "rooms/seq-001",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-11T02:30:00Z",
+   "manual_browser": true,
+   "note": "daily 11:30 test slot (SY 12/8): copy of @inside_honey_tip number-rule; replaces loop-119"
+  },
+  {
+   "id": "logic-001",
+   "kind": "test-slot",
+   "title": "참말 거짓말 마을",
+   "answer": "2",
+   "dir": "rooms/logic-001",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-12T02:30:00Z",
+   "manual_browser": true,
+   "note": "daily 11:30 test slot (SY 12/8): copy of @yuha.bba truth/liar logic; replaces loop-121"
+  },
+  {
+   "id": "diff-001",
+   "kind": "test-slot",
+   "title": "두 책상 틀린그림",
+   "answer": "3",
+   "dir": "rooms/diff-001",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-13T02:30:00Z",
+   "manual_browser": true,
+   "note": "daily 11:30 test slot (SY 12/8): copy of @dailyvisualpuzzle spot-the-difference; replaces loop-123"
   }
  ]
 }

@@ -16,6 +16,7 @@ LEN = 10.0
 
 def build(ep):
     v = json.load(open(f'{ep}/loop.json')); T = f'{ep}/.build-loop'; os.makedirs(T, exist_ok=True)
+    global LEN; LEN = float(v.get('len', 10.0))   # optional shorter loop, e.g. 6 s (test slot)
     bg, bok = background(v.get('seed', 1))
     spr = trim(Image.open(v['sprite']).convert('RGBA')); sw = v.get('sprite_w', 820)
     spr = spr.resize((sw, round(spr.height * sw / spr.width)), Image.LANCZOS)
@@ -54,8 +55,8 @@ def build(ep):
     music[:int(x)] = music[:int(x)] * fade + m[n:n + int(x)] * (1 - fade)   # crossfade tail into head = seamless loop
     L = int(0.04 * R.SR); tone = 0.22 * np.sin(2 * np.pi * 1800 * np.arange(L) / R.SR) * np.exp(-np.arange(L) / (0.008 * R.SR))
     mix = music * 0.5
-    for s in range(1, 10): a = int(s * R.SR); mix[a:a + L] += tone * (1.7 if s >= 7 else 0.8)
-    write_av(f'{ep}/loop.mp4', frame, LEN, norm(mix), {'start': 0.0, 'mid': 5.0, 'end': LEN - 1 / FPS}, T)
+    for s in range(1, int(LEN)): a = int(s * R.SR); mix[a:a + L] += tone * (1.7 if s >= LEN - 3 else 0.8)
+    write_av(f'{ep}/loop.mp4', frame, LEN, norm(mix), {'start': 0.0, 'mid': LEN / 2, 'end': LEN - 1 / FPS}, T)
     print('loop ok')
 
 

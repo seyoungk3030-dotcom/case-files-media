@@ -1,0 +1,6 @@
+{
+ "answer": 3,
+ "answer_text": "33",
+ "why": "앞 숫자와의 차이가 1, 2, 4, 8로 두 배씩 커져요. 다음 차이는 16이라 17 + 16 = 33이에요.",
+ "reference": "@inside_honey_tip (5.7 s number-rule question, 4 options, no answer; 3.3M views, 671 comments)"
+}

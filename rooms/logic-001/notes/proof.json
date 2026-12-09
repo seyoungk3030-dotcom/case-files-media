@@ -1,0 +1,6 @@
+{
+ "answer": 2,
+ "answer_text": "B",
+ "why": "C가 참이면 A, B가 거짓말쟁이인데, A가 거짓이면 B는 참이라 모순이에요. 그래서 C는 거짓, C가 거짓말쟁이라는 B는 참, B가 거짓말쟁이라는 A는 거짓이에요. 참말을 한 사람은 B뿐이에요.",
+ "reference": "@yuha.bba (10 s truth/liar village logic, no answer; 1.1k comments, 7.3k shares)"
+}

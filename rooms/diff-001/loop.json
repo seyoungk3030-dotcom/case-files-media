@@ -1,0 +1,21 @@
+{
+ "seed": 578,
+ "len": 10,
+ "sprite": "/home/user/case-files-media/rooms/diff-001/.build-3d/diff.png",
+ "sprite_w": 900,
+ "hook": "눈썰미 상위 1% 테스트",
+ "question": [
+  "A와 B, 다른 곳은",
+  "모두 몇 개?"
+ ],
+ "options": [
+  "2개",
+  "3개",
+  "4개"
+ ],
+ "answer": 3,
+ "cta": "번호만 댓글로!",
+ "sub": "정답은 오늘 밤 ROOM에서",
+ "share": "눈 좋다는 친구한테 보내기",
+ "brand": "퇴근 후 사건파일 · 두뇌퀴즈"
+}
