@@ -1991,7 +1991,7 @@
    "status": "SCHEDULED_IG",
    "post_at": "2026-12-10T11:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-10T11:30:00Z during Meta app restriction; reel only. Do not post via API."
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-10T11:30:00Z during Meta app restriction; reel only. Do not post via API. | 12/9: re-scheduled with grid-001 caption."
   },
   {
    "room": 171,
@@ -3126,9 +3126,10 @@
    "answer": 2,
    "dir": "rooms/loop-018",
    "video": "rooms/loop-018/loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-19T05:00:00Z",
-   "solution": "rooms/loop-018/notes/solution.txt"
+   "solution": "rooms/loop-018/notes/solution.txt",
+   "manual_browser": true
   },
   {
    "id": "loop-019",
@@ -3138,9 +3139,10 @@
    "answer": 1,
    "dir": "rooms/loop-019",
    "video": "rooms/loop-019/loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-20T05:00:00Z",
-   "solution": "rooms/loop-019/notes/solution.txt"
+   "solution": "rooms/loop-019/notes/solution.txt",
+   "manual_browser": true
   },
   {
    "id": "loop-020",
@@ -3150,9 +3152,10 @@
    "answer": 3,
    "dir": "rooms/loop-020",
    "video": "rooms/loop-020/loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-21T05:00:00Z",
-   "solution": "rooms/loop-020/notes/solution.txt"
+   "solution": "rooms/loop-020/notes/solution.txt",
+   "manual_browser": true
   },
   {
    "id": "test-006",
@@ -3335,7 +3338,7 @@
    "status": "SCHEDULED_IG",
    "post_at": "2026-12-10T08:30:00Z",
    "manual_browser": true,
-   "note": "replaces ROOM 169 in this slot (SY 12/1: switch now)"
+   "note": "replaces ROOM 169 in this slot (SY 12/1: switch now) | 12/9 10:05 KST: re-uploaded re-render 09ec1d6."
   },
   {
    "id": "loop-119",
@@ -3357,7 +3360,7 @@
    "status": "SCHEDULED_IG",
    "post_at": "2026-12-11T08:30:00Z",
    "manual_browser": true,
-   "note": "replaces ROOM 172 in this slot (SY 12/1: switch now)"
+   "note": "replaces ROOM 172 in this slot (SY 12/1: switch now) | 12/9 10:05 KST: re-uploaded re-render 09ec1d6."
   },
   {
    "id": "loop-121",
@@ -3379,7 +3382,7 @@
    "status": "SCHEDULED_IG",
    "post_at": "2026-12-12T08:30:00Z",
    "manual_browser": true,
-   "note": "replaces ROOM 175 in this slot (SY 12/1: switch now) | 12/8 16:15 KST: swapped in by hand (instagram.com 콘텐츠 예약)."
+   "note": "replaces ROOM 175 in this slot (SY 12/1: switch now) | 12/8 16:15 KST: swapped in by hand (instagram.com 콘텐츠 예약). | 12/9 10:05 KST: re-uploaded re-render 09ec1d6."
   },
   {
    "id": "loop-123",
@@ -3401,7 +3404,7 @@
    "status": "SCHEDULED_IG",
    "post_at": "2026-12-13T08:30:00Z",
    "manual_browser": true,
-   "note": "replaces ROOM 178 in this slot (SY 12/1: switch now) | 12/8 16:15 KST: swapped in by hand (instagram.com 콘텐츠 예약)."
+   "note": "replaces ROOM 178 in this slot (SY 12/1: switch now) | 12/8 16:15 KST: swapped in by hand (instagram.com 콘텐츠 예약). | 12/9 10:05 KST: re-uploaded re-render 09ec1d6."
   },
   {
    "id": "grid-001",
@@ -3410,7 +3413,7 @@
    "answer": "E6",
    "dir": "rooms/grid-001",
    "file": "grid.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-10T02:30:00Z",
    "manual_browser": true,
    "note": "daily 11:30 test slot (SY 12/8): copy of @kinopistudio0506 find-the-odd-one grid, coordinate answer; replaces loop-117"
