@@ -2024,7 +2024,7 @@
    "status": "SCHEDULED_IG",
    "post_at": "2026-12-11T11:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-11T11:30:00Z during Meta app restriction; reel only. Do not post via API."
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-11T11:30:00Z during Meta app restriction; reel only. Do not post via API. | 12/9 10:35 KST: re-scheduled with 11:30 test answers (eb9fd00)."
   },
   {
    "room": 174,
@@ -2059,7 +2059,7 @@
    "status": "SCHEDULED_IG",
    "post_at": "2026-12-12T11:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-12T11:30:00Z during Meta app restriction; reel only. Do not post via API. | 12/8 16:15 KST: re-scheduled in IG with new caption (loop 121-124 answers)."
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-12T11:30:00Z during Meta app restriction; reel only. Do not post via API. | 12/8 16:15 KST: re-scheduled in IG with new caption (loop 121-124 answers). | 12/9 10:35 KST: re-scheduled with 11:30 test answers (eb9fd00)."
   },
   {
    "room": 177,
@@ -2094,7 +2094,7 @@
    "status": "SCHEDULED_IG",
    "post_at": "2026-12-13T11:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-13T11:30:00Z during Meta app restriction; reel only. Do not post via API. | 12/8 16:15 KST: re-scheduled in IG with new caption (loop 121-124 answers)."
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-13T11:30:00Z during Meta app restriction; reel only. Do not post via API. | 12/8 16:15 KST: re-scheduled in IG with new caption (loop 121-124 answers). | 12/9 10:35 KST: re-scheduled with 11:30 test answers (eb9fd00)."
   },
   {
    "room": 180,
@@ -3425,7 +3425,7 @@
    "answer": "3",
    "dir": "rooms/seq-001",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-11T02:30:00Z",
    "manual_browser": true,
    "note": "daily 11:30 test slot (SY 12/8): copy of @inside_honey_tip number-rule; replaces loop-119"
@@ -3437,7 +3437,7 @@
    "answer": "2",
    "dir": "rooms/logic-001",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-12T02:30:00Z",
    "manual_browser": true,
    "note": "daily 11:30 test slot (SY 12/8): copy of @yuha.bba truth/liar logic; replaces loop-121"
@@ -3449,7 +3449,7 @@
    "answer": "3",
    "dir": "rooms/diff-001",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-13T02:30:00Z",
    "manual_browser": true,
    "note": "daily 11:30 test slot (SY 12/8): copy of @dailyvisualpuzzle spot-the-difference; replaces loop-123"
