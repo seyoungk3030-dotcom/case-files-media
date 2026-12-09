@@ -3179,9 +3179,10 @@
    "answer": 1,
    "dir": "rooms/loop-021",
    "video": "rooms/loop-021/loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-22T05:00:00Z",
-   "solution": "rooms/loop-021/notes/solution.txt"
+   "solution": "rooms/loop-021/notes/solution.txt",
+   "manual_browser": true
   },
   {
    "id": "loop-022",
@@ -3191,9 +3192,10 @@
    "answer": 3,
    "dir": "rooms/loop-022",
    "video": "rooms/loop-022/loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-23T05:00:00Z",
-   "solution": "rooms/loop-022/notes/solution.txt"
+   "solution": "rooms/loop-022/notes/solution.txt",
+   "manual_browser": true
   },
   {
    "id": "loop-023",
@@ -3214,8 +3216,9 @@
    "mechanic": "test7_sound_faster_in_water_iron_vs_feather_1kg_same_soap_grabs_oil_and_water_sea_salt_from_rivers_lightning_strikes_same_place_again",
    "dir": "rooms/test-007",
    "video": "rooms/test-007/test.mp4",
-   "status": "QUEUED",
-   "post_at": "2026-12-23T04:00:00Z"
+   "status": "SCHEDULED_IG",
+   "post_at": "2026-12-23T04:00:00Z",
+   "manual_browser": true
   },
   {
    "id": "loop-024",
