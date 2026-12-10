@@ -3207,9 +3207,10 @@
    "answer": 2,
    "dir": "rooms/loop-023",
    "video": "rooms/loop-023/loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-24T05:00:00Z",
-   "solution": "rooms/loop-023/notes/solution.txt"
+   "solution": "rooms/loop-023/notes/solution.txt",
+   "manual_browser": true
   },
   {
    "id": "test-007",
@@ -3230,9 +3231,10 @@
    "answer": 2,
    "dir": "rooms/loop-024",
    "video": "rooms/loop-024/loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-25T05:00:00Z",
-   "solution": "rooms/loop-024/notes/solution.txt"
+   "solution": "rooms/loop-024/notes/solution.txt",
+   "manual_browser": true
   },
   {
    "id": "loop-025",
