@@ -66,6 +66,36 @@ def followup(c):
     return guess(last.get('text') or '') if last.get('timestamp', '') > last_ours and not ours(last.get('text')) else None
 
 
+# Loop reels (10 s, answer 1-3): find the loop by its scheduled time in the ledger (IG posts at post_at, a few
+# seconds late) and answer a lone 1/2/3 comment with right / try again. The reasoning is never given here; it
+# airs in that day's 20:30 ROOM caption (browser thread request 2026-12-10).
+LOOP_RIGHT = ['정답이에요! 🎉 풀이는 그날 밤 8시 반 ROOM 캡션에서 확인해 주세요 😊',
+              '맞히셨어요! 👏 이유는 그날 밤 8시 반 ROOM 캡션에 있어요. 다음 문제도 도전해 주세요!']
+LOOP_WRONG = ['아쉬워요! 정답은 다른 번호예요 🔍 풀이는 그날 밤 8시 반 ROOM 캡션에 있어요.',
+              '아깝네요! 다른 번호가 정답이에요 🔍 그날 밤 8시 반 ROOM 캡션에서 이유를 확인해 보세요.']
+LOOP_OURS = set(LOOP_RIGHT + LOOP_WRONG)
+
+
+def loop_answer(m):
+    from datetime import datetime
+    try:
+        ts = datetime.fromisoformat(m['timestamp'].replace('+0000', '+00:00'))
+        L = json.load(open(os.path.join(KIT, 'ledger.json')))
+    except (KeyError, ValueError, OSError):
+        return None
+    for e in L.get('extra', []):
+        if e.get('kind') == 'loop' and e.get('post_at') and e.get('answer'):
+            at = datetime.fromisoformat(e['post_at'].replace('Z', '+00:00'))
+            if abs((ts - at).total_seconds()) < 900:
+                return str(e['answer'])
+    return None
+
+
+def pick(text):
+    t = re.sub(r'[\s.!?~번]', '', text or '')
+    return t if t in ('1', '2', '3') and len(t) == 1 else None
+
+
 def main(dry):
     me = p.call('/me', {'fields': 'username'}, 'GET')['username']
     sent = 0
@@ -73,6 +103,25 @@ def main(dry):
         r = re.match(r'\[ROOM (\d+)', m.get('caption') or '')
         ans = r and answer(int(r.group(1)))
         if not ans:
+            la = None if r else loop_answer(m)
+            if not la:
+                continue
+            cs = p.call(f"/{m['id']}/comments", {'fields': 'id,text,username,parent_id,replies{username,text}', 'limit': 50}, 'GET')['data']
+            for c in cs:
+                if c.get('parent_id') or c.get('username') == me or c.get('replies', {}).get('data'):
+                    continue
+                g = pick(c.get('text'))
+                if not g:
+                    continue
+                msg = random.choice(LOOP_RIGHT if g == la else LOOP_WRONG)
+                print(f"loop {m['timestamp'][:16]} {'OK ' if g == la else 'try'} -> {msg}")
+                if not dry:
+                    if sent:
+                        time.sleep(random.randint(*GAP_SECONDS))
+                    p.call(f"/{c['id']}/replies", {'message': msg})
+                sent += 1
+                if sent >= MAX_REPLIES:
+                    return print('reply cap reached')
             continue
         cs = p.call(f"/{m['id']}/comments", {'fields': 'id,text,username,parent_id,replies{username,text,timestamp}', 'limit': 50}, 'GET')['data']
         for c in cs:
