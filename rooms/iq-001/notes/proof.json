@@ -1,0 +1,6 @@
+{
+ "answer": 2,
+ "answer_text": "42",
+ "why": "사과 10, 레몬 4, 포도 2예요. 곱셈을 먼저 해서 2 + 10 × 4 = 42예요. 앞에서부터 계산하면 48이 나오는 함정이에요.",
+ "reference": "@mathwithajay (15 s IQ number puzzle, 4-step CTA: comment / like / share / follow; 12k likes, 14k comments)"
+}

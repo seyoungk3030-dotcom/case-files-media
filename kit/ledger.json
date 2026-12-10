@@ -3334,10 +3334,10 @@
    "title": "빈 전자레인지",
    "answer": "2",
    "dir": "rooms/loop-117",
-   "status": "HOLD",
-   "post_at": null,
+   "status": "QUEUED",
+   "post_at": "2026-12-14T08:30:00Z",
    "manual_browser": true,
-   "note": "moved out of 12/10 11:30 for the daily test slot (SY 12/8); reuse in a later 17:30 slot"
+   "note": "re-hooked; replaces ROOM 181 in this slot"
   },
   {
    "id": "loop-118",
@@ -3356,10 +3356,10 @@
    "title": "쌀통 속 폰",
    "answer": "2",
    "dir": "rooms/loop-119",
-   "status": "HOLD",
-   "post_at": null,
+   "status": "QUEUED",
+   "post_at": "2026-12-15T08:30:00Z",
    "manual_browser": true,
-   "note": "moved out of 11:30 for the daily test slot (SY 12/8); reuse in a later 17:30 slot"
+   "note": "re-hooked; replaces ROOM 184 in this slot"
   },
   {
    "id": "loop-120",
@@ -3463,6 +3463,30 @@
    "post_at": "2026-12-13T02:30:00Z",
    "manual_browser": true,
    "note": "daily 11:30 test slot (SY 12/8): copy of @dailyvisualpuzzle spot-the-difference; replaces loop-123"
+  },
+  {
+   "id": "iq-001",
+   "kind": "test-slot",
+   "title": "과일 계산",
+   "answer": "2",
+   "dir": "rooms/iq-001",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-14T02:30:00Z",
+   "manual_browser": true,
+   "note": "daily 11:30 test slot (SY 12/8): copy of @mathwithajay IQ puzzle + 4-step CTA; replaces ROOM 180"
+  },
+  {
+   "id": "kids-001",
+   "kind": "test-slot",
+   "title": "숫자 구멍 넌센스",
+   "answer": "3",
+   "dir": "rooms/kids-001",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-15T02:30:00Z",
+   "manual_browser": true,
+   "note": "daily 11:30 test slot (SY 12/8): copy of @todakunni \"초등학생은 1초\" nonsense; replaces ROOM 183"
   }
  ]
 }

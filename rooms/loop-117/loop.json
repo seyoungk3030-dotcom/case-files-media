@@ -2,7 +2,7 @@
  "seed": 117,
  "sprite": "/home/user/case-files-media/rooms/loop-117/.build-3d/micro.png",
  "sprite_w": 640,
- "hook": "상위 1%만 맞히는 문제",
+ "hook": "대부분 한 번쯤 해본 실수",
  "question": [
   "빈 전자레인지를",
   "그냥 돌리면?"

@@ -1,0 +1,6 @@
+{
+ "answer": 3,
+ "answer_text": "2",
+ "why": "숫자 모양에 있는 동그란 구멍 개수예요. 0·6·9는 1개, 8은 2개. 2581에서는 8만 구멍 2개라 답은 2예요.",
+ "reference": "@todakunni (\"초등학생은 1초, 어른은 뇌정지\" nonsense image quiz) + classic digit puzzle"
+}

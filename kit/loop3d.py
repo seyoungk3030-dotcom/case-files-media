@@ -22,6 +22,7 @@ def build(ep):
     spr = spr.resize((sw, round(spr.height * sw / spr.width)), Image.LANCZOS)
     if spr.height > 600: spr = spr.resize((round(spr.width * 600 / spr.height), 600), Image.LANCZOS)
     hook = text_layer(v['hook'], 100, S.YEL, glow=S.YEL)
+    if hook.width > 1010: hook = text_layer(v['hook'], int(100 * 1010 / hook.width), S.YEL, glow=S.YEL)   # long hooks shrink to fit
     ques = [text_layer(s, 64, S.WHITE) for s in v['question']]
     cap = text_layer(v['caption'], 44, (205, 216, 232), 'Bold') if v.get('caption') else None
     rows = [option_row(i, s) for i, s in enumerate(v['options'])]
