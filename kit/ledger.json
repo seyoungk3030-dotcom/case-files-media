@@ -2103,10 +2103,10 @@
    "mechanic": "piano_keys_find_do_left_of_two_black_group_pressed_note_3d",
    "answer": "6372",
    "date": "2026.12.14",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-14T02:30:00Z",
    "manual_browser": true,
-   "note": "Unscheduled 12/1 to free IG cap (~42) for loop-002/003/test-002; slot is an 11:30/17:30 loop slot under the 12/1 rule"
+   "note": "12/10: removed from IG schedule (swapped for iq-001/loop-117/kids-001/loop-119). HOLD, do not auto-post."
   },
   {
    "room": 181,
@@ -2114,9 +2114,9 @@
    "mechanic": "jar_lid_twist_lefty_loosey_upside_down_bottle_reversed_3d",
    "answer": "3403",
    "date": "2026.12.14",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-14T08:30:00Z",
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-14T08:30:00Z during Meta app restriction; reel only. Do not post via API."
+   "note": "12/10: removed from IG schedule (swapped for iq-001/loop-117/kids-001/loop-119). HOLD, do not auto-post."
   },
   {
    "room": 182,
@@ -2125,7 +2125,8 @@
    "answer": "2310",
    "date": "2026.12.14",
    "status": "SCHEDULED_IG",
-   "post_at": "2026-12-14T11:30:00Z"
+   "post_at": "2026-12-14T11:30:00Z",
+   "note": " 12/10: IG schedule re-added with refreshed caption (11:30/17:30 answers)."
   },
   {
    "room": 183,
@@ -2133,8 +2134,9 @@
    "mechanic": "door_hinges_visible_pull_vs_handle_style_trap_3d",
    "answer": "2403",
    "date": "2026.12.15",
-   "status": "SCHEDULED_IG",
-   "post_at": "2026-12-15T02:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-15T02:30:00Z",
+   "note": "12/10: removed from IG schedule (swapped for iq-001/loop-117/kids-001/loop-119). HOLD, do not auto-post."
   },
   {
    "room": 184,
@@ -2142,8 +2144,9 @@
    "mechanic": "book_torn_sheets_two_pages_per_leaf_count_sheets_3d",
    "answer": "4321",
    "date": "2026.12.15",
-   "status": "SCHEDULED_IG",
-   "post_at": "2026-12-15T08:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-15T08:30:00Z",
+   "note": "12/10: removed from IG schedule (swapped for iq-001/loop-117/kids-001/loop-119). HOLD, do not auto-post."
   },
   {
    "room": 185,
@@ -2152,7 +2155,8 @@
    "answer": "4526",
    "date": "2026.12.15",
    "status": "SCHEDULED_IG",
-   "post_at": "2026-12-15T11:30:00Z"
+   "post_at": "2026-12-15T11:30:00Z",
+   "note": " 12/10: IG schedule re-added with refreshed caption (11:30/17:30 answers)."
   },
   {
    "room": 186,
@@ -3334,10 +3338,11 @@
    "title": "빈 전자레인지",
    "answer": "2",
    "dir": "rooms/loop-117",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-14T08:30:00Z",
    "manual_browser": true,
-   "note": "re-hooked; replaces ROOM 181 in this slot"
+   "note": "re-hooked; replaces ROOM 181 in this slot",
+   "scheduled_note": "Scheduled in instagram.com 12/10 (replaces ROOM swap slot)"
   },
   {
    "id": "loop-118",
@@ -3356,10 +3361,11 @@
    "title": "쌀통 속 폰",
    "answer": "2",
    "dir": "rooms/loop-119",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-15T08:30:00Z",
    "manual_browser": true,
-   "note": "re-hooked; replaces ROOM 184 in this slot"
+   "note": "re-hooked; replaces ROOM 184 in this slot",
+   "scheduled_note": "Scheduled in instagram.com 12/10 (replaces ROOM swap slot)"
   },
   {
    "id": "loop-120",
@@ -3471,10 +3477,11 @@
    "answer": "2",
    "dir": "rooms/iq-001",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-14T02:30:00Z",
    "manual_browser": true,
-   "note": "daily 11:30 test slot (SY 12/8): copy of @mathwithajay IQ puzzle + 4-step CTA; replaces ROOM 180"
+   "note": "daily 11:30 test slot (SY 12/8): copy of @mathwithajay IQ puzzle + 4-step CTA; replaces ROOM 180",
+   "scheduled_note": "Scheduled in instagram.com 12/10 (replaces ROOM swap slot)"
   },
   {
    "id": "kids-001",
@@ -3483,10 +3490,11 @@
    "answer": "3",
    "dir": "rooms/kids-001",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-15T02:30:00Z",
    "manual_browser": true,
-   "note": "daily 11:30 test slot (SY 12/8): copy of @todakunni \"초등학생은 1초\" nonsense; replaces ROOM 183"
+   "note": "daily 11:30 test slot (SY 12/8): copy of @todakunni \"초등학생은 1초\" nonsense; replaces ROOM 183",
+   "scheduled_note": "Scheduled in instagram.com 12/10 (replaces ROOM swap slot)"
   }
  ]
 }
