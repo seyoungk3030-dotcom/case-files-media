@@ -2945,9 +2945,10 @@
    "answer": 2,
    "dir": "rooms/loop-009",
    "video": "rooms/loop-009/loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-10T05:00:00Z",
-   "solution": "rooms/loop-009/notes/solution.txt"
+   "solution": "rooms/loop-009/notes/solution.txt",
+   "reel_url": "https://www.instagram.com/reel/DgwWmJwTPUx/"
   },
   {
    "id": "loop-010",
@@ -3429,10 +3430,11 @@
    "answer": "E6",
    "dir": "rooms/grid-001",
    "file": "grid.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-10T02:30:00Z",
    "manual_browser": true,
-   "note": "daily 11:30 test slot (SY 12/8): copy of @kinopistudio0506 find-the-odd-one grid, coordinate answer; replaces loop-117"
+   "note": "daily 11:30 test slot (SY 12/8): copy of @kinopistudio0506 find-the-odd-one grid, coordinate answer; replaces loop-117",
+   "reel_url": "https://www.instagram.com/reel/DgwFbMez_o8/"
   },
   {
    "id": "seq-001",
