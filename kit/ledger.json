@@ -3249,9 +3249,10 @@
    "answer": 1,
    "dir": "rooms/loop-025",
    "video": "rooms/loop-025/loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-26T05:00:00Z",
-   "solution": "rooms/loop-025/notes/solution.txt"
+   "solution": "rooms/loop-025/notes/solution.txt",
+   "manual_browser": true
   },
   {
    "id": "loop-026",
@@ -3272,8 +3273,9 @@
    "mechanic": "test8_warm_cola_foams_more_space_candle_spherical_flame_tooth_enamel_hardest_mirror_faint_green_cats_cant_taste_sweet",
    "dir": "rooms/test-008",
    "video": "rooms/test-008/test.mp4",
-   "status": "QUEUED",
-   "post_at": "2026-12-26T04:00:00Z"
+   "status": "SCHEDULED_IG",
+   "post_at": "2026-12-26T04:00:00Z",
+   "manual_browser": true
   },
   {
    "id": "loop-027",
