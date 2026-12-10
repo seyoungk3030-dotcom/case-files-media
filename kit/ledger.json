@@ -1955,10 +1955,11 @@
    "mechanic": "pizza_one_big_vs_many_small_area_by_diameter_3d",
    "answer": "7236",
    "date": "2026.12.09",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-09T11:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-09T11:30:00Z during Meta app restriction; reel only. Do not post via API. | 12/2 12:25 KST: rescheduled with re-cut reel 2225b75 + caption 0c7c9fa."
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-09T11:30:00Z during Meta app restriction; reel only. Do not post via API. | 12/2 12:25 KST: rescheduled with re-cut reel 2225b75 + caption 0c7c9fa.",
+   "reel_url": "https://www.instagram.com/reel/DguecS9TJSr/"
   },
   {
    "room": 168,
@@ -3068,10 +3069,11 @@
    "title": "겨울 공회전",
    "answer": "3",
    "dir": "rooms/loop-116",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-09T08:30:00Z",
    "manual_browser": true,
-   "note": "replaces ROOM 166 in this slot (SY 12/1: switch now)"
+   "note": "replaces ROOM 166 in this slot (SY 12/1: switch now)",
+   "reel_url": "https://www.instagram.com/reel/DguJ6GbT_Q0/"
   },
   {
    "id": "loop-015",
