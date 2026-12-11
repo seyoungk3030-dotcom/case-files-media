@@ -1989,10 +1989,11 @@
    "mechanic": "clock_hands_gap_ticks_hour_hand_creeps_3d",
    "answer": "4316",
    "date": "2026.12.10",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-10T11:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-10T11:30:00Z during Meta app restriction; reel only. Do not post via API. | 12/9: re-scheduled with grid-001 caption."
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-10T11:30:00Z during Meta app restriction; reel only. Do not post via API. | 12/9: re-scheduled with grid-001 caption.",
+   "reel_url": "https://www.instagram.com/reel/DgxDSQazmFt/"
   },
   {
    "room": 171,
@@ -3353,10 +3354,11 @@
    "title": "밤새 충전",
    "answer": "1",
    "dir": "rooms/loop-118",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-10T08:30:00Z",
    "manual_browser": true,
-   "note": "replaces ROOM 169 in this slot (SY 12/1: switch now) | 12/9 10:05 KST: re-uploaded re-render 09ec1d6."
+   "note": "replaces ROOM 169 in this slot (SY 12/1: switch now) | 12/9 10:05 KST: re-uploaded re-render 09ec1d6.",
+   "reel_url": "https://www.instagram.com/reel/DgwumMJz04Q/"
   },
   {
    "id": "loop-119",
@@ -3445,10 +3447,11 @@
    "answer": "3",
    "dir": "rooms/seq-001",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-11T02:30:00Z",
    "manual_browser": true,
-   "note": "daily 11:30 test slot (SY 12/8): copy of @inside_honey_tip number-rule; replaces loop-119"
+   "note": "daily 11:30 test slot (SY 12/8): copy of @inside_honey_tip number-rule; replaces loop-119",
+   "reel_url": "https://www.instagram.com/reel/DgyqRrlzTCK/"
   },
   {
    "id": "logic-001",
