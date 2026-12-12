@@ -84,7 +84,7 @@ def loop_answer(m):
     except (KeyError, ValueError, OSError):
         return None
     for e in L.get('extra', []):
-        if e.get('kind') == 'loop' and e.get('post_at') and e.get('answer'):
+        if e.get('kind') in ('loop', 'test-slot') and e.get('post_at') and str(e.get('answer')) in ('1', '2', '3', '4'):
             at = datetime.fromisoformat(e['post_at'].replace('Z', '+00:00'))
             if abs((ts - at).total_seconds()) < 900:
                 return str(e['answer'])
@@ -93,7 +93,7 @@ def loop_answer(m):
 
 def pick(text):
     t = re.sub(r'[\s.!?~번]', '', text or '')
-    return t if t in ('1', '2', '3') and len(t) == 1 else None
+    return t if t in ('1', '2', '3', '4') else None
 
 
 def main(dry):
