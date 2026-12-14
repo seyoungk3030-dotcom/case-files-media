@@ -2023,10 +2023,11 @@
    "mechanic": "blank_keypad_calculator_vs_phone_layout_pressed_key_3d",
    "answer": "7381",
    "date": "2026.12.11",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-11T11:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-11T11:30:00Z during Meta app restriction; reel only. Do not post via API. | 12/9 10:35 KST: re-scheduled with 11:30 test answers (eb9fd00)."
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-11T11:30:00Z during Meta app restriction; reel only. Do not post via API. | 12/9 10:35 KST: re-scheduled with 11:30 test answers (eb9fd00).",
+   "reel_url": "https://www.instagram.com/reel/DgzoCI3zWj0/"
   },
   {
    "room": 174,
@@ -2058,10 +2059,11 @@
    "mechanic": "chocolate_bar_snap_one_piece_count_cells_minus_one_3d",
    "answer": "5783",
    "date": "2026.12.12",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-12T11:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-12T11:30:00Z during Meta app restriction; reel only. Do not post via API. | 12/8 16:15 KST: re-scheduled in IG with new caption (loop 121-124 answers). | 12/9 10:35 KST: re-scheduled with 11:30 test answers (eb9fd00)."
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-12T11:30:00Z during Meta app restriction; reel only. Do not post via API. | 12/8 16:15 KST: re-scheduled in IG with new caption (loop 121-124 answers). | 12/9 10:35 KST: re-scheduled with 11:30 test answers (eb9fd00).",
+   "reel_url": "https://www.instagram.com/reel/Dg2M34IzXWs/"
   },
   {
    "room": 177,
@@ -2093,10 +2095,11 @@
    "mechanic": "price_stickers_successive_percent_not_additive_3d",
    "answer": "6249",
    "date": "2026.12.13",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-13T11:30:00Z",
    "manual_browser": true,
-   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-13T11:30:00Z during Meta app restriction; reel only. Do not post via API. | 12/8 16:15 KST: re-scheduled in IG with new caption (loop 121-124 answers). | 12/9 10:35 KST: re-scheduled with 11:30 test answers (eb9fd00)."
+   "note": "Scheduled by hand in instagram.com (콘텐츠 예약) for 2026-12-13T11:30:00Z during Meta app restriction; reel only. Do not post via API. | 12/8 16:15 KST: re-scheduled in IG with new caption (loop 121-124 answers). | 12/9 10:35 KST: re-scheduled with 11:30 test answers (eb9fd00).",
+   "reel_url": "https://www.instagram.com/reel/Dg4xqZpz4s5/"
   },
   {
    "room": 180,
@@ -2960,9 +2963,10 @@
    "answer": 1,
    "dir": "rooms/loop-010",
    "video": "rooms/loop-010/loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-11T05:00:00Z",
-   "solution": "rooms/loop-010/notes/solution.txt"
+   "solution": "rooms/loop-010/notes/solution.txt",
+   "reel_url": "https://www.instagram.com/reel/Dgy7Wxez7CZ/"
   },
   {
    "id": "loop-011",
@@ -2972,9 +2976,10 @@
    "answer": 1,
    "dir": "rooms/loop-011",
    "video": "rooms/loop-011/loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-12T05:00:00Z",
-   "solution": "rooms/loop-011/notes/solution.txt"
+   "solution": "rooms/loop-011/notes/solution.txt",
+   "reel_url": "https://www.instagram.com/reel/Dg1gL9fzudp/"
   },
   {
    "id": "loop-012",
@@ -2984,9 +2989,10 @@
    "answer": 3,
    "dir": "rooms/loop-012",
    "video": "rooms/loop-012/loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-13T05:00:00Z",
-   "solution": "rooms/loop-012/notes/solution.txt"
+   "solution": "rooms/loop-012/notes/solution.txt",
+   "reel_url": "https://www.instagram.com/reel/Dg4FD01zXMa/"
   },
   {
    "id": "loop-013",
@@ -2996,9 +3002,11 @@
    "answer": 2,
    "dir": "rooms/loop-013",
    "video": "rooms/loop-013/loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-14T05:00:00Z",
-   "solution": "rooms/loop-013/notes/solution.txt"
+   "solution": "rooms/loop-013/notes/solution.txt",
+   "reel_url": "https://www.instagram.com/reel/Dg635pKyY3w/",
+   "note": "IG scheduled post stuck (12/14 14:00 did not publish); deleted and posted by hand 12/14 ~16:15 KST"
   },
   {
    "id": "loop-014",
@@ -3031,8 +3039,9 @@
    "mechanic": "test4_horizon_moon_same_size_illusion_chip_bag_nitrogen_mosquito_prefers_dark_clothes_salt_water_raw_egg_floats_dry_ice_fog_sinks",
    "dir": "rooms/test-004",
    "video": "rooms/test-004/test.mp4",
-   "status": "SCHEDULED_IG",
-   "post_at": "2026-12-12T04:00:00Z"
+   "status": "PUBLISHED",
+   "post_at": "2026-12-12T04:00:00Z",
+   "reel_url": "https://www.instagram.com/reel/Dg1ZW9hTO-e/"
   },
   {
    "id": "loop-113",
@@ -3382,10 +3391,11 @@
    "title": "커피와 수분",
    "answer": "3",
    "dir": "rooms/loop-120",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-11T08:30:00Z",
    "manual_browser": true,
-   "note": "replaces ROOM 172 in this slot (SY 12/1: switch now) | 12/9 10:05 KST: re-uploaded re-render 09ec1d6."
+   "note": "replaces ROOM 172 in this slot (SY 12/1: switch now) | 12/9 10:05 KST: re-uploaded re-render 09ec1d6.",
+   "reel_url": "https://www.instagram.com/reel/DgzTcPizwdf/"
   },
   {
    "id": "loop-121",
@@ -3404,10 +3414,11 @@
    "title": "엘리베이터 점프",
    "answer": "2",
    "dir": "rooms/loop-122",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-12T08:30:00Z",
    "manual_browser": true,
-   "note": "replaces ROOM 175 in this slot (SY 12/1: switch now) | 12/8 16:15 KST: swapped in by hand (instagram.com 콘텐츠 예약). | 12/9 10:05 KST: re-uploaded re-render 09ec1d6."
+   "note": "replaces ROOM 175 in this slot (SY 12/1: switch now) | 12/8 16:15 KST: swapped in by hand (instagram.com 콘텐츠 예약). | 12/9 10:05 KST: re-uploaded re-render 09ec1d6.",
+   "reel_url": "https://www.instagram.com/reel/Dg14Mbvztfe/"
   },
   {
    "id": "loop-123",
@@ -3426,10 +3437,11 @@
    "title": "5초 규칙",
    "answer": "2",
    "dir": "rooms/loop-124",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-13T08:30:00Z",
    "manual_browser": true,
-   "note": "replaces ROOM 178 in this slot (SY 12/1: switch now) | 12/8 16:15 KST: swapped in by hand (instagram.com 콘텐츠 예약). | 12/9 10:05 KST: re-uploaded re-render 09ec1d6."
+   "note": "replaces ROOM 178 in this slot (SY 12/1: switch now) | 12/8 16:15 KST: swapped in by hand (instagram.com 콘텐츠 예약). | 12/9 10:05 KST: re-uploaded re-render 09ec1d6.",
+   "reel_url": "https://www.instagram.com/reel/Dg4c_OqTpSk/"
   },
   {
    "id": "grid-001",
@@ -3464,10 +3476,11 @@
    "answer": "2",
    "dir": "rooms/logic-001",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-12T02:30:00Z",
    "manual_browser": true,
-   "note": "daily 11:30 test slot (SY 12/8): copy of @yuha.bba truth/liar logic; replaces loop-121"
+   "note": "daily 11:30 test slot (SY 12/8): copy of @yuha.bba truth/liar logic; replaces loop-121",
+   "reel_url": "https://www.instagram.com/reel/Dg1O_haTgZp/"
   },
   {
    "id": "diff-001",
@@ -3476,10 +3489,11 @@
    "answer": "3",
    "dir": "rooms/diff-001",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-13T02:30:00Z",
    "manual_browser": true,
-   "note": "daily 11:30 test slot (SY 12/8): copy of @dailyvisualpuzzle spot-the-difference; replaces loop-123"
+   "note": "daily 11:30 test slot (SY 12/8): copy of @dailyvisualpuzzle spot-the-difference; replaces loop-123",
+   "reel_url": "https://www.instagram.com/reel/Dg3zyknz91t/"
   },
   {
    "id": "iq-001",
@@ -3488,11 +3502,12 @@
    "answer": "2",
    "dir": "rooms/iq-001",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-14T02:30:00Z",
    "manual_browser": true,
    "note": "daily 11:30 test slot (SY 12/8): copy of @mathwithajay IQ puzzle + 4-step CTA; replaces ROOM 180",
-   "scheduled_note": "Scheduled in instagram.com 12/10 (replaces ROOM swap slot)"
+   "scheduled_note": "Scheduled in instagram.com 12/10 (replaces ROOM swap slot)",
+   "reel_url": "https://www.instagram.com/reel/Dg6Yol_T1YM/"
   },
   {
    "id": "kids-001",
