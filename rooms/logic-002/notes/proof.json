@@ -1,0 +1,6 @@
+{
+ "answer": 3,
+ "answer_text": "B",
+ "why": "B가 범인이면 A만 참말이고 B와 C는 거짓말이라 조건이 맞아요. A나 C가 범인이면 B와 C 두 명이 참말이 돼서 조건에 안 맞아요. 범인은 B예요.",
+ "reference": "promoted format (logic-001 7,645 views); @yuha.bba style"
+}

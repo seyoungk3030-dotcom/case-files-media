@@ -1,0 +1,22 @@
+{
+ "seed": 964,
+ "len": 10,
+ "sprite": "/home/user/case-files-media/rooms/logic-002/.build-3d/logic.png",
+ "sprite_w": 860,
+ "hook": "쿠키 도둑 찾기, 추리력 테스트",
+ "question": [
+  "참말한 사람은 딱 한 명,",
+  "쿠키를 먹은 범인은?"
+ ],
+ "options": [
+  "C",
+  "A",
+  "B",
+  "알 수 없다"
+ ],
+ "answer": 3,
+ "cta": "번호만 댓글로!",
+ "sub": "정답은 오늘 밤 ROOM에서",
+ "share": "추리 잘한다는 친구한테 보내기",
+ "brand": "퇴근 후 사건파일 · 두뇌퀴즈"
+}

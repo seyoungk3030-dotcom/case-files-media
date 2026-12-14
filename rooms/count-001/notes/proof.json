@@ -1,0 +1,6 @@
+{
+ "answer": 2,
+ "answer_text": "14",
+ "why": "작은 칸 9개, 2×2 크기 4개, 전체 큰 정사각형 1개를 더하면 9 + 4 + 1 = 14개예요.",
+ "reference": "classic \"how many squares\" viral counting puzzle (mass comments, answer is one number)"
+}

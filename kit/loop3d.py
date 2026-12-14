@@ -32,6 +32,8 @@ def build(ep):
     brand = pill(v.get('brand', '퇴근 후 사건파일 · 상식퀴즈'), 30, (200, 212, 226), (16, 28, 44, 200))
     SY = 450 + spr.height / 2 + 10 + max(0, (600 - spr.height) * 0.6)
     oy0 = SY + spr.height / 2 + (90 if cap else 40) + 60
+    over = oy0 + len(rows) * 140 + 10 + 150 - (H - 110)   # keep the share line above the timer bar (4-option layouts)
+    if over > 0: SY -= over; oy0 -= over
 
     def frame(t):
         ph = 2 * math.pi * t / LEN; fr = bg.copy()

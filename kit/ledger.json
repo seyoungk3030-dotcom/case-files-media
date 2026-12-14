@@ -2179,7 +2179,7 @@
    "mechanic": "full_body_mirror_half_height_distance_irrelevant_3d",
    "answer": "2434",
    "date": "2026.12.16",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-16T02:30:00Z"
   },
   {
@@ -2188,7 +2188,7 @@
    "mechanic": "toilet_roll_days_left_area_not_diameter_3d",
    "answer": "3564",
    "date": "2026.12.16",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-16T08:30:00Z"
   },
   {
@@ -3369,10 +3369,10 @@
    "title": "쌀통 속 폰",
    "answer": "2",
    "dir": "rooms/loop-119",
-   "status": "SCHEDULED_IG",
-   "post_at": "2026-12-15T08:30:00Z",
+   "status": "HOLD",
+   "post_at": null,
    "manual_browser": true,
-   "note": "re-hooked; replaces ROOM 184 in this slot",
+   "note": "pulled from 12/15 17:30 for promoted logic-002 (logic-001 7,645 views); device topics underperform",
    "scheduled_note": "Scheduled in instagram.com 12/10 (replaces ROOM swap slot)"
   },
   {
@@ -3505,6 +3505,42 @@
    "manual_browser": true,
    "note": "daily 11:30 test slot (SY 12/8): copy of @todakunni \"초등학생은 1초\" nonsense; replaces ROOM 183",
    "scheduled_note": "Scheduled in instagram.com 12/10 (replaces ROOM swap slot)"
+  },
+  {
+   "id": "logic-002",
+   "kind": "promoted",
+   "title": "쿠키 도둑",
+   "answer": "3",
+   "dir": "rooms/logic-002",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-15T08:30:00Z",
+   "manual_browser": true,
+   "note": "promoted format (logic-001 7,645 views); @yuha.bba style; replaces loop-119"
+  },
+  {
+   "id": "count-001",
+   "kind": "test-slot",
+   "title": "정사각형 개수",
+   "answer": "2",
+   "dir": "rooms/count-001",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-16T02:30:00Z",
+   "manual_browser": true,
+   "note": "classic \"how many squares\" viral counting puzzle (mass comments, answer is one number); replaces ROOM 187"
+  },
+  {
+   "id": "diff-002",
+   "kind": "promoted",
+   "title": "부엌 틀린그림",
+   "answer": "1",
+   "dir": "rooms/diff-002",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-16T08:30:00Z",
+   "manual_browser": true,
+   "note": "promoted format (diff-001 1,456 views vs loops ~190); @dailyvisualpuzzle; replaces ROOM 188"
   }
  ]
 }
