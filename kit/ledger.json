@@ -2206,7 +2206,7 @@
    "mechanic": "round_trip_average_speed_harmonic_not_mean_3d",
    "answer": "3658",
    "date": "2026.12.17",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-17T02:30:00Z"
   },
   {
@@ -2215,7 +2215,7 @@
    "mechanic": "rope_around_ball_lift_gap_independent_of_size_3d",
    "answer": "3518",
    "date": "2026.12.17",
-   "status": "QUEUED",
+   "status": "HOLD",
    "post_at": "2026-12-17T08:30:00Z"
   },
   {
@@ -3541,6 +3541,30 @@
    "post_at": "2026-12-16T08:30:00Z",
    "manual_browser": true,
    "note": "promoted format (diff-001 1,456 views vs loops ~190); @dailyvisualpuzzle; replaces ROOM 188"
+  },
+  {
+   "id": "chosung-001",
+   "kind": "test-slot",
+   "title": "초성 정전기",
+   "answer": "정전기",
+   "dir": "rooms/chosung-001",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-17T02:30:00Z",
+   "manual_browser": true,
+   "note": "@jung_dabi 초성퀴즈 (word answer in comments, zero-cost to comment); replaces ROOM 190"
+  },
+  {
+   "id": "logic-003",
+   "kind": "promoted",
+   "title": "라벨 틀린 상자",
+   "answer": "3",
+   "dir": "rooms/logic-003",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-17T08:30:00Z",
+   "manual_browser": true,
+   "note": "promoted logic format (logic-001 7,645 views); classic mislabeled boxes puzzle; replaces ROOM 191"
   }
  ]
 }

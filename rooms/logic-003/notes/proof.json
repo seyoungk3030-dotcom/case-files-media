@@ -1,0 +1,6 @@
+{
+ "answer": 3,
+ "answer_text": "C 상자",
+ "why": "'사과+귤' 라벨(C)은 틀렸으니 C에는 한 종류만 들어 있어요. C에서 사과가 나오면 C는 사과, 그러면 '귤' 라벨 B는 섞인 상자, A는 귤이에요. 귤이 나와도 같은 방법으로 다 풀려요.",
+ "reference": "promoted logic format (logic-001 7,645 views); classic mislabeled boxes puzzle"
+}

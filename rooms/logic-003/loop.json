@@ -1,0 +1,21 @@
+{
+ "seed": 959,
+ "len": 10,
+ "sprite": "/home/user/case-files-media/rooms/logic-003/.build-3d/boxes.png",
+ "sprite_w": 880,
+ "hook": "라벨이 전부 틀렸다면?",
+ "question": [
+  "상자 3개 라벨이 모두 틀렸어요.",
+  "딱 한 번 꺼내 보고 다 맞히려면?"
+ ],
+ "options": [
+  "A 상자",
+  "B 상자",
+  "C 상자"
+ ],
+ "answer": 3,
+ "cta": "번호만 댓글로!",
+ "sub": "정답은 오늘 밤 ROOM에서",
+ "share": "추리 잘한다는 친구한테 보내기",
+ "brand": "퇴근 후 사건파일 · 두뇌퀴즈"
+}
