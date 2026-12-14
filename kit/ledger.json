@@ -2237,8 +2237,9 @@
    "mechanic": "produce_drying_water_percent_dry_mass_constant_weight_3d",
    "answer": "5349",
    "date": "2026.12.18",
-   "status": "QUEUED",
-   "post_at": "2026-12-18T02:30:00Z"
+   "status": "SCHEDULED_IG",
+   "post_at": "2026-12-18T02:30:00Z",
+   "manual_browser": true
   },
   {
    "room": 194,
@@ -2246,8 +2247,9 @@
    "mechanic": "store_deal_half_price_real_discount_over_items_taken_3d",
    "answer": "3251",
    "date": "2026.12.18",
-   "status": "QUEUED",
-   "post_at": "2026-12-18T08:30:00Z"
+   "status": "SCHEDULED_IG",
+   "post_at": "2026-12-18T08:30:00Z",
+   "manual_browser": true
   },
   {
    "room": 195,
@@ -2255,8 +2257,9 @@
    "mechanic": "water_mixing_temperature_volume_weighted_average_3d",
    "answer": "5374",
    "date": "2026.12.18",
-   "status": "QUEUED",
-   "post_at": "2026-12-18T11:30:00Z"
+   "status": "SCHEDULED_IG",
+   "post_at": "2026-12-18T11:30:00Z",
+   "manual_browser": true
   },
   {
    "room": 196,
@@ -2264,8 +2267,9 @@
    "mechanic": "fuel_economy_kmL_gain_vs_litres_saved_reciprocal_3d",
    "answer": "5251",
    "date": "2026.12.19",
-   "status": "QUEUED",
-   "post_at": "2026-12-19T02:30:00Z"
+   "status": "SCHEDULED_IG",
+   "post_at": "2026-12-19T02:30:00Z",
+   "manual_browser": true
   },
   {
    "room": 197,
@@ -2273,8 +2277,9 @@
    "mechanic": "rolling_wheel_point_ground_speed_top_double_contact_zero_3d",
    "answer": "6028",
    "date": "2026.12.19",
-   "status": "QUEUED",
-   "post_at": "2026-12-19T08:30:00Z"
+   "status": "SCHEDULED_IG",
+   "post_at": "2026-12-19T08:30:00Z",
+   "manual_browser": true
   },
   {
    "room": 198,
@@ -2282,8 +2287,9 @@
    "mechanic": "lift_scale_apparent_weight_accel_not_direction_watermelon_3d",
    "answer": "6564",
    "date": "2026.12.19",
-   "status": "QUEUED",
-   "post_at": "2026-12-19T11:30:00Z"
+   "status": "SCHEDULED_IG",
+   "post_at": "2026-12-19T11:30:00Z",
+   "manual_browser": true
   },
   {
    "room": 199,
