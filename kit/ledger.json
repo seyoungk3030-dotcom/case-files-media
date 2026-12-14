@@ -2297,8 +2297,9 @@
    "mechanic": "ladder_slide_down_wall_top_drop_pythagoras_not_equal_pull_3d",
    "answer": "1214",
    "date": "2026.12.20",
-   "status": "QUEUED",
-   "post_at": "2026-12-20T02:30:00Z"
+   "status": "SCHEDULED_IG",
+   "post_at": "2026-12-20T02:30:00Z",
+   "manual_browser": true
   },
   {
    "room": 200,
@@ -2306,8 +2307,9 @@
    "mechanic": "river_hat_overboard_water_frame_catch_time_current_irrelevant_3d",
    "answer": "4734",
    "date": "2026.12.20",
-   "status": "QUEUED",
-   "post_at": "2026-12-20T08:30:00Z"
+   "status": "SCHEDULED_IG",
+   "post_at": "2026-12-20T08:30:00Z",
+   "manual_browser": true
   },
   {
    "room": 201,
@@ -2315,8 +2317,9 @@
    "mechanic": "torch_count_inverse_square_distance_brightness_3d",
    "answer": "4982",
    "date": "2026.12.20",
-   "status": "QUEUED",
-   "post_at": "2026-12-20T11:30:00Z"
+   "status": "SCHEDULED_IG",
+   "post_at": "2026-12-20T11:30:00Z",
+   "manual_browser": true
   },
   {
    "room": 202,
