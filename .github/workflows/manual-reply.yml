@@ -1,0 +1,28 @@
+# Build-slot helper: list unanswered comments or post one hand-written reply, using the repo secret token.
+name: manual-reply
+on:
+  workflow_dispatch:
+    inputs:
+      mode: {description: 'list or reply', required: true, default: 'list'}
+      comment_id: {description: 'comment id (reply mode)', required: false, default: ''}
+      text: {description: 'reply text (reply mode)', required: false, default: ''}
+permissions:
+  contents: read
+concurrency:
+  group: comment-replies
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          MODE: ${{ inputs.mode }}
+          CID: ${{ inputs.comment_id }}
+          TEXT: ${{ inputs.text }}
+        run: python3 -I kit/manual_reply.py "$MODE" "$CID" "$TEXT"
