@@ -3658,7 +3658,7 @@
    "answer": "2",
    "dir": "rooms/chalk-001",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-16T02:30:00Z",
    "manual_browser": true,
    "note": "new visual style test (SY 12/15: new format every day); replaces count-001 (same question)"
@@ -3670,7 +3670,7 @@
    "answer": "정전기",
    "dir": "rooms/chat-001",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-17T02:30:00Z",
    "manual_browser": true,
    "note": "new visual style test (SY 12/15: new format every day); replaces chosung-001 (same question)"
@@ -3682,7 +3682,7 @@
    "answer": "3",
    "dir": "rooms/sheet-001",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-18T02:30:00Z",
    "manual_browser": true,
    "note": "new visual style test (SY 12/15: new format every day); replaces fold-001 (same question)"
