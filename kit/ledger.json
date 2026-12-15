@@ -2128,9 +2128,10 @@
    "mechanic": "shoes_left_right_pairs_top_view_mirror_shape_3d",
    "answer": "2310",
    "date": "2026.12.14",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-14T11:30:00Z",
-   "note": " 12/10: IG schedule re-added with refreshed caption (11:30/17:30 answers)."
+   "note": " 12/10: IG schedule re-added with refreshed caption (11:30/17:30 answers).",
+   "reel_url": "https://www.instagram.com/reel/Dg7WeXOzcDI/"
   },
   {
    "room": 183,
@@ -3364,11 +3365,12 @@
    "title": "빈 전자레인지",
    "answer": "2",
    "dir": "rooms/loop-117",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-14T08:30:00Z",
    "manual_browser": true,
    "note": "re-hooked; replaces ROOM 181 in this slot",
-   "scheduled_note": "Scheduled in instagram.com 12/10 (replaces ROOM swap slot)"
+   "scheduled_note": "Scheduled in instagram.com 12/10 (replaces ROOM swap slot)",
+   "reel_url": "https://www.instagram.com/reel/Dg7Bym4T3EA/"
   },
   {
    "id": "loop-118",
