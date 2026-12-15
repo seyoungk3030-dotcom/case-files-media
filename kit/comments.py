@@ -84,15 +84,26 @@ def loop_answer(m):
     except (KeyError, ValueError, OSError):
         return None
     for e in L.get('extra', []):
-        if e.get('kind') in ('loop', 'test-slot') and e.get('post_at') and str(e.get('answer')) in ('1', '2', '3', '4'):
+        if e.get('kind') in ('loop', 'test-slot', 'promoted') and e.get('post_at') and str(e.get('answer')) in ('1', '2', '3', '4'):
             at = datetime.fromisoformat(e['post_at'].replace('Z', '+00:00'))
             if abs((ts - at).total_seconds()) < 900:
+                LETTERS.clear()
+                try:  # single-letter options (e.g. ['C','A','B',...]) let a bare "A" comment count as that option
+                    opts = json.load(open(os.path.join(KIT, '..', e['dir'], 'loop.json'))).get('options', [])
+                    LETTERS.update({o.strip().upper(): str(i + 1) for i, o in enumerate(opts) if len(o.strip()) == 1})
+                except (KeyError, OSError, ValueError):
+                    pass
                 return str(e['answer'])
     return None
 
 
+LETTERS = {}
+
+
 def pick(text):
-    t = re.sub(r'[\s.!?~번]', '', text or '')
+    t = re.sub(r'[\s.!?~번]|입니다$|이요$|요$', '', text or '').upper()
+    if t in LETTERS:
+        return LETTERS[t]
     return t if t in ('1', '2', '3', '4') else None
 
 
