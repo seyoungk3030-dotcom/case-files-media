@@ -3031,9 +3031,10 @@
    "answer": 1,
    "dir": "rooms/loop-014",
    "video": "rooms/loop-014/loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-15T05:00:00Z",
-   "solution": "rooms/loop-014/notes/solution.txt"
+   "solution": "rooms/loop-014/notes/solution.txt",
+   "reel_url": "https://www.instagram.com/reel/Dg9OmJcTsLs/"
   },
   {
    "id": "test-003",
@@ -3533,11 +3534,12 @@
    "answer": "3",
    "dir": "rooms/kids-001",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-15T02:30:00Z",
    "manual_browser": true,
    "note": "daily 11:30 test slot (SY 12/8): copy of @todakunni \"초등학생은 1초\" nonsense; replaces ROOM 183",
-   "scheduled_note": "Scheduled in instagram.com 12/10 (replaces ROOM swap slot)"
+   "scheduled_note": "Scheduled in instagram.com 12/10 (replaces ROOM swap slot)",
+   "reel_url": "https://www.instagram.com/reel/Dg89bVbzTN-/"
   },
   {
    "id": "logic-002",
