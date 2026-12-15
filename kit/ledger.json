@@ -3562,10 +3562,10 @@
    "answer": "2",
    "dir": "rooms/count-001",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-16T02:30:00Z",
    "manual_browser": true,
-   "note": "classic \"how many squares\" viral counting puzzle (mass comments, answer is one number); replaces ROOM 187"
+   "note": "classic \"how many squares\" viral counting puzzle (mass comments, answer is one number); replaces ROOM 187 | HOLD 12/15: re-skinned as chalk-001 (new visual style)"
   },
   {
    "id": "diff-002",
@@ -3586,10 +3586,10 @@
    "answer": "정전기",
    "dir": "rooms/chosung-001",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-17T02:30:00Z",
    "manual_browser": true,
-   "note": "@jung_dabi 초성퀴즈 (word answer in comments, zero-cost to comment); replaces ROOM 190"
+   "note": "@jung_dabi 초성퀴즈 (word answer in comments, zero-cost to comment); replaces ROOM 190 | HOLD 12/15: re-skinned as chat-001 (new visual style)"
   },
   {
    "id": "logic-003",
@@ -3610,10 +3610,10 @@
    "answer": "3",
    "dir": "rooms/fold-001",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-18T02:30:00Z",
    "manual_browser": true,
-   "note": "new test: estimation/scale guess; replaces ROOM 193"
+   "note": "new test: estimation/scale guess; replaces ROOM 193 | HOLD 12/15: re-skinned as sheet-001 (new visual style)"
   },
   {
    "id": "logic-004",
@@ -3650,6 +3650,42 @@
    "post_at": "2026-12-15T10:00:00Z",
    "manual_browser": true,
    "note": "SY 12/15 asked to post a new-style test today; first new visual style (dossier); extra at 19:00 KST"
+  },
+  {
+   "id": "chalk-001",
+   "kind": "test-slot",
+   "title": "칠판 정사각형 개수",
+   "answer": "2",
+   "dir": "rooms/chalk-001",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-16T02:30:00Z",
+   "manual_browser": true,
+   "note": "new visual style test (SY 12/15: new format every day); replaces count-001 (same question)"
+  },
+  {
+   "id": "chat-001",
+   "kind": "test-slot",
+   "title": "단톡방 초성퀴즈",
+   "answer": "정전기",
+   "dir": "rooms/chat-001",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-17T02:30:00Z",
+   "manual_browser": true,
+   "note": "new visual style test (SY 12/15: new format every day); replaces chosung-001 (same question)"
+  },
+  {
+   "id": "sheet-001",
+   "kind": "test-slot",
+   "title": "모의고사 종이 접기",
+   "answer": "3",
+   "dir": "rooms/sheet-001",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-18T02:30:00Z",
+   "manual_browser": true,
+   "note": "new visual style test (SY 12/15: new format every day); replaces fold-001 (same question)"
   }
  ]
 }

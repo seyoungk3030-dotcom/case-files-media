@@ -1,0 +1,4 @@
+{"theme": "chalk", "seed": 435, "len": 9, "case": "002", "grid": true,
+ "hook": "대부분 9라고 해요", "question": ["칠판 속 정사각형은", "모두 몇 개?"],
+ "options": ["9", "14", "10", "13"], "answer": 2,
+ "cta": "번호만 댓글로!", "sub": "정답은 오늘 밤 ROOM에서", "share": "눈 좋다는 친구한테 보내기"}

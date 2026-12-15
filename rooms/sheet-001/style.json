@@ -1,0 +1,6 @@
+{"theme": "sheet", "seed": 507, "len": 10, "case": "004", "period": "3", "qnum": "7",
+ "sprite": "/home/user/case-files-media/rooms/fold-001/.build-3d/fold.png", "sprite_w": 640,
+ "hook": "직감으로 찍어 보세요, 대부분 틀려요",
+ "question": ["두께 0.1mm 종이를 반으로 50번", "접을 수 있다면, 두께는?"],
+ "options": ["에베레스트 높이", "지구에서 달까지", "지구에서 태양 근처까지"], "answer": 3,
+ "cta": "번호만 댓글로!", "sub": "정답은 오늘 밤 ROOM에서", "share": "감 좋다는 친구한테 보내기"}

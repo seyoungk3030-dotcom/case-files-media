@@ -1,0 +1,7 @@
+{
+ "answer": 3,
+ "answer_text": "지구에서 태양 근처까지",
+ "why": "접을 때마다 두께가 2배라서 0.1mm × 2의 50제곱 ≈ 1억 1천만 km예요. 달(38만 km)은 한참 넘고, 태양까지(1억 5천만 km)의 4분의 3쯤 돼요.",
+ "reference": "test format: estimation/'guess the scale' quiz (exponential paper fold); new format",
+ "style": "모의고사 style (kit/style_cards.py); same question as fold-001, re-skinned per SY 12/15 (new visual format every day)"
+}
