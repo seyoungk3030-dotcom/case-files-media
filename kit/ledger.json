@@ -3606,7 +3606,7 @@
    "answer": "3",
    "dir": "rooms/fold-001",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-18T02:30:00Z",
    "manual_browser": true,
    "note": "new test: estimation/scale guess; replaces ROOM 193"
@@ -3618,7 +3618,7 @@
    "answer": "1",
    "dir": "rooms/logic-004",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-18T05:00:00Z",
    "manual_browser": true,
    "note": "promoted logic format at 14:00 (slot taken over from build thread); replaces loop-017"
@@ -3630,7 +3630,7 @@
    "answer": "2",
    "dir": "rooms/diff-003",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-18T08:30:00Z",
    "manual_browser": true,
    "note": "promoted diff format; replaces ROOM 194"
