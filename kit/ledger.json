@@ -2328,8 +2328,9 @@
    "mechanic": "fall_time_sqrt_height_sideways_throw_and_weight_irrelevant_3d",
    "answer": "3142",
    "date": "2026.12.21",
-   "status": "QUEUED",
-   "post_at": "2026-12-21T02:30:00Z"
+   "status": "SCHEDULED_IG",
+   "post_at": "2026-12-21T02:30:00Z",
+   "manual_browser": true
   },
   {
    "room": 203,
@@ -2337,8 +2338,9 @@
    "mechanic": "monty_hall_host_opens_goat_switch_doubles_win_rate_3d",
    "answer": "3663",
    "date": "2026.12.21",
-   "status": "QUEUED",
-   "post_at": "2026-12-21T08:30:00Z"
+   "status": "SCHEDULED_IG",
+   "post_at": "2026-12-21T08:30:00Z",
+   "manual_browser": true
   },
   {
    "room": 204,
@@ -2346,8 +2348,9 @@
    "mechanic": "thunder_flash_seconds_div3_km_not_one_per_second_3d",
    "answer": "3214",
    "date": "2026.12.21",
-   "status": "QUEUED",
-   "post_at": "2026-12-21T11:30:00Z"
+   "status": "SCHEDULED_IG",
+   "post_at": "2026-12-21T11:30:00Z",
+   "manual_browser": true
   },
   {
    "room": 205,
