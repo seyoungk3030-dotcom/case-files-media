@@ -2360,8 +2360,9 @@
    "mechanic": "bike_chain_front_rear_teeth_ratio_wheel_turns_not_one_to_one_3d",
    "answer": "4215",
    "date": "2026.12.22",
-   "status": "QUEUED",
-   "post_at": "2026-12-22T02:30:00Z"
+   "status": "SCHEDULED_IG",
+   "post_at": "2026-12-22T02:30:00Z",
+   "manual_browser": true
   },
   {
    "room": 206,
@@ -2378,8 +2379,9 @@
    "mechanic": "escalator_walk_up_footsteps_N_w_over_w_plus_e_not_N_3d",
    "answer": "6849",
    "date": "2026.12.22",
-   "status": "QUEUED",
-   "post_at": "2026-12-22T11:30:00Z"
+   "status": "SCHEDULED_IG",
+   "post_at": "2026-12-22T11:30:00Z",
+   "manual_browser": true
   },
   {
    "room": 208,
