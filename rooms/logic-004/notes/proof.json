@@ -1,0 +1,1 @@
+{"answer": 1, "answer_text": "저울 2번", "why": "3개씩 세 묶음으로 나눠 두 묶음을 올려요. 기울면 무거운 쪽, 같으면 남은 묶음에 가짜가 있어요. 그 3개 중 2개를 다시 올리면 같은 방법으로 가짜가 나와서 딱 2번이면 돼요.", "reference": "promoted logic format (logic-001 7,646 views, 3 follows); classic 9-coin balance puzzle"}

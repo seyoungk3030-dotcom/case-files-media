@@ -1,0 +1,6 @@
+{"seed": 412, "len": 10, "sprite": "/home/user/case-files-media/rooms/logic-004/.build-3d/coins.png", "sprite_w": 860,
+ "hook": "가짜 금화 찾기, 머리 쓰는 사람만",
+ "question": ["금화 9개 중 1개만 더 무거운 가짜.", "양팔 저울 최소 몇 번이면 찾을까?"],
+ "options": ["2번", "3번", "4번"], "answer": 1,
+ "cta": "번호만 댓글로!", "sub": "정답은 오늘 밤 ROOM에서", "share": "머리 좋은 친구한테 보내기",
+ "brand": "퇴근 후 사건파일 · 두뇌퀴즈"}

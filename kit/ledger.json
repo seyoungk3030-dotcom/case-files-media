@@ -2238,9 +2238,10 @@
    "mechanic": "produce_drying_water_percent_dry_mass_constant_weight_3d",
    "answer": "5349",
    "date": "2026.12.18",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-18T02:30:00Z",
-   "manual_browser": true
+   "manual_browser": true,
+   "note": " HOLD 12/15: slot replaced by fold-001"
   },
   {
    "room": 194,
@@ -2248,9 +2249,10 @@
    "mechanic": "store_deal_half_price_real_discount_over_items_taken_3d",
    "answer": "3251",
    "date": "2026.12.18",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-18T08:30:00Z",
-   "manual_browser": true
+   "manual_browser": true,
+   "note": " HOLD 12/15: slot replaced by diff-003"
   },
   {
    "room": 195,
@@ -3137,10 +3139,11 @@
    "answer": 2,
    "dir": "rooms/loop-017",
    "video": "rooms/loop-017/loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-18T05:00:00Z",
    "solution": "rooms/loop-017/notes/solution.txt",
-   "manual_browser": true
+   "manual_browser": true,
+   "note": "HOLD 12/14: 14:00 slot moved to proven formats (replaced by logic-004)"
   },
   {
    "id": "test-005",
@@ -3595,6 +3598,42 @@
    "post_at": "2026-12-17T08:30:00Z",
    "manual_browser": true,
    "note": "promoted logic format (logic-001 7,645 views); classic mislabeled boxes puzzle; replaces ROOM 191"
+  },
+  {
+   "id": "fold-001",
+   "kind": "test-slot",
+   "title": "종이 50번 접기",
+   "answer": "3",
+   "dir": "rooms/fold-001",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-18T02:30:00Z",
+   "manual_browser": true,
+   "note": "new test: estimation/scale guess; replaces ROOM 193"
+  },
+  {
+   "id": "logic-004",
+   "kind": "promoted",
+   "title": "가짜 금화 9개",
+   "answer": "1",
+   "dir": "rooms/logic-004",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-18T05:00:00Z",
+   "manual_browser": true,
+   "note": "promoted logic format at 14:00 (slot taken over from build thread); replaces loop-017"
+  },
+  {
+   "id": "diff-003",
+   "kind": "promoted",
+   "title": "눈사람 틀린그림",
+   "answer": "2",
+   "dir": "rooms/diff-003",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-18T08:30:00Z",
+   "manual_browser": true,
+   "note": "promoted diff format; replaces ROOM 194"
   }
  ]
 }
