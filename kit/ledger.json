@@ -3646,7 +3646,7 @@
    "answer": "2",
    "dir": "rooms/dossier-001",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-15T10:00:00Z",
    "manual_browser": true,
    "note": "SY 12/15 asked to post a new-style test today; first new visual style (dossier); extra at 19:00 KST"
