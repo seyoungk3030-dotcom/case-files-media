@@ -2360,8 +2360,9 @@
    "mechanic": "bike_chain_front_rear_teeth_ratio_wheel_turns_not_one_to_one_3d",
    "answer": "4215",
    "date": "2026.12.22",
-   "status": "QUEUED",
-   "post_at": "2026-12-22T02:30:00Z"
+   "status": "SCHEDULED_IG",
+   "post_at": "2026-12-22T02:30:00Z",
+   "manual_browser": true
   },
   {
    "room": 206,
@@ -2378,8 +2379,9 @@
    "mechanic": "escalator_walk_up_footsteps_N_w_over_w_plus_e_not_N_3d",
    "answer": "6849",
    "date": "2026.12.22",
-   "status": "QUEUED",
-   "post_at": "2026-12-22T11:30:00Z"
+   "status": "SCHEDULED_IG",
+   "post_at": "2026-12-22T11:30:00Z",
+   "manual_browser": true
   },
   {
    "room": 208,
@@ -3031,9 +3033,10 @@
    "answer": 1,
    "dir": "rooms/loop-014",
    "video": "rooms/loop-014/loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-15T05:00:00Z",
-   "solution": "rooms/loop-014/notes/solution.txt"
+   "solution": "rooms/loop-014/notes/solution.txt",
+   "reel_url": "https://www.instagram.com/reel/Dg9OmJcTsLs/"
   },
   {
    "id": "test-003",
@@ -3533,11 +3536,12 @@
    "answer": "3",
    "dir": "rooms/kids-001",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-15T02:30:00Z",
    "manual_browser": true,
    "note": "daily 11:30 test slot (SY 12/8): copy of @todakunni \"초등학생은 1초\" nonsense; replaces ROOM 183",
-   "scheduled_note": "Scheduled in instagram.com 12/10 (replaces ROOM swap slot)"
+   "scheduled_note": "Scheduled in instagram.com 12/10 (replaces ROOM swap slot)",
+   "reel_url": "https://www.instagram.com/reel/Dg89bVbzTN-/"
   },
   {
    "id": "logic-002",
@@ -3606,7 +3610,7 @@
    "answer": "3",
    "dir": "rooms/fold-001",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-18T02:30:00Z",
    "manual_browser": true,
    "note": "new test: estimation/scale guess; replaces ROOM 193"
@@ -3618,7 +3622,7 @@
    "answer": "1",
    "dir": "rooms/logic-004",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-18T05:00:00Z",
    "manual_browser": true,
    "note": "promoted logic format at 14:00 (slot taken over from build thread); replaces loop-017"
@@ -3630,7 +3634,7 @@
    "answer": "2",
    "dir": "rooms/diff-003",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-18T08:30:00Z",
    "manual_browser": true,
    "note": "promoted diff format; replaces ROOM 194"
