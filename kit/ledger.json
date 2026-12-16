@@ -3740,7 +3740,7 @@
    "answer": "3",
    "dir": "rooms/story-001",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-17T05:00:00Z",
    "manual_browser": true,
    "note": "SY 12/16 asked for story/fun element to turn views into follows; recurring detective + episode number + next-case teaser; extra 19:00 KST | 12/16: 퇴근 탐정 사건 #1, moved to 12/17 14:00 (replaces loop-016); delete the 19:00 extra in IG"
@@ -3752,7 +3752,7 @@
    "answer": "2",
    "dir": "rooms/case-002",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-17T08:30:00Z",
    "manual_browser": true,
    "note": "퇴근 탐정 series #2; replaces logic-003"
@@ -3764,7 +3764,7 @@
    "answer": "1",
    "dir": "rooms/case-003",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-18T02:30:00Z",
    "manual_browser": true,
    "note": "퇴근 탐정 series #3; replaces sheet-001; teaser -> #4 엘리베이터에 갇힌 세 사람"
