@@ -1,1 +1,7 @@
-{"answer": 3, "answer_text": "C", "why": "정전 중이라 전자레인지는 켜질 수 없어요. 그래서 '전자레인지로 도시락 데웠다'는 C가 거짓말이에요. 계단으로 편의점(A), 휴대폰 불빛으로 책(B)은 정전 중에도 가능해요.", "reference": "recurring-detective story mysteries (Detective Mehul 1.7M subs; 명탐정 쿠키) + next-case teaser for follows", "style": "story: title card, 3 story beats over night office with detective character, statements, next-case teaser (kit/style_story.py)"}
+{
+ "answer": 3,
+ "answer_text": "C",
+ "why": "정전 중이라 전자레인지는 켜질 수 없어요. 그래서 '전자레인지로 도시락 데웠다'는 C가 거짓말이에요. 계단으로 편의점(A), 휴대폰 불빛으로 책(B)은 정전 중에도 가능해요.",
+ "reference": "recurring-detective story mysteries (Detective Mehul 1.7M subs; 명탐정 쿠키) + next-case teaser for follows",
+ "style": "story series with narration + signature sound (kit/style_story.py)"
+}

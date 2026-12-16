@@ -1,0 +1,7 @@
+{
+ "answer": 2,
+ "answer_text": "B",
+ "why": "A와 C는 '6시에 A, C가 회의실에 같이 있었다'로 말이 맞아요. B만 'C랑 엘리베이터에 있었다'고 해서 C 말과 부딪혀요. 거짓말은 한 명뿐이니 B가 거짓말, 범인은 B예요.",
+ "reference": "퇴근 탐정 series (story-first, recurring detective, next-case teaser)",
+ "style": "story series with narration + signature sound (kit/style_story.py)"
+}

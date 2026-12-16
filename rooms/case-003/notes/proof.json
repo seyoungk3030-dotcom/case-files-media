@@ -1,0 +1,7 @@
+{
+ "answer": 1,
+ "answer_text": "B",
+ "why": "C가 진실이면 A, B가 둘 다 거짓말쟁이인데, 그러면 A의 'B는 거짓말쟁이'가 참이 돼서 모순이에요. 그래서 C는 거짓말쟁이, 그러면 B의 'C는 거짓말쟁이'가 참이라 B가 진실, A는 거짓말쟁이예요.",
+ "reference": "퇴근 탐정 series; classic knights-and-knaves",
+ "style": "story series with narration + signature sound (kit/style_story.py)"
+}

@@ -26,6 +26,62 @@ def office(rng):
     return im
 
 
+def meeting(rng):
+    im = Image.new('RGBA', (W, H), (34, 38, 52, 255)); d = ImageDraw.Draw(im)
+    d.rectangle([0, 0, W, 1250], fill=(52, 58, 76, 255))
+    d.rectangle([140, 330, 940, 820], fill=(235, 238, 242, 255)); d.rectangle([130, 320, 950, 330], fill=(150, 155, 165, 255))
+    for k, (x0, y0, x1, y1) in enumerate([(200, 420, 480, 440), (200, 500, 620, 520), (200, 580, 400, 600)]): d.rectangle([x0, y0, x1, y1], fill=(90, 120, 200, 255))
+    d.ellipse([640, 450, 860, 670], outline=(220, 70, 70, 255), width=10); d.text((750, 560), '6:00', font=S.F('Black', 60), fill=(220, 70, 70), anchor='mm')
+    d.polygon([(60, 1250), (1020, 1250), (1080, 1600), (0, 1600)], fill=(110, 80, 56, 255))
+    for x in (150, 420, 690):
+        d.rounded_rectangle([x, 1060, x + 200, 1250], 30, fill=(40, 44, 60, 255))
+    d.rounded_rectangle([460, 1330, 640, 1430], 12, fill=(250, 245, 230, 255)); d.text((550, 1380), '회식비', font=S.F('Bold', 36), fill=(160, 40, 40), anchor='mm')
+    d.rectangle([0, 1600, W, H], fill=(28, 30, 40, 255))
+    return im
+
+
+def subway(rng):
+    im = Image.new('RGBA', (W, H), (60, 66, 76, 255)); d = ImageDraw.Draw(im)
+    d.rectangle([0, 0, W, 180], fill=(200, 205, 212, 255))
+    for x in range(40, W, 340):
+        d.rounded_rectangle([x, 300, x + 300, 760], 30, fill=(10, 12, 20, 255))
+        for k in range(5):
+            y = int(rng.integers(320, 740)); d.line([(x + 10, y), (x + 290, y + 8)], fill=(255, 190, 90, 255), width=3)
+    d.rectangle([0, 820, W, 1220], fill=(150, 160, 175, 255))
+    d.rectangle([0, 1100, W, 1300], fill=(60, 120, 200, 255)); d.rectangle([0, 1300, W, 1340], fill=(40, 80, 150, 255))
+    for x in (250, 830): d.rectangle([x, 180, x + 22, 1600], fill=(210, 215, 222, 255))
+    d.rectangle([0, 1340, W, H], fill=(90, 92, 98, 255))
+    d.rounded_rectangle([380, 1420, 560, 1520], 16, fill=(120, 70, 40, 255)); d.text((470, 1470), '?', font=S.F('Black', 70), fill=(255, 220, 120), anchor='mm')
+    d.rectangle([0, 190, W, 260], fill=(30, 34, 44, 255)); d.text((W / 2, 225), '막차 · 23:58', font=S.F('Bold', 40), fill=(255, 120, 80), anchor='mm')
+    return im
+
+
+SCENES = {'office': office, 'meeting': meeting, 'subway': subway}
+
+
+def load_wav(path, sr, tempo=1.25):
+    import wave, subprocess
+    fast = path[:-4] + f'.x{tempo}.wav'
+    if not os.path.exists(fast) or os.path.getmtime(fast) < os.path.getmtime(path):
+        subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', path, '-filter:a', f'atempo={tempo}', '-ac', '1', '-c:a', 'pcm_s16le', fast], check=True)
+    with wave.open(fast) as w:
+        n = w.getnframes(); a = np.frombuffer(w.readframes(n), dtype=np.int16 if w.getsampwidth() == 2 else np.int32).astype(np.float32)
+        ch = w.getnchannels(); r = w.getframerate()
+    if ch > 1: a = a.reshape(-1, ch).mean(1)
+    a /= np.abs(a).max() + 1e-6
+    return np.interp(np.arange(int(len(a) * sr / r)) * r / sr, np.arange(len(a)), a)
+
+
+def signature(sr):
+    """퇴근 후 사건파일 signature: typewriter ding + stamp thud + two low notes."""
+    t = np.arange(int(1.2 * sr)) / sr; out = np.zeros_like(t)
+    ding = 0.5 * np.sin(2 * np.pi * 2093 * t) * np.exp(-t / 0.25); out += ding
+    a = int(0.28 * sr); tt = t[:len(t) - a]; out[a:] += 0.9 * np.sin(2 * np.pi * 65 * tt) * np.exp(-tt / 0.12)
+    for st, f in ((0.45, 220.0), (0.7, 174.6)):
+        b = int(st * sr); tt = t[:len(t) - b]; out[b:] += 0.35 * (np.sin(2 * np.pi * f * tt) + 0.5 * np.sin(2 * np.pi * 2 * f * tt)) * np.exp(-tt / 0.35)
+    return out
+
+
 def detective():
     im = Image.new('RGBA', (300, 420)); d = ImageDraw.Draw(im)
     d.polygon([(60, 420), (240, 420), (220, 200), (80, 200)], fill=(150, 110, 70, 255))   # trench coat
@@ -38,23 +94,31 @@ def detective():
 
 def build(ep):
     v = json.load(open(f'{ep}/story.json')); os.makedirs(f'{ep}/.build-loop', exist_ok=True)
-    rng = np.random.default_rng(v.get('seed', 1)); LEN = float(v.get('len', 16)); F = S.F
-    bg = office(rng); det = detective()
-    beats = v['beats']; t_beat = [1.6 + k * 1.6 for k in range(len(beats))]; t_sus = t_beat[-1] + 1.8
-    t_q = t_sus + 1.2 * len(v['statements']) + 0.6; t_next = LEN - 2.6
+    rng = np.random.default_rng(v.get('seed', 1)); F = S.F
+    bg = SCENES[v.get('scene', 'office')](rng); det = detective()
+    beats = v['beats']; SR = R.SR
+    nd = f'{ep}/.build-story'; VO = {k: load_wav(f'{nd}/{k}.wav', SR) for k in v.get('narration', {}) if os.path.exists(f'{nd}/{k}.wav')}
+    dur = lambda k, dflt: len(VO[k]) / SR if k in VO else dflt
+    T_TITLE = max(2.0, 0.25 + dur('intro', 1.4) + 0.3); t = T_TITLE; t_beat = []
+    for k in range(len(beats)): t_beat.append(t); t += max(1.4, dur(f'b{k}', 1.4) + 0.15)
+    t_sus = t + 0.2; t_q = t_sus + 1.2 * len(v['statements']) + 0.5
+    t_next = t_q + dur('q', 2.5) + 2.2; LEN = t_next + max(2.6, dur('next', 2.4) + 0.4)
+    LEN = round(LEN * FPS) / FPS
 
     def typed(s, t0, t, cps=18): return s[:max(0, int((t - t0) * cps))]
 
     def frame(t):
-        if t < 1.6:   # title card
+        if t < T_TITLE:   # title card
             fr = Image.new('RGBA', (W, H), BG); d = ImageDraw.Draw(fr)
             d.text((W / 2, 700), '퇴근 후 사건파일', font=F('Bold', 46), fill=(170, 170, 180), anchor='mm')
             d.text((W / 2, 820), f"퇴근 탐정 사건 #{v['ep']}", font=F('Black', 92), fill=YEL, anchor='mm')
             d.text((W / 2, 950), v['title'], font=F('ExtraBold', 70), fill=WH, anchor='mm')
             d.text((W / 2, 1150), v['hook'], font=F('Bold', 46), fill=RED, anchor='mm')
+            if v.get('level'):
+                d.rounded_rectangle([W / 2 - 130, 520, W / 2 + 130, 600], 40, fill=RED); d.text((W / 2, 560), f"LEVEL {v['level']}", font=F('Black', 44), fill=WH, anchor='mm')
             return fr
         fr = bg.copy(); d = ImageDraw.Draw(fr)
-        d.rounded_rectangle([30, 40, 500, 110], 16, fill=(0, 0, 0, 255)); d.text((55, 75), f"퇴근 탐정 사건 #{v['ep']} · {v['title']}", font=F('Bold', 32), fill=YEL, anchor='lm')
+        d.rounded_rectangle([30, 40, 30 + 40 + d.textlength(f"사건 #{v['ep']} · LV.{v.get('level', 1)} · {v['title']}", font=F('Bold', 32)), 110], 16, fill=(0, 0, 0, 255)); d.text((55, 75), f"사건 #{v['ep']} · LV.{v.get('level', 1)} · {v['title']}", font=F('Bold', 32), fill=YEL, anchor='lm')
         if t < t_sus:   # story beats as subtitles, detective on the right
             fr.alpha_composite(det, (W - 340, 880 + int(6 * math.sin(t * 3))))
             for k, b in enumerate(beats):
@@ -83,15 +147,21 @@ def build(ep):
             d.rectangle([0, yy, W, yy + 360], fill=(230, 60, 60, 255))
             d.text((W / 2, yy + 80), f"다음 사건 #{v['ep'] + 1}", font=F('Black', 60), fill=WH, anchor='mm')
             d.text((W / 2, yy + 160), v['next'], font=F('Bold', 48), fill=WH, anchor='mm')
-            d.text((W / 2, yy + 250), '팔로우하고 다음 사건 받기', font=F('ExtraBold', 50), fill=(255, 235, 140, 255), anchor='mm')
+            d.text((W / 2, yy + 250), '팔로우하고 기다려 주세요', font=F('ExtraBold', 50), fill=(255, 235, 140, 255), anchor='mm')
         return fr
 
-    n = int(LEN * R.SR); m = R.bgm(LEN + 1.0, v.get('seed', 1)); mix = m[:n].copy() * 0.4
-    L = int(0.02 * R.SR); click = 0.2 * rng.standard_normal(L) * np.exp(-np.arange(L) / (0.004 * R.SR))
-    for t0 in t_beat + [t_sus + k * 1.2 for k in range(len(v['statements']))]:
-        for q in np.arange(t0, t0 + 1.0, 0.07): a = int(q * R.SR); mix[a:a + L] += click
-    Lh = int(0.6 * R.SR); tt = np.arange(Lh) / R.SR; hit = 0.7 * np.sin(2 * np.pi * 110 * tt) * np.exp(-tt / 0.2)
-    for t0 in (0.05, t_q, t_next): a = int(t0 * R.SR); mix[a:a + Lh] += hit[:len(mix[a:a + Lh])]
+    n = int(LEN * SR); m = R.bgm(LEN + 1.0, v.get('seed', 1)); mix = m[:n].copy() * 0.22
+    def add(sig, at, g=1.0):
+        a = int(at * SR); seg = sig[:max(0, n - a)]; mix[a:a + len(seg)] += g * seg
+    add(signature(SR), 0.0, 0.9)
+    L = int(0.02 * SR); click = 0.15 * rng.standard_normal(L) * np.exp(-np.arange(L) / (0.004 * SR))
+    for t0 in [t_sus + k * 1.2 for k in range(len(v['statements']))]:
+        for q in np.arange(t0, t0 + 1.0, 0.07): add(click, q)
+    Lt = int(0.04 * SR); tone = 0.2 * np.sin(2 * np.pi * 1500 * np.arange(Lt) / SR) * np.exp(-np.arange(Lt) / (0.01 * SR))
+    for q in np.arange(t_q + dur('q', 2.5) + 0.2, t_next, 0.5): add(tone, q)
+    add(signature(SR)[:int(0.6 * SR)], t_next, 0.7)
+    for k, at in [('intro', 0.25)] + [(f'b{i}', tb + 0.05) for i, tb in enumerate(t_beat)] + [('q', t_q + 0.1), ('next', t_next + 0.25)]:
+        if k in VO: add(VO[k], at, 1.6)
     write_av(f'{ep}/loop.mp4', frame, LEN, norm(mix), {'start': 0.9, 'story': t_sus - 0.1, 'q': t_next - 0.2, 'end': LEN - 1 / FPS}, f'{ep}/.build-loop')
     print('story ok')
 

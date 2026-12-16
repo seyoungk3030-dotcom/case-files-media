@@ -3133,10 +3133,11 @@
    "answer": 2,
    "dir": "rooms/loop-016",
    "video": "rooms/loop-016/loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-17T05:00:00Z",
    "solution": "rooms/loop-016/notes/solution.txt",
-   "manual_browser": true
+   "manual_browser": true,
+   "note": "HOLD 12/16: replaced by 퇴근 탐정 series"
   },
   {
    "id": "loop-017",
@@ -3605,10 +3606,10 @@
    "answer": "3",
    "dir": "rooms/logic-003",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-17T08:30:00Z",
    "manual_browser": true,
-   "note": "promoted logic format (logic-001 7,645 views); classic mislabeled boxes puzzle; replaces ROOM 191"
+   "note": "promoted logic format (logic-001 7,645 views); classic mislabeled boxes puzzle; replaces ROOM 191 | HOLD 12/16: replaced by 퇴근 탐정 series"
   },
   {
    "id": "fold-001",
@@ -3691,10 +3692,10 @@
    "answer": "3",
    "dir": "rooms/sheet-001",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-18T02:30:00Z",
    "manual_browser": true,
-   "note": "new visual style test (SY 12/15: new format every day); replaces fold-001 (same question)"
+   "note": "new visual style test (SY 12/15: new format every day); replaces fold-001 (same question) | HOLD 12/16: replaced by 퇴근 탐정 series"
   },
   {
    "id": "news-001",
@@ -3734,15 +3735,39 @@
   },
   {
    "id": "story-001",
-   "kind": "test-slot",
+   "kind": "promoted",
    "title": "퇴근 탐정 사건 #1 (스토리형)",
    "answer": "3",
    "dir": "rooms/story-001",
    "file": "loop.mp4",
    "status": "QUEUED",
-   "post_at": "2026-12-17T10:00:00Z",
+   "post_at": "2026-12-17T05:00:00Z",
    "manual_browser": true,
-   "note": "SY 12/16 asked for story/fun element to turn views into follows; recurring detective + episode number + next-case teaser; extra 19:00 KST"
+   "note": "SY 12/16 asked for story/fun element to turn views into follows; recurring detective + episode number + next-case teaser; extra 19:00 KST | 12/16: 퇴근 탐정 사건 #1, moved to 12/17 14:00 (replaces loop-016); delete the 19:00 extra in IG"
+  },
+  {
+   "id": "case-002",
+   "kind": "promoted",
+   "title": "퇴근 탐정 사건 #2 사라진 회식비 봉투",
+   "answer": "2",
+   "dir": "rooms/case-002",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-17T08:30:00Z",
+   "manual_browser": true,
+   "note": "퇴근 탐정 series #2; replaces logic-003"
+  },
+  {
+   "id": "case-003",
+   "kind": "test-slot",
+   "title": "퇴근 탐정 사건 #3 막차 지하철, 사라진 지갑",
+   "answer": "1",
+   "dir": "rooms/case-003",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-18T02:30:00Z",
+   "manual_browser": true,
+   "note": "퇴근 탐정 series #3; replaces sheet-001; teaser -> #4 엘리베이터에 갇힌 세 사람"
   }
  ]
 }
