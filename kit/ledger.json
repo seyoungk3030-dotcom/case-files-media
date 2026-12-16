@@ -3731,6 +3731,18 @@
    "post_at": "2026-12-19T08:30:00Z",
    "manual_browser": true,
    "note": "promoted logic at 17:30; replaces ROOM 197"
+  },
+  {
+   "id": "story-001",
+   "kind": "test-slot",
+   "title": "퇴근 탐정 사건 #1 (스토리형)",
+   "answer": "3",
+   "dir": "rooms/story-001",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-17T10:00:00Z",
+   "manual_browser": true,
+   "note": "SY 12/16 asked for story/fun element to turn views into follows; recurring detective + episode number + next-case teaser; extra 19:00 KST"
   }
  ]
 }
