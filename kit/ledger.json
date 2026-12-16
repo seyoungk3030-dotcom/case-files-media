@@ -3120,9 +3120,10 @@
    "answer": 2,
    "dir": "rooms/loop-015",
    "video": "rooms/loop-015/loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-16T05:00:00Z",
-   "solution": "rooms/loop-015/notes/solution.txt"
+   "solution": "rooms/loop-015/notes/solution.txt",
+   "reel_url": "https://www.instagram.com/reel/Dg_zbXvT5vz/"
   },
   {
    "id": "loop-016",
@@ -3158,8 +3159,9 @@
    "mechanic": "test5_sky_blue_scattering_blanket_slows_ice_melt_plane_window_breather_hole_sun_nearest_star_boiling_bubbles_are_steam",
    "dir": "rooms/test-005",
    "video": "rooms/test-005/test.mp4",
-   "status": "SCHEDULED_IG",
-   "post_at": "2026-12-16T04:00:00Z"
+   "status": "PUBLISHED",
+   "post_at": "2026-12-16T04:00:00Z",
+   "reel_url": "https://www.instagram.com/reel/Dg_sfdoTFUq/"
   },
   {
    "id": "loop-018",
@@ -3664,10 +3666,11 @@
    "answer": "2",
    "dir": "rooms/chalk-001",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-16T02:30:00Z",
    "manual_browser": true,
-   "note": "new visual style test (SY 12/15: new format every day); replaces count-001 (same question)"
+   "note": "new visual style test (SY 12/15: new format every day); replaces count-001 (same question)",
+   "reel_url": "https://www.instagram.com/reel/Dg_iMu5zE8s/"
   },
   {
    "id": "chat-001",
