@@ -2159,9 +2159,10 @@
    "mechanic": "elevator_missing_floor_buttons_no_zero_real_floors_climbed_3d",
    "answer": "4526",
    "date": "2026.12.15",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-15T11:30:00Z",
-   "note": " 12/10: IG schedule re-added with refreshed caption (11:30/17:30 answers)."
+   "note": " 12/10: IG schedule re-added with refreshed caption (11:30/17:30 answers).",
+   "reel_url": "https://www.instagram.com/reel/Dg97MvezOE9/"
   },
   {
    "room": 186,
@@ -3550,10 +3551,11 @@
    "answer": "3",
    "dir": "rooms/logic-002",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-15T08:30:00Z",
    "manual_browser": true,
-   "note": "promoted format (logic-001 7,645 views); @yuha.bba style; replaces loop-119"
+   "note": "promoted format (logic-001 7,645 views); @yuha.bba style; replaces loop-119",
+   "reel_url": "https://www.instagram.com/reel/Dg9mnU4zKgz/"
   },
   {
    "id": "count-001",
@@ -3646,10 +3648,11 @@
    "answer": "2",
    "dir": "rooms/dossier-001",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-15T10:00:00Z",
    "manual_browser": true,
-   "note": "SY 12/15 asked to post a new-style test today; first new visual style (dossier); extra at 19:00 KST"
+   "note": "SY 12/15 asked to post a new-style test today; first new visual style (dossier); extra at 19:00 KST",
+   "reel_url": "https://www.instagram.com/reel/Dg9w5MnzjLP/"
   },
   {
    "id": "chalk-001",
