@@ -3700,7 +3700,7 @@
    "answer": "2",
    "dir": "rooms/news-001",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-19T02:30:00Z",
    "manual_browser": true,
    "note": "new visual style test (news screen); replaces ROOM 196"
@@ -3712,7 +3712,7 @@
    "answer": "3",
    "dir": "rooms/diff-004",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-19T05:00:00Z",
    "manual_browser": true,
    "note": "promoted diff at 14:00; replaces loop-018"
@@ -3724,7 +3724,7 @@
    "answer": "1",
    "dir": "rooms/logic-005",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-19T08:30:00Z",
    "manual_browser": true,
    "note": "promoted logic at 17:30; replaces ROOM 197"
