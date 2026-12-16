@@ -3343,7 +3343,7 @@
    "answer": 2,
    "dir": "rooms/loop-029",
    "video": "rooms/loop-029/loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-30T05:00:00Z",
    "solution": "rooms/loop-029/notes/solution.txt"
   },
@@ -3355,7 +3355,7 @@
    "answer": 3,
    "dir": "rooms/loop-030",
    "video": "rooms/loop-030/loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-31T05:00:00Z",
    "solution": "rooms/loop-030/notes/solution.txt"
   },
@@ -3366,7 +3366,7 @@
    "mechanic": "test9_star_twinkle_atmosphere_banana_is_herb_blood_always_red_goldfish_months_memory_penguins_southern_hemisphere",
    "dir": "rooms/test-009",
    "video": "rooms/test-009/test.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-30T04:00:00Z"
   },
   {
