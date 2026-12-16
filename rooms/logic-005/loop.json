@@ -1,0 +1,6 @@
+{"seed": 523, "len": 10, "sprite": "/home/user/case-files-media/rooms/logic-005/.build-3d/race.png", "sprite_w": 860,
+ "hook": "달리기 1등 맞히기, 단서는 딱 3개",
+ "question": ["네 명이 달리기를 했어요.", "1등으로 들어온 사람은?"],
+ "options": ["C", "A", "B", "D"], "answer": 1,
+ "cta": "번호만 댓글로!", "sub": "정답은 오늘 밤 ROOM에서", "share": "추리 잘한다는 친구한테 보내기",
+ "brand": "퇴근 후 사건파일 · 두뇌퀴즈"}

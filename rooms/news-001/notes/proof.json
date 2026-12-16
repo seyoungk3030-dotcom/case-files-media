@@ -1,0 +1,1 @@
+{"answer": 2, "answer_text": "금속 차체가 전기를 겉으로 흘려서", "why": "벼락 전류는 금속 차체 바깥면을 타고 땅으로 빠져나가요(패러데이 상자). 타이어 몇 cm로는 수억 볼트를 못 막아요. 그래서 오픈카나 플라스틱 차는 안전하지 않아요.", "reference": "breaking-news style quiz reels (속보 자막 + 티커); new visual style", "style": "news: '사건파일 뉴스' LIVE screen, 속보 banner, ticker, clock (kit/style_news.py)"}

@@ -2271,9 +2271,10 @@
    "mechanic": "fuel_economy_kmL_gain_vs_litres_saved_reciprocal_3d",
    "answer": "5251",
    "date": "2026.12.19",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-19T02:30:00Z",
-   "manual_browser": true
+   "manual_browser": true,
+   "note": " HOLD 12/16: slot replaced by news-001"
   },
   {
    "room": 197,
@@ -2281,9 +2282,10 @@
    "mechanic": "rolling_wheel_point_ground_speed_top_double_contact_zero_3d",
    "answer": "6028",
    "date": "2026.12.19",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-19T08:30:00Z",
-   "manual_browser": true
+   "manual_browser": true,
+   "note": " HOLD 12/16: slot replaced by logic-005"
   },
   {
    "room": 198,
@@ -3167,10 +3169,11 @@
    "answer": 2,
    "dir": "rooms/loop-018",
    "video": "rooms/loop-018/loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-19T05:00:00Z",
    "solution": "rooms/loop-018/notes/solution.txt",
-   "manual_browser": true
+   "manual_browser": true,
+   "note": "HOLD 12/16: 14:00 slot -> diff-004"
   },
   {
    "id": "loop-019",
@@ -3689,6 +3692,42 @@
    "post_at": "2026-12-18T02:30:00Z",
    "manual_browser": true,
    "note": "new visual style test (SY 12/15: new format every day); replaces fold-001 (same question)"
+  },
+  {
+   "id": "news-001",
+   "kind": "test-slot",
+   "title": "속보 화면: 벼락과 자동차",
+   "answer": "2",
+   "dir": "rooms/news-001",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-19T02:30:00Z",
+   "manual_browser": true,
+   "note": "new visual style test (news screen); replaces ROOM 196"
+  },
+  {
+   "id": "diff-004",
+   "kind": "promoted",
+   "title": "화장실 선반 틀린그림",
+   "answer": "3",
+   "dir": "rooms/diff-004",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-19T05:00:00Z",
+   "manual_browser": true,
+   "note": "promoted diff at 14:00; replaces loop-018"
+  },
+  {
+   "id": "logic-005",
+   "kind": "promoted",
+   "title": "달리기 순위 추리",
+   "answer": "1",
+   "dir": "rooms/logic-005",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-19T08:30:00Z",
+   "manual_browser": true,
+   "note": "promoted logic at 17:30; replaces ROOM 197"
   }
  ]
 }
