@@ -3739,7 +3739,7 @@
    "answer": "3",
    "dir": "rooms/story-001",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-17T10:00:00Z",
    "manual_browser": true,
    "note": "SY 12/16 asked for story/fun element to turn views into follows; recurring detective + episode number + next-case teaser; extra 19:00 KST"
