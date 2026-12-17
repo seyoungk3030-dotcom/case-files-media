@@ -21,4 +21,21 @@ for x in m.get('data', []):
             row[k] = r['data'][0]['values'][0]['value'] if r['data'][0].get('values') else r['data'][0].get('total_value', {}).get('value')
     out.append(row)
 acct = g('me', fields='followers_count,media_count')
-print(json.dumps({'account': {k: acct.get(k) for k in ('followers_count', 'media_count')}, 'media': out}, ensure_ascii=False, indent=1))
+import time, datetime
+daily = []
+now = int(time.time())
+for i in range(14, 0, -1):
+    since = now - i * 86400; until = since + 86400
+    day = datetime.datetime.utcfromtimestamp(since + 9 * 3600).strftime('%m-%d %H')
+    r = g('me/insights', metric='follows_and_unfollows', period='day', metric_type='total_value', breakdown='follow_type', since=since, until=until)
+    row = {'from_kst': day}
+    try:
+        tv = r['data'][0]['total_value']
+        row['total'] = tv.get('value')
+        for b in tv.get('breakdowns', [{}])[0].get('results', []):
+            row[b['dimension_values'][0]] = b['value']
+    except Exception:
+        row['err'] = str(r)[:200]
+    daily.append(row)
+fc = g('me/insights', metric='follower_count', period='day', since=now - 29 * 86400, until=now)
+print(json.dumps({'account': {k: acct.get(k) for k in ('followers_count', 'media_count')}, 'media': out, 'daily_follows': daily, 'follower_count': fc}, ensure_ascii=False, indent=1))
