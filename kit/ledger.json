@@ -3790,13 +3790,13 @@
    "id": "case-005",
    "kind": "promoted",
    "title": "퇴근 탐정 사건 #5 편의점 마지막 삼각김밥",
-   "answer": "2",
+   "answer": "3",
    "dir": "rooms/case-005",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "QUEUED",
    "post_at": "2026-12-19T05:00:00Z",
    "manual_browser": true,
-   "note": "series #5; replaces diff-004"
+   "note": "series #5; replaces diff-004 | 12/17 rebuilt as clue puzzle (torn nori), answer 3; re-swap in IG"
   },
   {
    "id": "case-006",
