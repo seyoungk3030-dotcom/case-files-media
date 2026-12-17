@@ -1,0 +1,7 @@
+{
+ "answer": 1,
+ "answer_text": "C",
+ "why": "B가 범인이면 셋 다 참말이 되고, A가 범인이면 B와 C 둘이 거짓말이 돼요. C가 범인일 때만 C 한 명('B가 눌렀어요')만 거짓말이라 조건에 딱 맞아요.",
+ "reference": "퇴근 탐정 series (story-first, narration, next-case teaser)",
+ "style": "story series (kit/style_story.py)"
+}

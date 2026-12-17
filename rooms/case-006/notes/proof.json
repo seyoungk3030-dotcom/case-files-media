@@ -1,0 +1,7 @@
+{
+ "answer": 2,
+ "answer_text": "C",
+ "why": "눈은 9시부터 11시까지 왔어요. 그 전에 세운 A(7시), B(8시)의 차 지붕엔 눈이 쌓였고, 자정쯤 들어온 C의 차만 눈이 그친 뒤라 지붕이 깨끗해요.",
+ "reference": "퇴근 탐정 series (story-first, narration, next-case teaser)",
+ "style": "story series (kit/style_story.py)"
+}

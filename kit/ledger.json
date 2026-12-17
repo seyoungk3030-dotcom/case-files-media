@@ -2304,9 +2304,10 @@
    "mechanic": "ladder_slide_down_wall_top_drop_pythagoras_not_equal_pull_3d",
    "answer": "1214",
    "date": "2026.12.20",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-20T02:30:00Z",
-   "manual_browser": true
+   "manual_browser": true,
+   "note": " HOLD 12/17: replaced by sheet-002"
   },
   {
    "room": 200,
@@ -2314,9 +2315,10 @@
    "mechanic": "river_hat_overboard_water_frame_catch_time_current_irrelevant_3d",
    "answer": "4734",
    "date": "2026.12.20",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-20T08:30:00Z",
-   "manual_browser": true
+   "manual_browser": true,
+   "note": " HOLD 12/17: replaced by logic-006"
   },
   {
    "room": 201,
@@ -3187,10 +3189,11 @@
    "answer": 1,
    "dir": "rooms/loop-019",
    "video": "rooms/loop-019/loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-20T05:00:00Z",
    "solution": "rooms/loop-019/notes/solution.txt",
-   "manual_browser": true
+   "manual_browser": true,
+   "note": "HOLD 12/17: replaced by case-006 (퇴근 탐정 14:00 trial)"
   },
   {
    "id": "loop-020",
@@ -3632,10 +3635,10 @@
    "answer": "1",
    "dir": "rooms/logic-004",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-18T05:00:00Z",
    "manual_browser": true,
-   "note": "promoted logic format at 14:00 (slot taken over from build thread); replaces loop-017"
+   "note": "promoted logic format at 14:00 (slot taken over from build thread); replaces loop-017 | HOLD 12/17: replaced by case-004 (퇴근 탐정 14:00 trial)"
   },
   {
    "id": "diff-003",
@@ -3718,10 +3721,10 @@
    "answer": "3",
    "dir": "rooms/diff-004",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-19T05:00:00Z",
    "manual_browser": true,
-   "note": "promoted diff at 14:00; replaces loop-018"
+   "note": "promoted diff at 14:00; replaces loop-018 | HOLD 12/17: replaced by case-005 (퇴근 탐정 14:00 trial)"
   },
   {
    "id": "logic-005",
@@ -3770,6 +3773,66 @@
    "post_at": "2026-12-18T02:30:00Z",
    "manual_browser": true,
    "note": "퇴근 탐정 series #3; replaces sheet-001; teaser -> #4 엘리베이터에 갇힌 세 사람"
+  },
+  {
+   "id": "case-004",
+   "kind": "promoted",
+   "title": "퇴근 탐정 사건 #4 엘리베이터에 갇힌 세 사람",
+   "answer": "1",
+   "dir": "rooms/case-004",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-18T05:00:00Z",
+   "manual_browser": true,
+   "note": "series #4; replaces logic-004"
+  },
+  {
+   "id": "case-005",
+   "kind": "promoted",
+   "title": "퇴근 탐정 사건 #5 편의점 마지막 삼각김밥",
+   "answer": "2",
+   "dir": "rooms/case-005",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-19T05:00:00Z",
+   "manual_browser": true,
+   "note": "series #5; replaces diff-004"
+  },
+  {
+   "id": "case-006",
+   "kind": "promoted",
+   "title": "퇴근 탐정 사건 #6 눈 온 밤, 긁힌 자동차",
+   "answer": "2",
+   "dir": "rooms/case-006",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-20T05:00:00Z",
+   "manual_browser": true,
+   "note": "series #6; replaces loop-019; teases #7 회식 자리, 사라진 법인카드"
+  },
+  {
+   "id": "sheet-002",
+   "kind": "test-slot",
+   "title": "모의고사: 거짓말 하나, 반드시 참인 말",
+   "answer": "3",
+   "dir": "rooms/sheet-002",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-20T02:30:00Z",
+   "manual_browser": true,
+   "note": "truth/lie test in exam-sheet style; replaces ROOM 199"
+  },
+  {
+   "id": "logic-006",
+   "kind": "promoted",
+   "title": "진실마을 거짓마을 두 사람",
+   "answer": "3",
+   "dir": "rooms/logic-006",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-20T08:30:00Z",
+   "manual_browser": true,
+   "note": "truth/lie knights & knaves; replaces ROOM 200"
   }
  ]
 }

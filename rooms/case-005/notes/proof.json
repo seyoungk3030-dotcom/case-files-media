@@ -1,0 +1,7 @@
+{
+ "answer": 2,
+ "answer_text": "A",
+ "why": "A가 진실만 말한다면 '우리 둘 다 거짓말쟁이'라는 말이 자기 자신과 부딪혀요. 그래서 A가 거짓말쟁이, 그러면 둘 다 거짓말쟁이는 아니니 B는 진실. 삼각김밥은 A가 먹었어요.",
+ "reference": "퇴근 탐정 series (story-first, narration, next-case teaser)",
+ "style": "story series (kit/style_story.py)"
+}

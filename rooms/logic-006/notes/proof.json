@@ -1,0 +1,1 @@
+{"answer": 3, "answer_text": "둘 다 거짓말쟁이", "why": "A가 진실이면 B도 진실인데, 그러면 B의 '서로 달라요'가 거짓이 돼서 모순이에요. 그래서 A는 거짓말쟁이, 'B는 진실만 말해요'도 거짓이니 B도 거짓말쟁이. B의 '서로 달라요'도 거짓이라 딱 맞아요.", "reference": "promoted logic format (logic-001 7,646); knights and knaves"}

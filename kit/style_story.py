@@ -56,7 +56,49 @@ def subway(rng):
     return im
 
 
-SCENES = {'office': office, 'meeting': meeting, 'subway': subway}
+def elevator(rng):
+    im = Image.new('RGBA', (W, H), (150, 152, 158, 255)); d = ImageDraw.Draw(im)
+    for x in range(0, W, 120): d.rectangle([x, 0, x + 116, 1500], fill=(170, 172, 178, 255))
+    d.rectangle([0, 1500, W, H], fill=(70, 66, 64, 255))
+    d.rectangle([70, 330, 250, 900], fill=(60, 64, 72, 255)); d.rectangle([90, 350, 230, 420], fill=(10, 10, 14, 255))
+    d.text((160, 385), '7▼8', font=S.F('Black', 40), fill=(255, 80, 60), anchor='mm')
+    for k in range(8):
+        cx, cy = 125 + (k % 2) * 70, 480 + (k // 2) * 95; d.ellipse([cx - 26, cy - 26, cx + 26, cy + 26], fill=(220, 220, 225, 255), outline=(255, 200, 80, 255) if k == 7 else None, width=5)
+        d.text((cx, cy), str(k + 1), font=S.F('Bold', 28), fill=(40, 40, 40), anchor='mm')
+    d.ellipse([105, 845, 215, 955], fill=(220, 40, 40, 255)); d.text((160, 900), 'STOP', font=S.F('Black', 26), fill=(255, 255, 255), anchor='mm')
+    d.rectangle([330, 1050, 1080, 1080], fill=(200, 200, 205, 255))
+    for x in (300, 560, 820): d.ellipse([x, 120, x + 120, 160], fill=(255, 250, 220, 255))
+    return im
+
+
+def store(rng):
+    im = Image.new('RGBA', (W, H), (238, 240, 236, 255)); d = ImageDraw.Draw(im)
+    d.rectangle([0, 0, W, 170], fill=(40, 150, 110, 255)); d.text((W / 2, 230), '24H', font=S.F('Black', 40), fill=(40, 150, 110), anchor='mm')
+    cols = [(240, 90, 80), (250, 200, 60), (80, 160, 230), (120, 200, 120), (230, 130, 200)]
+    for r in range(4):
+        y = 360 + r * 230; d.rectangle([60, y + 170, W - 60, y + 190], fill=(150, 150, 150, 255))
+        for k in range(12):
+            x = 80 + k * 78; h = int(rng.integers(90, 160)); d.rounded_rectangle([x, y + 170 - h, x + 62, y + 170], 8, fill=cols[int(rng.integers(0, 5))] + (255,))
+    d.rectangle([0, 1300, W, H], fill=(205, 200, 190, 255)); d.rectangle([600, 1220, 1040, 1420], fill=(90, 90, 100, 255))
+    d.polygon([(250, 1450), (380, 1450), (315, 1340)], fill=(250, 250, 250, 255)); d.rectangle([272, 1430, 358, 1450], fill=(30, 60, 40, 255))
+    return im
+
+
+def parking(rng):
+    im = Image.new('RGBA', (W, H), (30, 34, 44, 255)); d = ImageDraw.Draw(im)
+    for k in range(260):
+        x, y = int(rng.integers(0, W)), int(rng.integers(0, 1000)); d.ellipse([x, y, x + 6, y + 6], fill=(240, 244, 255, 255))
+    d.rectangle([0, 1000, W, H], fill=(70, 74, 84, 255))
+    for x in (60, 400, 740): d.line([(x - 20, 1000), (x - 60, H)], fill=(230, 230, 230, 255), width=8)
+    for k, (x, col, snow) in enumerate([(100, (200, 60, 60), True), (440, (60, 110, 200), True), (780, (230, 230, 235), False)]):
+        d.rounded_rectangle([x, 1180, x + 270, 1330], 30, fill=col + (255,)); d.rounded_rectangle([x + 40, 1100, x + 230, 1200], 30, fill=col + (255,))
+        if snow: d.rounded_rectangle([x + 35, 1080, x + 235, 1120], 20, fill=(250, 252, 255, 255))
+        for wx in (x + 50, x + 220): d.ellipse([wx - 32, 1300, wx + 32, 1364], fill=(20, 20, 24, 255))
+    d.line([(820, 1250), (900, 1270)], fill=(255, 220, 80, 255), width=6)
+    return im
+
+
+SCENES = {'office': office, 'meeting': meeting, 'subway': subway, 'elevator': elevator, 'store': store, 'parking': parking}
 
 
 def load_wav(path, sr, tempo=1.25):

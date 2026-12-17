@@ -1,0 +1,6 @@
+{"seed": 606, "len": 10, "sprite": "/home/user/case-files-media/rooms/logic-006/.build-3d/kk.png", "sprite_w": 860,
+ "hook": "진실마을 vs 거짓마을, 둘의 정체는?",
+ "question": ["늘 진실만 or 늘 거짓만 말하는 두 사람.", "A와 B의 정체는?"],
+ "options": ["A만 진실", "B만 진실", "둘 다 거짓말쟁이", "둘 다 진실"], "answer": 3,
+ "cta": "번호만 댓글로!", "sub": "정답은 오늘 밤 ROOM에서", "share": "추리 잘한다는 친구한테 보내기",
+ "brand": "퇴근 후 사건파일 · 두뇌퀴즈"}
