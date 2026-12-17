@@ -3781,7 +3781,7 @@
    "answer": "1",
    "dir": "rooms/case-004",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-18T05:00:00Z",
    "manual_browser": true,
    "note": "series #4; replaces logic-004"
@@ -3793,7 +3793,7 @@
    "answer": "2",
    "dir": "rooms/case-005",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-19T05:00:00Z",
    "manual_browser": true,
    "note": "series #5; replaces diff-004"
@@ -3805,7 +3805,7 @@
    "answer": "2",
    "dir": "rooms/case-006",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-20T05:00:00Z",
    "manual_browser": true,
    "note": "series #6; replaces loop-019; teases #7 회식 자리, 사라진 법인카드"
@@ -3817,7 +3817,7 @@
    "answer": "3",
    "dir": "rooms/sheet-002",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-20T02:30:00Z",
    "manual_browser": true,
    "note": "truth/lie test in exam-sheet style; replaces ROOM 199"
@@ -3829,7 +3829,7 @@
    "answer": "3",
    "dir": "rooms/logic-006",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-20T08:30:00Z",
    "manual_browser": true,
    "note": "truth/lie knights & knaves; replaces ROOM 200"
