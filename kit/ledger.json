@@ -3685,10 +3685,11 @@
    "answer": "정전기",
    "dir": "rooms/chat-001",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-17T02:30:00Z",
    "manual_browser": true,
-   "note": "new visual style test (SY 12/15: new format every day); replaces chosung-001 (same question)"
+   "note": "new visual style test (SY 12/15: new format every day); replaces chosung-001 (same question)",
+   "reel_url": "https://www.instagram.com/reel/DhCHEd3Tb1V/"
   },
   {
    "id": "sheet-001",
@@ -3745,10 +3746,11 @@
    "answer": "3",
    "dir": "rooms/story-001",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-17T05:00:00Z",
    "manual_browser": true,
-   "note": "SY 12/16 asked for story/fun element to turn views into follows; recurring detective + episode number + next-case teaser; extra 19:00 KST | 12/16: 퇴근 탐정 사건 #1, moved to 12/17 14:00 (replaces loop-016); delete the 19:00 extra in IG"
+   "note": "SY 12/16 asked for story/fun element to turn views into follows; recurring detective + episode number + next-case teaser; extra 19:00 KST | 12/16: 퇴근 탐정 사건 #1, moved to 12/17 14:00 (replaces loop-016); delete the 19:00 extra in IG",
+   "reel_url": "https://www.instagram.com/reel/DhCYNQLz1v4/"
   },
   {
    "id": "case-002",
