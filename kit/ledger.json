@@ -3793,7 +3793,7 @@
    "answer": "3",
    "dir": "rooms/case-005",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-19T05:00:00Z",
    "manual_browser": true,
    "note": "series #5; replaces diff-004 | 12/17 rebuilt as clue puzzle (torn nori), answer 3; re-swap in IG"
