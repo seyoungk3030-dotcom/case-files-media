@@ -2202,9 +2202,10 @@
    "mechanic": "heated_ring_hole_grows_balls_pass_3d",
    "answer": "3124",
    "date": "2026.12.16",
-   "status": "PUBLISHED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-16T11:30:00Z",
-   "reel_url": "https://www.instagram.com/reel/DhAgAsdz28Y/"
+   "note": "12/16 20:30 post DhAgAsdz28Y broken (media failed, page errors, 0 views); re-post scheduled in IG 2026-12-18 12:30 KST; old post deletion pending SY.",
+   "broken_reel_url": "https://www.instagram.com/reel/DhAgAsdz28Y/"
   },
   {
    "room": 190,
