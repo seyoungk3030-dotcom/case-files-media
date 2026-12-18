@@ -3,7 +3,7 @@
 name: comment-replies
 on:
   schedule:
-    - cron: '7 * * * *'
+    - cron: '50 1,6,12 * * *'  # 10:50, 15:50, 21:50 KST (SY 12/18: fewer runs)
   workflow_dispatch:
 permissions:
   contents: read
