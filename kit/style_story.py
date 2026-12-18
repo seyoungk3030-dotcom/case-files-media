@@ -150,14 +150,18 @@ def build(ep):
     def typed(s, t0, t, cps=18): return s[:max(0, int((t - t0) * cps))]
 
     def frame(t):
-        if t < T_TITLE:   # title card
-            fr = Image.new('RGBA', (W, H), BG); d = ImageDraw.Draw(fr)
-            d.text((W / 2, 700), '퇴근 후 사건파일', font=F('Bold', 46), fill=(170, 170, 180), anchor='mm')
-            d.text((W / 2, 820), f"퇴근 탐정 사건 #{v['ep']}", font=F('Black', 92), fill=YEL, anchor='mm')
-            d.text((W / 2, 950), v['title'], font=F('ExtraBold', 70), fill=WH, anchor='mm')
-            d.text((W / 2, 1150), v['hook'], font=F('Bold', 46), fill=RED, anchor='mm')
-            if v.get('level'):
-                d.rounded_rectangle([W / 2 - 130, 520, W / 2 + 130, 600], 40, fill=RED); d.text((W / 2, 560), f"LEVEL {v['level']}", font=F('Black', 44), fill=WH, anchor='mm')
+        if t < T_TITLE:   # cold open (12/18): puzzle visible from frame 0 -- scene + hook + suspects, no black title card
+            fr = bg.copy(); sh = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ImageDraw.Draw(sh).rectangle([0, 0, W, H], fill=(0, 0, 0, 120)); fr.alpha_composite(sh); d = ImageDraw.Draw(fr)
+            tag = f"퇴근 탐정 사건 #{v['ep']} · LV.{v.get('level', 1)}"
+            d.rounded_rectangle([W / 2 - d.textlength(tag, font=F('Bold', 38)) / 2 - 30, 270, W / 2 + d.textlength(tag, font=F('Bold', 38)) / 2 + 30, 340], 20, fill=RED); d.text((W / 2, 305), tag, font=F('Bold', 38), fill=WH, anchor='mm')
+            d.text((W / 2, 420), v['title'], font=F('ExtraBold', 64), fill=WH, anchor='mm', stroke_width=6, stroke_fill=(0, 0, 0))
+            d.text((W / 2, 540), v['hook'], font=F('Black', 84), fill=YEL, anchor='mm', stroke_width=8, stroke_fill=(0, 0, 0))
+            n_s = len(v['statements'])
+            for k, (who, _) in enumerate(v['statements']):
+                x = W / 2 + (k - (n_s - 1) / 2) * 300; bob = int(8 * math.sin(t * 4 + k))
+                d.ellipse([x - 110, 700 + bob, x + 110, 920 + bob], fill=(90, 110, 160, 255), outline=WH, width=6); d.text((x, 810 + bob), who, font=F('Black', 96), fill=WH, anchor='mm')
+                d.text((x, 1000), '?', font=F('Black', 90), fill=YEL, anchor='mm')
+            d.text((W / 2, 1180), '끝까지 보고 맞혀 보세요', font=F('ExtraBold', 52), fill=(120, 230, 200, 255), anchor='mm', stroke_width=5, stroke_fill=(0, 0, 0))
             return fr
         fr = bg.copy(); d = ImageDraw.Draw(fr)
         d.rounded_rectangle([30, 40, 30 + 40 + d.textlength(f"사건 #{v['ep']} · LV.{v.get('level', 1)} · {v['title']}", font=F('Bold', 32)), 110], 16, fill=(0, 0, 0, 255)); d.text((55, 75), f"사건 #{v['ep']} · LV.{v.get('level', 1)} · {v['title']}", font=F('Bold', 32), fill=YEL, anchor='lm')
