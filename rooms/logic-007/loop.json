@@ -1,0 +1,6 @@
+{"seed": 707, "len": 10, "sprite": "/home/user/case-files-media/rooms/logic-007/.build-3d/seats.png", "sprite_w": 860,
+ "hook": "자리 배치 추리, 2번 자리는 누구?",
+ "question": ["네 명이 1~4번 자리에 나란히 앉았어요.", "2번 자리에 앉은 사람은?"],
+ "options": ["B", "A", "C", "D"], "answer": 2,
+ "cta": "번호만 댓글로!", "sub": "정답은 오늘 밤 ROOM에서", "share": "추리 잘한다는 친구한테 보내기",
+ "brand": "퇴근 후 사건파일 · 두뇌퀴즈"}

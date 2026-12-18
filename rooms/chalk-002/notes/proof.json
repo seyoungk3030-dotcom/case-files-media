@@ -1,0 +1,7 @@
+{
+ "answer": 2,
+ "answer_text": "두꺼운 담요",
+ "why": "담요는 따뜻하게 만드는 게 아니라 열이 드나드는 걸 막아요. 바깥의 따뜻한 공기 열이 얼음까지 못 들어가서 가장 천천히 녹아요. 호일은 금속이라 열을 잘 전해요.",
+ "reference": "everyday-physics intuition trap (blanket keeps ice cold); share-worthy home-life format (ice water 1.5k, honey 1.4k)",
+ "style": "칠판 style (kit/style_cards.py), best test style so far (chalk-001 1,697 views, skip 46%)"
+}

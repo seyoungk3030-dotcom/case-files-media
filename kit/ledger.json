@@ -2338,9 +2338,10 @@
    "mechanic": "fall_time_sqrt_height_sideways_throw_and_weight_irrelevant_3d",
    "answer": "3142",
    "date": "2026.12.21",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-21T02:30:00Z",
-   "manual_browser": true
+   "manual_browser": true,
+   "note": "HOLD 12/18: slot replaced (chalk-002 / logic-007)"
   },
   {
    "room": 203,
@@ -2348,9 +2349,10 @@
    "mechanic": "monty_hall_host_opens_goat_switch_doubles_win_rate_3d",
    "answer": "3663",
    "date": "2026.12.21",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-21T08:30:00Z",
-   "manual_browser": true
+   "manual_browser": true,
+   "note": "HOLD 12/18: slot replaced (chalk-002 / logic-007)"
   },
   {
    "room": 204,
@@ -3205,10 +3207,11 @@
    "answer": 3,
    "dir": "rooms/loop-020",
    "video": "rooms/loop-020/loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-21T05:00:00Z",
    "solution": "rooms/loop-020/notes/solution.txt",
-   "manual_browser": true
+   "manual_browser": true,
+   "note": " HOLD 12/18: replaced by case-007 (device trivia weak)"
   },
   {
    "id": "test-006",
@@ -3838,6 +3841,42 @@
    "post_at": "2026-12-20T08:30:00Z",
    "manual_browser": true,
    "note": "truth/lie knights & knaves; replaces ROOM 200"
+  },
+  {
+   "id": "chalk-002",
+   "kind": "test-slot",
+   "title": "얼음을 오래 지키려면 뭘로 감쌀까",
+   "answer": "2",
+   "dir": "rooms/chalk-002",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-21T02:30:00Z",
+   "manual_browser": true,
+   "note": "chalk style (best test style); everyday-physics trap; replaces ROOM 202"
+  },
+  {
+   "id": "case-007",
+   "kind": "promoted",
+   "title": "퇴근 탐정 사건 #7 회식 자리, 사라진 법인카드",
+   "answer": "2",
+   "dir": "rooms/case-007",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-21T05:00:00Z",
+   "manual_browser": true,
+   "note": "series #7 receipt-clue (not lie); cold open; replaces loop-020; teases #8 회의실 의자, 사라진 노트북"
+  },
+  {
+   "id": "logic-007",
+   "kind": "promoted",
+   "title": "자리 배치 추리, 2번 자리는 누구",
+   "answer": "2",
+   "dir": "rooms/logic-007",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-21T08:30:00Z",
+   "manual_browser": true,
+   "note": "seating elimination (not truth/lie); replaces ROOM 203"
   }
  ]
 }

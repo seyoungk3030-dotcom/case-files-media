@@ -1,0 +1,5 @@
+{"theme": "chalk", "seed": 702, "len": 9, "case": "009",
+ "sprite": "/home/user/case-files-media/rooms/chalk-002/.build-3d/ice.png", "sprite_w": 620,
+ "hook": "10명 중 7명이 반대로 골라요", "question": ["얼음을 가장 오래", "안 녹게 하려면 뭘로 감쌀까?"],
+ "options": ["알루미늄 호일", "두꺼운 담요", "얇은 비닐", "안 감싼다"], "answer": 2,
+ "cta": "번호만 댓글로!", "sub": "정답은 오늘 밤 ROOM에서", "share": "캠핑 가는 친구한테 보내기"}

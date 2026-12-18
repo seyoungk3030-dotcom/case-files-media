@@ -1,0 +1,7 @@
+{
+ "answer": 2,
+ "answer_text": "C",
+ "why": "영수증엔 우산과 숙취해소제가 함께 있어요. 우산을 챙겨 온 A는 우산을 살 이유가 없고, 술을 안 마신 B는 숙취해소제가 필요 없어요. 우산도 없고 2차까지 마신 C만 둘 다 필요해요.",
+ "reference": "퇴근 탐정 series, receipt-clue deduction (not a lie puzzle)",
+ "style": "story series (kit/style_story.py), cold open"
+}

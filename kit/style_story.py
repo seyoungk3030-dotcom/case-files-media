@@ -98,7 +98,23 @@ def parking(rng):
     return im
 
 
-SCENES = {'office': office, 'meeting': meeting, 'subway': subway, 'elevator': elevator, 'store': store, 'parking': parking}
+def restaurant(rng):   # 회식 고깃집: warm wall, menu boards, table with grill, receipt on the table
+    im = Image.new('RGBA', (W, H), (92, 52, 36, 255)); d = ImageDraw.Draw(im)
+    for k in range(3):
+        x = 80 + k * 330; d.rectangle([x, 180, x + 280, 330], fill=(250, 236, 200, 255))
+        d.text((x + 140, 225), ['삼겹살', '목살', '소주'][k], font=S.F('Black', 44), fill=(150, 40, 30), anchor='mm'); d.text((x + 140, 290), ['15,000', '14,000', '5,000'][k], font=S.F('Bold', 36), fill=(60, 40, 30), anchor='mm')
+    for k in range(5):
+        x = 100 + k * 220; d.ellipse([x - 40, 60, x + 40, 140], fill=(255, 200, 110, 255))
+    d.rectangle([0, 1100, W, H], fill=(60, 34, 24, 255)); d.rounded_rectangle([90, 1150, W - 90, 1500], 30, fill=(150, 100, 60, 255))
+    d.ellipse([W / 2 - 160, 1220, W / 2 + 160, 1420], fill=(40, 40, 44, 255)); d.ellipse([W / 2 - 130, 1245, W / 2 + 130, 1395], outline=(120, 120, 126, 255), width=8)
+    for k in range(4):
+        d.rounded_rectangle([W / 2 - 100 + k * 50, 1290, W / 2 - 70 + k * 50, 1350], 8, fill=(230, 150, 130, 255))
+    for x in (200, 880): d.rounded_rectangle([x - 30, 1180, x + 30, 1330], 12, fill=(70, 160, 90, 255))
+    d.rectangle([700, 1400, 860, 1480], fill=(250, 250, 245, 255)); d.line([(715, 1425), (845, 1425)], fill=(120, 120, 120, 255), width=4); d.line([(715, 1450), (810, 1450)], fill=(120, 120, 120, 255), width=4)
+    return im
+
+
+SCENES = {'office': office, 'meeting': meeting, 'subway': subway, 'elevator': elevator, 'store': store, 'parking': parking, 'restaurant': restaurant}
 
 
 def load_wav(path, sr, tempo=1.25):

@@ -1,0 +1,1 @@
+{"answer": 2, "answer_text": "A", "why": "D가 1번이에요. A는 끝자리가 아니니 2번이나 3번인데, A가 3번이면 남는 2번과 4번이 붙어 있지 않아 'C 바로 다음 번호에 B'가 안 돼요. 그래서 A는 2번, C는 3번, B는 4번이에요.", "reference": "promoted logic format (logic-001 7,646 views); seating-elimination puzzle (not truth/lie, per 12/17 variety rule)"}
