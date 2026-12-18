@@ -2202,10 +2202,10 @@
    "mechanic": "heated_ring_hole_grows_balls_pass_3d",
    "answer": "3124",
    "date": "2026.12.16",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-16T11:30:00Z",
-   "note": "12/16 20:30 post DhAgAsdz28Y broken (media failed, page errors, 0 views); re-post scheduled in IG 2026-12-18 12:30 KST; old post deletion pending SY.",
-   "broken_reel_url": "https://www.instagram.com/reel/DhAgAsdz28Y/"
+   "note": "12/18 12:30 re-posted after broken DhAgAsdz28Y",
+   "reel_url": "https://www.instagram.com/reel/DhEyu9uzXoW/"
   },
   {
    "room": 190,
@@ -3778,10 +3778,11 @@
    "answer": "1",
    "dir": "rooms/case-003",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-18T02:30:00Z",
    "manual_browser": true,
-   "note": "퇴근 탐정 series #3; replaces sheet-001; teaser -> #4 엘리베이터에 갇힌 세 사람"
+   "note": "퇴근 탐정 series #3; replaces sheet-001; teaser -> #4 엘리베이터에 갇힌 세 사람",
+   "reel_url": "https://www.instagram.com/reel/DhEr3WETS34/"
   },
   {
    "id": "case-004",
@@ -3790,10 +3791,11 @@
    "answer": "1",
    "dir": "rooms/case-004",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-18T05:00:00Z",
    "manual_browser": true,
-   "note": "series #4; replaces logic-004"
+   "note": "series #4; replaces logic-004",
+   "reel_url": "https://www.instagram.com/reel/DhE8_HPz-N4/"
   },
   {
    "id": "case-005",
