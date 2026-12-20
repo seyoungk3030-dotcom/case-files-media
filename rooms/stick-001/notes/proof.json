@@ -1,0 +1,7 @@
+{
+ "answer": 2,
+ "answer_text": "뒤로",
+ "why": "급정거하면 차 안 공기가 앞으로 쏠려 앞쪽 공기가 더 빽빽해져요. 헬륨 풍선은 공기보다 가벼워서 빽빽한 쪽의 반대, 즉 뒤로 밀려나요. 사람 몸이 앞으로 쏠리는 것과 정반대예요.",
+ "reference": "SY 12/20: stickman-animation account reference; scene = classic helium-balloon-in-braking-car physics (built as loop-123 but never posted)",
+ "style": "스틱맨 실험실 (kit/style_stick.py): hand-drawn stickman animation on notebook paper, freezes before the outcome"
+}
