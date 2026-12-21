@@ -4021,7 +4021,7 @@
    "answer": "2",
    "dir": "rooms/logic-008",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-22T11:30:00Z",
    "manual_browser": true,
    "note": "20:30 logic (elimination); replaces ROOM 207"
@@ -4033,7 +4033,7 @@
    "answer": "2",
    "dir": "rooms/chalk-003",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-23T11:30:00Z",
    "manual_browser": true,
    "note": "20:30 chalk (promoted: chalk-002 1,417); replaces ROOM 210"
@@ -4045,7 +4045,7 @@
    "answer": "2",
    "dir": "rooms/logic-009",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-24T11:30:00Z",
    "manual_browser": true,
    "note": "20:30 logic Christmas (one truth-teller); replaces ROOM 213"
