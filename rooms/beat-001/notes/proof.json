@@ -1,7 +1,8 @@
 {
  "answer": "E6",
  "answer_text": "E6 (E열 6행)",
- "why": "모든 도장이 계속 찍지만 0.6초마다 나는 '쾅' 소리(100BPM)와 정확히 같은 순간에 종이에 닿는 도장은 E6 하나뿐이에요. 나머지 62개는 박자보다 최소 0.1초 이상 빠르거나 늦게, 또는 다른 간격으로 찍어요 (kit/style_beat.py make_rhythms가 모든 오답 칸이 박자에서 0.17박 이상 떨어지도록 검사).",
+ "why": "모든 도장이 계속 찍지만, 0.6초마다 나는 '쾅' 소리와 정확히 같은 순간에 종이에 닿는 도장은 E6 하나뿐이에요. 나머지 62개는 소리보다 조금 빠르거나 늦게, 또는 다른 간격으로 찍어요.",
  "reference": "SY 12/20 share link = @blink.puzzle 'WHO MAKES THE SOUND?' neon hammer grid (12.2만 likes, 6.8k comments, 10k shares)",
- "style": "소리 찾기 격자 (kit/style_beat.py): neon line-art stamp grid on dark navy, answer by coordinate"
+ "style": "소리 찾기 격자 (kit/style_beat.py): neon line-art stamp grid on dark navy, answer by coordinate",
+ "check": "kit/style_beat.py make_rhythms keeps every other cell >=0.17 beat away from every beat"
 }

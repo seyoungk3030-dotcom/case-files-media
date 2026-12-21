@@ -1,0 +1,6 @@
+{"seed": 505, "len": 10, "sprite": "/home/user/case-files-media/rooms/diff-005/.build-3d/diff.png", "sprite_w": 900,
+ "hook": "내 책상 vs 옆자리 책상, 몇 개 달라요?",
+ "question": ["A와 B, 다른 곳은", "모두 몇 개?"],
+ "options": ["4개", "5개", "6개"], "answer": 2,
+ "cta": "번호만 댓글로!", "sub": "정답은 오늘 밤 ROOM에서", "share": "옆자리 동료한테 보내기",
+ "brand": "퇴근 후 사건파일 · 두뇌퀴즈"}

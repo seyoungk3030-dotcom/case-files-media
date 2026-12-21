@@ -35,7 +35,9 @@ def meeting(rng):
     d.polygon([(60, 1250), (1020, 1250), (1080, 1600), (0, 1600)], fill=(110, 80, 56, 255))
     for x in (150, 420, 690):
         d.rounded_rectangle([x, 1060, x + 200, 1250], 30, fill=(40, 44, 60, 255))
-    d.rounded_rectangle([460, 1330, 640, 1430], 12, fill=(250, 245, 230, 255)); d.text((550, 1380), '회식비', font=S.F('Bold', 36), fill=(160, 40, 40), anchor='mm')
+    for k in range(0, 200, 24): d.line([(450 + k, 1330), (462 + k, 1330)], fill=(240, 240, 240, 255), width=4); d.line([(450 + k, 1430), (462 + k, 1430)], fill=(240, 240, 240, 255), width=4)
+    for k in range(0, 100, 24): d.line([(450, 1330 + k), (450, 1342 + k)], fill=(240, 240, 240, 255), width=4); d.line([(650, 1330 + k), (650, 1342 + k)], fill=(240, 240, 240, 255), width=4)
+    d.text((550, 1380), '?', font=S.F('Black', 60), fill=(240, 240, 240), anchor='mm')
     d.rectangle([0, 1600, W, H], fill=(28, 30, 40, 255))
     return im
 
@@ -114,7 +116,38 @@ def restaurant(rng):   # 회식 고깃집: warm wall, menu boards, table with gr
     return im
 
 
-SCENES = {'office': office, 'meeting': meeting, 'subway': subway, 'elevator': elevator, 'store': store, 'parking': parking, 'restaurant': restaurant}
+def pantry(rng):   # 탕비실: pale tiles, fridge with an empty cake box, coffee machine, CCTV with clock
+    im = Image.new('RGBA', (W, H), (226, 232, 236, 255)); d = ImageDraw.Draw(im)
+    for y in range(0, 1100, 90): d.line([(0, y), (W, y)], fill=(208, 216, 222, 255), width=3)
+    for x in range(0, W, 90): d.line([(x, 0), (x, 1100)], fill=(208, 216, 222, 255), width=3)
+    d.rounded_rectangle([820, 120, 1020, 230], 20, fill=(40, 44, 52, 255)); d.ellipse([850, 150, 900, 200], fill=(20, 20, 24, 255)); d.ellipse([864, 164, 886, 186], fill=(230, 60, 60, 255))
+    d.rounded_rectangle([830, 250, 1010, 310], 10, fill=(20, 24, 30, 255)); d.text((920, 280), '03:50', font=S.F('Bold', 40), fill=(90, 255, 140), anchor='mm')
+    d.rounded_rectangle([90, 360, 470, 1300], 30, fill=(245, 247, 250, 255), outline=(170, 180, 190, 255), width=8)
+    d.line([(90, 700), (470, 700)], fill=(170, 180, 190, 255), width=6); d.rounded_rectangle([420, 420, 440, 640], 8, fill=(150, 160, 170, 255)); d.rounded_rectangle([420, 760, 440, 980], 8, fill=(150, 160, 170, 255))
+    d.rectangle([0, 1100, W, H], fill=(190, 196, 204, 255)); d.rectangle([520, 1000, W, 1080], fill=(250, 250, 250, 255))
+    d.rounded_rectangle([620, 760, 820, 1000], 20, fill=(60, 60, 66, 255)); d.rectangle([680, 900, 760, 960], fill=(30, 30, 34, 255)); d.ellipse([690, 800, 750, 860], fill=(120, 200, 255, 255))
+    d.polygon([(860, 940), (1000, 940), (1020, 1000), (840, 1000)], fill=(255, 255, 255, 255), outline=(230, 120, 140, 255)); d.text((930, 970), 'CAKE', font=S.F('Bold', 28), fill=(230, 120, 140), anchor='mm')
+    return im
+
+
+def xmas(rng):   # 송년회/크리스마스 파티룸: dark green wall, string lights, tree, gift boxes on a table
+    im = Image.new('RGBA', (W, H), (22, 54, 44, 255)); d = ImageDraw.Draw(im)
+    for k in range(18):
+        x = 30 + k * 60; y = 90 + int(30 * math.sin(k * 0.8)); d.ellipse([x - 12, y - 12, x + 12, y + 12], fill=[(255, 210, 90, 255), (255, 90, 90, 255), (120, 220, 255, 255)][k % 3])
+    for k in range(5):
+        w = 120 + k * 70; y = 300 + k * 140; d.polygon([(860, y - 40), (860 - w, y + 150), (860 + w, y + 150)], fill=(30, 120, 70, 255))
+    d.polygon([(860, 210), (878, 250), (922, 252), (888, 278), (900, 320), (860, 296), (820, 320), (832, 278), (798, 252), (842, 250)], fill=(255, 215, 80, 255))
+    for k in range(14):
+        x, y = int(rng.integers(640, 1060)), int(rng.integers(380, 1000)); d.ellipse([x - 14, y - 14, x + 14, y + 14], fill=[(230, 60, 60, 255), (250, 210, 80, 255), (240, 240, 250, 255)][k % 3])
+    d.rectangle([0, 1100, W, H], fill=(70, 40, 30, 255)); d.rounded_rectangle([60, 1140, W - 60, 1460], 26, fill=(150, 30, 40, 255))
+    for k, (x, col) in enumerate([(160, (230, 60, 60)), (420, (40, 160, 90)), (680, (230, 190, 60))]):
+        d.rectangle([x, 1230, x + 200, 1400], fill=col + (255,)); d.rectangle([x + 88, 1230, x + 112, 1400], fill=(250, 250, 250, 255)); d.rectangle([x, 1300, x + 200, 1322], fill=(250, 250, 250, 255))
+    for k in range(40):
+        x, y = int(rng.integers(140, 920)), int(rng.integers(1200, 1240)); d.ellipse([x, y, x + 6, y + 6], fill=(255, 240, 160, 255))
+    return im
+
+
+SCENES = {'office': office, 'meeting': meeting, 'subway': subway, 'elevator': elevator, 'store': store, 'parking': parking, 'restaurant': restaurant, 'pantry': pantry, 'xmas': xmas}
 
 
 def load_wav(path, sr, tempo=1.25):

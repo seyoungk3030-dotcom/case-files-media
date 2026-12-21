@@ -2385,8 +2385,9 @@
    "mechanic": "boat_throw_stone_overboard_water_level_drops_archimedes_3d",
    "answer": "3078",
    "date": "2026.12.22",
-   "status": "QUEUED",
-   "post_at": "2026-12-22T08:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-22T08:30:00Z",
+   "note": "HOLD 12/21: slot -> diff-004"
   },
   {
    "room": 207,
@@ -2413,8 +2414,9 @@
    "mechanic": "car_braking_skid_distance_speed_squared_not_linear_3d",
    "answer": "8124",
    "date": "2026.12.23",
-   "status": "QUEUED",
-   "post_at": "2026-12-23T08:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-23T08:30:00Z",
+   "note": "HOLD 12/21: slot -> diff-005"
   },
   {
    "room": 210,
@@ -2440,8 +2442,9 @@
    "mechanic": "bus_window_rain_slant_relative_velocity_speed_ratio_3d",
    "answer": "3869",
    "date": "2026.12.24",
-   "status": "QUEUED",
-   "post_at": "2026-12-24T08:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-24T08:30:00Z",
+   "note": "HOLD 12/21: slot -> diff-006"
   },
   {
    "room": 213,
@@ -3238,10 +3241,11 @@
    "answer": 1,
    "dir": "rooms/loop-021",
    "video": "rooms/loop-021/loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-22T05:00:00Z",
    "solution": "rooms/loop-021/notes/solution.txt",
-   "manual_browser": true
+   "manual_browser": true,
+   "note": "HOLD 12/21: slot -> case-008"
   },
   {
    "id": "loop-022",
@@ -3251,10 +3255,11 @@
    "answer": 3,
    "dir": "rooms/loop-022",
    "video": "rooms/loop-022/loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-23T05:00:00Z",
    "solution": "rooms/loop-022/notes/solution.txt",
-   "manual_browser": true
+   "manual_browser": true,
+   "note": "HOLD 12/21: slot -> case-009"
   },
   {
    "id": "loop-023",
@@ -3264,10 +3269,11 @@
    "answer": 2,
    "dir": "rooms/loop-023",
    "video": "rooms/loop-023/loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-24T05:00:00Z",
    "solution": "rooms/loop-023/notes/solution.txt",
-   "manual_browser": true
+   "manual_browser": true,
+   "note": "HOLD 12/21: slot -> case-010"
   },
   {
    "id": "test-007",
@@ -3735,10 +3741,10 @@
    "answer": "3",
    "dir": "rooms/diff-004",
    "file": "loop.mp4",
-   "status": "HOLD",
-   "post_at": "2026-12-19T05:00:00Z",
+   "status": "QUEUED",
+   "post_at": "2026-12-22T08:30:00Z",
    "manual_browser": true,
-   "note": "promoted diff at 14:00; replaces loop-018 | HOLD 12/17: replaced by case-005 (퇴근 탐정 14:00 trial)"
+   "note": "promoted diff at 14:00; replaces loop-018 | HOLD 12/17: replaced by case-005 (퇴근 탐정 14:00 trial) | 12/21: re-queued for 12/22 17:30 (main lineup: diff daily)"
   },
   {
    "id": "logic-005",
@@ -3900,10 +3906,10 @@
    "answer": "2",
    "dir": "rooms/stick-001",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-22T02:30:00Z",
    "manual_browser": true,
-   "note": "stickman-animation style test (SY ref 12/20); replaces ROOM 205"
+   "note": "stickman-animation style test (SY ref 12/20); replaces ROOM 205 | HOLD 12/21: helium-balloon idea repeats ROOM 085; replaced by stick-002 on 12/23, beat-001 moved to 12/22 11:30"
   },
   {
    "id": "beat-001",
@@ -3913,9 +3919,81 @@
    "dir": "rooms/beat-001",
    "file": "rooms/beat-001/loop.mp4",
    "status": "SCHEDULED_IG",
+   "post_at": "2026-12-22T02:30:00Z",
+   "manual_browser": true,
+   "note": "12/23 11:30 test (blink.puzzle sound-grid ref); replaces ROOM 208 | moved to 12/22 11:30 (stick-001 HOLD); Chrome must reschedule"
+  },
+  {
+   "id": "stick-002",
+   "kind": "test-slot",
+   "title": "자전거 페달 끈 당기기",
+   "answer": "2",
+   "dir": "rooms/stick-002",
+   "file": "loop.mp4",
+   "status": "QUEUED",
    "post_at": "2026-12-23T02:30:00Z",
    "manual_browser": true,
-   "note": "12/23 11:30 test (blink.puzzle sound-grid ref); replaces ROOM 208"
+   "note": "stickman test #2 (bike pedal pull, unused backlog idea)"
+  },
+  {
+   "id": "case-008",
+   "kind": "promoted",
+   "title": "퇴근 탐정 #8 회의실 의자, 사라진 노트북",
+   "answer": "3",
+   "dir": "rooms/case-008",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-22T05:00:00Z",
+   "manual_browser": true,
+   "note": "series #8 slip-of-tongue clue; replaces loop-021"
+  },
+  {
+   "id": "case-009",
+   "kind": "promoted",
+   "title": "퇴근 탐정 #9 탕비실 냉장고, 사라진 딸기 케이크",
+   "answer": "1",
+   "dir": "rooms/case-009",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-23T05:00:00Z",
+   "manual_browser": true,
+   "note": "series #9 CCTV clock 10 min fast; replaces loop-022"
+  },
+  {
+   "id": "case-010",
+   "kind": "promoted",
+   "title": "퇴근 탐정 #10 송년회 선물 교환, 바뀐 선물",
+   "answer": "3",
+   "dir": "rooms/case-010",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-24T05:00:00Z",
+   "manual_browser": true,
+   "note": "series #10 Christmas, glitter clue; replaces loop-023"
+  },
+  {
+   "id": "diff-005",
+   "kind": "promoted",
+   "title": "사무실 책상 틀린그림",
+   "answer": "2",
+   "dir": "rooms/diff-005",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-23T08:30:00Z",
+   "manual_browser": true,
+   "note": "diff daily 17:30; replaces ROOM 209"
+  },
+  {
+   "id": "diff-006",
+   "kind": "promoted",
+   "title": "크리스마스 트리 틀린그림",
+   "answer": "1",
+   "dir": "rooms/diff-006",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-24T08:30:00Z",
+   "manual_browser": true,
+   "note": "diff daily 17:30, Christmas; replaces ROOM 212"
   }
  ]
 }

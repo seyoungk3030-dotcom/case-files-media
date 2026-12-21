@@ -1,0 +1,7 @@
+{
+ "answer": 2,
+ "answer_text": "뒤로 온다",
+ "why": "끈이 아래 페달을 뒤로 끌면, 자전거 전체에 뒤쪽으로 힘이 걸려요. 일반 자전거는 페달 한 바퀴에 바퀴가 더 크게 돌도록 기어가 되어 있어서, 페달이 앞으로 돌며 버티는 힘보다 뒤로 끌리는 힘이 이겨 자전거가 당기는 쪽(뒤)으로 굴러와요. 페달은 오히려 앞으로 돌면서도 자전거는 뒤로 오는 게 함정이에요.",
+ "reference": "SY 12/20 stickman reference (stickmotion.anim); RUNBOOK backlog '자전거 페달 끈 당기기' (unused). Replaces stick-001, whose helium-balloon idea repeated ROOM 085.",
+ "style": "스틱맨 실험실 (kit/style_stick.py, scene bike_pedal_pull)"
+}

@@ -4,7 +4,7 @@ Reads story.json "narration" {key: text}, writes .build-story/<key>.wav (+ .txt)
 import json, os, sys, time
 import soundfile as sf, torch
 from qwen_tts import Qwen3TTSModel
-MODEL, SPEAKER = 'Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice', 'Sohee'
+MODEL, SPEAKER = os.environ.get('QTTS_MODEL', 'Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice'), 'Sohee'  # QTTS_MODEL = local snapshot dir avoids HF rate limits
 STYLE = '미스터리 추리 쇼의 진행자처럼, 살짝 낮고 긴장감 있게, 하지만 또박또박 빠르게 말해 주세요.'
 ep = sys.argv[1]; T = f'{ep}/.build-story'; os.makedirs(T, exist_ok=True)
 nar = json.load(open(f'{ep}/story.json'))['narration']

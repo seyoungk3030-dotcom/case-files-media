@@ -77,6 +77,38 @@ def build(ep):
             d.text((bx - 130 - 10 * p, by + 20), '←?', font=F('Black', 56), fill=BLUE, anchor='mm')
             d.text((bx + 125 + 10 * p, by + 20), '?→', font=F('Black', 56), fill=BLUE, anchor='mm')
 
+    def bike(fr, t):
+        d = ImageDraw.Draw(fr); c = t % CYC; pull = min(1.0, c / 2.2); frozen = c >= 2.6
+        y0 = 1130; d.line([(130, y0), (W - 40, y0)], fill=INK, width=8)
+        bx = 640; r = 115; w1, w2 = bx - 230, bx + 230; hub = y0 - r
+        for wx in (w1, w2):
+            d.ellipse([wx - r, hub - r, wx + r, hub + r], outline=INK, width=10)
+            for a in range(0, 180, 45):
+                ca, sa = math.cos(math.radians(a)), math.sin(math.radians(a)); d.line([(wx - r * ca, hub - r * sa), (wx + r * ca, hub + r * sa)], fill=(150, 150, 150, 255), width=3)
+        cx, cy = bx - 20, hub + 10                        # crank centre
+        seat = (bx - 80, hub - 190); head = (bx + 190, hub - 200)
+        for a, b in ((( w1, hub), cx and (cx, cy)), ((cx, cy), seat), (seat, head), (head, (w2, hub)), ((cx, cy), (bx + 170, hub - 190)), ((w1, hub), seat)):
+            ln(d, a, b, 9)
+        ln(d, (seat[0] - 50, seat[1] - 12), (seat[0] + 40, seat[1] - 12), 14); ln(d, head, (head[0] - 30, head[1] - 60), 9); ln(d, (head[0] - 60, head[1] - 60), (head[0], head[1] - 60), 12)
+        d.ellipse([cx - 40, cy - 40, cx + 40, cy + 40], outline=INK, width=8)
+        top, bot = (cx, cy - 75), (cx, cy + 75)
+        ln(d, (cx, cy), top, 8); ln(d, (cx, cy), bot, 8)
+        for p in (top, bot): d.rounded_rectangle([p[0] - 34, p[1] - 9, p[0] + 34, p[1] + 9], 6, fill=BLUE)
+        hx = 250 - 30 * pull; hand = (hx + 70, bot[1] - 10)
+        d.line([bot, hand], fill=RED, width=5)                                         # string to the LOWER pedal, pulled backward
+        lean = -0.25 * pull
+        L = 130; hip = (hx, y0 - 170); sh = (hip[0] + L * math.sin(lean), hip[1] - L * math.cos(lean)); hd = (hip[0] + (L + 55) * math.sin(lean), hip[1] - (L + 55) * math.cos(lean))
+        ln(d, hip, sh); d.ellipse([hd[0] - 42, hd[1] - 42, hd[0] + 42, hd[1] + 42], outline=INK, width=10); d.ellipse([hd[0] + 12, hd[1] - 10, hd[0] + 22, hd[1]], fill=INK)
+        ln(d, hip, (hip[0] - 40, y0)); ln(d, hip, (hip[0] + 45, y0)); ln(d, (sh[0], sh[1] + 25), hand)
+        if c < 2.6: d.text((hx + 40, 690), '영차!', font=F('Black', 56), fill=RED, anchor='mm')
+        d.text((bx + 330, 900), '→ 앞', font=F('Black', 44), fill=INK, anchor='mm')
+        if frozen:
+            p = 0.5 + 0.5 * math.sin(t * 6)
+            d.text((bx, 820), '?', font=F('Black', 120), fill=RED, anchor='mm')
+            d.text((bx - 150 - 10 * p, 830), '←?', font=F('Black', 56), fill=BLUE, anchor='mm'); d.text((bx + 150 + 10 * p, 830), '?→', font=F('Black', 56), fill=BLUE, anchor='mm')
+
+    if v.get('scene') == 'bike_pedal_pull': scene = bike
+
     def frame(t):
         fr = base.copy(); d = ImageDraw.Draw(fr)
         d.text((W / 2, 190), v['hook'], font=F('Black', 74 if len(v['hook']) < 14 else 62), fill=INK, anchor='mm')
@@ -92,7 +124,7 @@ def build(ep):
         return fr
 
     n = int(LEN * R.SR); m = R.bgm(LEN + 1.0, v.get('seed', 1)); mix = m[:n].copy() * 0.45
-    for c0 in (0, CYC):   # screech: filtered noise burst at the brake
+    for c0 in ((0, CYC) if v.get('scene', 'car_brake_balloon') == 'car_brake_balloon' else ()):   # screech: filtered noise burst at the brake
         a = int((c0 + 2.4) * R.SR); L = int(0.6 * R.SR); rng = np.random.default_rng(3)
         sq = 0.25 * np.sin(2 * np.pi * 2300 * np.arange(L) / R.SR) * (0.6 + 0.4 * rng.random(L)) * np.linspace(1, 0, L)
         mix[a:a + L] += sq[:max(0, n - a)]

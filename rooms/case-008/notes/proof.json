@@ -1,0 +1,7 @@
+{
+ "answer": 3,
+ "answer_text": "C",
+ "why": "창가 콘센트에 충전기만 남아 있었다는 건 아직 아무한테도 말하지 않은 사실이에요. 그런데 C는 회의실에 안 갔다면서 '창가 충전기'를 먼저 꺼냈죠. 현장에 가 본 사람만 아는 걸 C가 알고 있었어요.",
+ "reference": "퇴근 탐정 series, slip-of-the-tongue clue (knows an unreleased detail), not a lie/truth-teller logic puzzle",
+ "style": "story series (kit/style_story.py), cold open"
+}

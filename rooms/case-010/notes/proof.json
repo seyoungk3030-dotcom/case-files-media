@@ -1,0 +1,7 @@
+{
+ "answer": 3,
+ "answer_text": "B",
+ "why": "반짝이 가루는 트리를 꾸밀 때만 썼어요. 빈 상자 리본에 반짝이가 묻었다는 건, 트리를 꾸민 손으로 상자를 만졌다는 뜻이죠. 트리를 꾸민 사람은 B뿐이에요. C는 리본을 만졌지만 트리는 안 꾸며서 반짝이가 묻을 수 없어요.",
+ "reference": "퇴근 탐정 series, Christmas special (coordinator 12/21: Christmas theme 12/24-25), physical trace clue (glitter), not a lie/truth-teller puzzle",
+ "style": "story series (kit/style_story.py), cold open, new xmas scene"
+}

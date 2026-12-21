@@ -1,0 +1,7 @@
+{
+ "answer": 1,
+ "answer_text": "C",
+ "why": "CCTV 시계가 10분 빠르니까, 화면의 3시 50분은 실제로 3시 40분이에요. A는 3시 반부터 외부 미팅, B는 3시 45분에야 출근했으니 3시 40분엔 탕비실에 갈 수 없어요. C의 알리바이는 3시 50분뿐이라 3시 40분엔 비어 있죠.",
+ "reference": "퇴근 탐정 series, timeline/CCTV-clock clue, not a lie/truth-teller puzzle",
+ "style": "story series (kit/style_story.py), cold open, new pantry scene"
+}
