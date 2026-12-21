@@ -3912,7 +3912,7 @@
    "answer": "E6",
    "dir": "rooms/beat-001",
    "file": "rooms/beat-001/loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-23T02:30:00Z",
    "manual_browser": true,
    "note": "12/23 11:30 test (blink.puzzle sound-grid ref); replaces ROOM 208"
