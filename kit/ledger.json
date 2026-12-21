@@ -3741,7 +3741,7 @@
    "answer": "3",
    "dir": "rooms/diff-004",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-22T08:30:00Z",
    "manual_browser": true,
    "note": "promoted diff at 14:00; replaces loop-018 | HOLD 12/17: replaced by case-005 (퇴근 탐정 14:00 trial) | 12/21: re-queued for 12/22 17:30 (main lineup: diff daily)"
@@ -3930,7 +3930,7 @@
    "answer": "2",
    "dir": "rooms/stick-002",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-23T02:30:00Z",
    "manual_browser": true,
    "note": "stickman test #2 (bike pedal pull, unused backlog idea)"
@@ -3942,7 +3942,7 @@
    "answer": "3",
    "dir": "rooms/case-008",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-22T05:00:00Z",
    "manual_browser": true,
    "note": "series #8 slip-of-tongue clue; replaces loop-021"
@@ -3954,7 +3954,7 @@
    "answer": "1",
    "dir": "rooms/case-009",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-23T05:00:00Z",
    "manual_browser": true,
    "note": "series #9 CCTV clock 10 min fast; replaces loop-022"
@@ -3966,7 +3966,7 @@
    "answer": "3",
    "dir": "rooms/case-010",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-24T05:00:00Z",
    "manual_browser": true,
    "note": "series #10 Christmas, glitter clue; replaces loop-023"
@@ -3978,7 +3978,7 @@
    "answer": "2",
    "dir": "rooms/diff-005",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-23T08:30:00Z",
    "manual_browser": true,
    "note": "diff daily 17:30; replaces ROOM 209"
@@ -3990,7 +3990,7 @@
    "answer": "1",
    "dir": "rooms/diff-006",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-24T08:30:00Z",
    "manual_browser": true,
    "note": "diff daily 17:30, Christmas; replaces ROOM 212"
