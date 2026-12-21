@@ -9,7 +9,7 @@ import json, os, re, sys, datetime as dt
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 L = json.load(open(os.path.join(ROOT, 'kit/ledger.json')))
 START = dt.date(2026, 12, 1)  # DAY 1 = 12/2
-SLOTS = [('05:00', '오늘 2시 10초 문제'), ('02:30', '오전 11시 반 문제'), ('08:30', '오후 5시 반 문제')]
+SLOTS = [('05:00', '오늘 오후 2시 사건'), ('02:30', '오전 11시 반 문제'), ('08:30', '오후 5시 반 문제')]
 EMO = re.compile('[\U0001F300-\U0001FAFF☀-➿⬜⭐]️?')
 
 

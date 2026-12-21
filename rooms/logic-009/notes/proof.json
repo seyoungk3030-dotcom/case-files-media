@@ -1,0 +1,1 @@
+{"answer": 2, "answer_text": "C", "why": "A가 뒀다면 B, C 말이 둘 다 참이라 안 되고, B가 뒀다면 A, C 말이 둘 다 참이라 안 돼요. C가 뒀을 때만 B의 말 하나만 참이에요.", "reference": "logic format, one-truth-teller puzzle (Christmas special)"}

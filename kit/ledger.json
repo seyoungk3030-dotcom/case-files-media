@@ -2395,9 +2395,10 @@
    "mechanic": "escalator_walk_up_footsteps_N_w_over_w_plus_e_not_N_3d",
    "answer": "6849",
    "date": "2026.12.22",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-22T11:30:00Z",
-   "manual_browser": true
+   "manual_browser": true,
+   "note": "HOLD 12/21 (was SCHEDULED_IG): SY \"안 나온 거는 과감하게 버리고\" - ROOM posts dropped (195/201 at 150-280); 20:30 = logic/chalk"
   },
   {
    "room": 208,
@@ -2424,8 +2425,9 @@
    "mechanic": "rain_collected_depth_area_ratio_width_irrelevant_funnel_3d",
    "answer": "3381",
    "date": "2026.12.23",
-   "status": "QUEUED",
-   "post_at": "2026-12-23T11:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-23T11:30:00Z",
+   "note": "HOLD 12/21 (was QUEUED): SY \"안 나온 거는 과감하게 버리고\" - ROOM posts dropped (195/201 at 150-280); 20:30 = logic/chalk"
   },
   {
    "room": 211,
@@ -2433,8 +2435,9 @@
    "mechanic": "hose_thumb_jet_speed_flow_over_area_continuity_3d",
    "answer": "1468",
    "date": "2026.12.24",
-   "status": "QUEUED",
-   "post_at": "2026-12-24T02:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-24T02:30:00Z",
+   "note": "HOLD 12/21 (was QUEUED): SY \"안 나온 거는 과감하게 버리고\" - ROOM posts dropped (195/201 at 150-280); 20:30 = logic/chalk"
   },
   {
    "room": 212,
@@ -2452,8 +2455,9 @@
    "mechanic": "battery_series_reversed_cell_subtracts_not_zero_voltmeter_3d",
    "answer": "3609",
    "date": "2026.12.24",
-   "status": "QUEUED",
-   "post_at": "2026-12-24T11:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-24T11:30:00Z",
+   "note": "HOLD 12/21 (was QUEUED): SY \"안 나온 거는 과감하게 버리고\" - ROOM posts dropped (195/201 at 150-280); 20:30 = logic/chalk"
   },
   {
    "room": 214,
@@ -2461,8 +2465,9 @@
    "mechanic": "two_dice_sum_ordered_pairs_red_blue_not_unordered_count_3d",
    "answer": "4263",
    "date": "2026.12.25",
-   "status": "QUEUED",
-   "post_at": "2026-12-25T02:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-25T02:30:00Z",
+   "note": "HOLD 12/21 (was QUEUED): SY \"안 나온 거는 과감하게 버리고\" - ROOM posts dropped (195/201 at 150-280); 20:30 = logic/chalk"
   },
   {
    "room": 215,
@@ -2470,8 +2475,9 @@
    "mechanic": "capped_jug_holes_flow_only_if_air_can_enter_neck_or_top_hole_3d",
    "answer": "3052",
    "date": "2026.12.25",
-   "status": "QUEUED",
-   "post_at": "2026-12-25T08:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-25T08:30:00Z",
+   "note": "HOLD 12/21 (was QUEUED): SY \"안 나온 거는 과감하게 버리고\" - ROOM posts dropped (195/201 at 150-280); 20:30 = logic/chalk"
   },
   {
    "room": 216,
@@ -2479,8 +2485,9 @@
    "mechanic": "incline_boxes_slide_by_slope_vs_bottom_friction_mass_irrelevant_3d",
    "answer": "0462",
    "date": "2026.12.25",
-   "status": "QUEUED",
-   "post_at": "2026-12-25T11:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-25T11:30:00Z",
+   "note": "HOLD 12/21 (was QUEUED): SY \"안 나온 거는 과감하게 버리고\" - ROOM posts dropped (195/201 at 150-280); 20:30 = logic/chalk"
   },
   {
    "room": 217,
@@ -2488,8 +2495,9 @@
    "mechanic": "carousel_horse_speed_proportional_to_radius_same_turn_time_3d",
    "answer": "3213",
    "date": "2026.12.26",
-   "status": "QUEUED",
-   "post_at": "2026-12-26T02:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-26T02:30:00Z",
+   "note": "HOLD 12/21 (was QUEUED): SY \"안 나온 거는 과감하게 버리고\" - ROOM posts dropped (195/201 at 150-280); 20:30 = logic/chalk"
   },
   {
    "room": 218,
@@ -2497,8 +2505,9 @@
    "mechanic": "stair_climb_stride_sizes_ways_sum_of_lower_steps_fibonacci_3d",
    "answer": "5448",
    "date": "2026.12.26",
-   "status": "QUEUED",
-   "post_at": "2026-12-26T08:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-26T08:30:00Z",
+   "note": "HOLD 12/21 (was QUEUED): SY \"안 나온 거는 과감하게 버리고\" - ROOM posts dropped (195/201 at 150-280); 20:30 = logic/chalk"
   },
   {
    "room": 219,
@@ -2506,8 +2515,9 @@
    "mechanic": "sliding_window_rails_max_opening_width_minus_most_panels_one_rail_3d",
    "answer": "2245",
    "date": "2026.12.26",
-   "status": "QUEUED",
-   "post_at": "2026-12-26T11:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-26T11:30:00Z",
+   "note": "HOLD 12/21 (was QUEUED): SY \"안 나온 거는 과감하게 버리고\" - ROOM posts dropped (195/201 at 150-280); 20:30 = logic/chalk"
   },
   {
    "room": 220,
@@ -2515,8 +2525,9 @@
    "mechanic": "power_strip_bulky_plugs_cover_neighbours_overhang_ends_max_count_3d",
    "answer": "2534",
    "date": "2026.12.27",
-   "status": "QUEUED",
-   "post_at": "2026-12-27T02:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-27T02:30:00Z",
+   "note": "HOLD 12/21 (was QUEUED): SY \"안 나온 거는 과감하게 버리고\" - ROOM posts dropped (195/201 at 150-280); 20:30 = logic/chalk"
   },
   {
    "room": 221,
@@ -2524,8 +2535,9 @@
    "mechanic": "bookshelf_min_swaps_to_sort_misplaced_minus_cycles_3d",
    "answer": "2354",
    "date": "2026.12.27",
-   "status": "QUEUED",
-   "post_at": "2026-12-27T08:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-27T08:30:00Z",
+   "note": "HOLD 12/21 (was QUEUED): SY \"안 나온 거는 과감하게 버리고\" - ROOM posts dropped (195/201 at 150-280); 20:30 = logic/chalk"
   },
   {
    "room": 222,
@@ -2533,8 +2545,9 @@
    "mechanic": "raw_vs_boiled_egg_spin_stop_release_inner_liquid_inertia_3d",
    "answer": "2860",
    "date": "2026.12.27",
-   "status": "QUEUED",
-   "post_at": "2026-12-27T11:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-27T11:30:00Z",
+   "note": "HOLD 12/21 (was QUEUED): SY \"안 나온 거는 과감하게 버리고\" - ROOM posts dropped (195/201 at 150-280); 20:30 = logic/chalk"
   },
   {
    "room": 223,
@@ -2542,8 +2555,9 @@
    "mechanic": "lawn_sprinkler_spins_opposite_to_jets_reaction_stake_after_turn_3d",
    "answer": "7652",
    "date": "2026.12.28",
-   "status": "QUEUED",
-   "post_at": "2026-12-28T11:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-28T11:30:00Z",
+   "note": "HOLD 12/21 (was QUEUED): SY \"안 나온 거는 과감하게 버리고\" - ROOM posts dropped (195/201 at 150-280); 20:30 = logic/chalk"
   },
   {
    "room": 224,
@@ -2551,8 +2565,9 @@
    "mechanic": "parked_car_steer_then_reverse_rear_swings_to_steered_side_bicycle_model_cone_3d",
    "answer": "8746",
    "date": "2026.12.29",
-   "status": "QUEUED",
-   "post_at": "2026-12-29T11:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-29T11:30:00Z",
+   "note": "HOLD 12/21 (was QUEUED): SY \"안 나온 거는 과감하게 버리고\" - ROOM posts dropped (195/201 at 150-280); 20:30 = logic/chalk"
   },
   {
    "room": 225,
@@ -2560,8 +2575,9 @@
    "mechanic": "cup_string_phone_only_taut_unpinched_strings_carry_sound_3d",
    "answer": "4576",
    "date": "2026.12.30",
-   "status": "QUEUED",
-   "post_at": "2026-12-30T11:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-30T11:30:00Z",
+   "note": "HOLD 12/21 (was QUEUED): SY \"안 나온 거는 과감하게 버리고\" - ROOM posts dropped (195/201 at 150-280); 20:30 = logic/chalk"
   },
   {
    "room": 226,
@@ -2569,8 +2585,9 @@
    "mechanic": "paper_cup_rolls_in_circle_around_apex_toward_narrow_bottom_can_straight_3d",
    "answer": "3672",
    "date": "2026.12.31",
-   "status": "QUEUED",
-   "post_at": "2026-12-31T11:30:00Z"
+   "status": "HOLD",
+   "post_at": "2026-12-31T11:30:00Z",
+   "note": "HOLD 12/21 (was QUEUED): SY \"안 나온 거는 과감하게 버리고\" - ROOM posts dropped (195/201 at 150-280); 20:30 = logic/chalk"
   }
  ],
  "extra": [
@@ -3996,6 +4013,42 @@
    "post_at": "2026-12-24T08:30:00Z",
    "manual_browser": true,
    "note": "diff daily 17:30, Christmas; replaces ROOM 212"
+  },
+  {
+   "id": "logic-008",
+   "kind": "promoted",
+   "title": "카페 음료 추리",
+   "answer": "2",
+   "dir": "rooms/logic-008",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-22T11:30:00Z",
+   "manual_browser": true,
+   "note": "20:30 logic (elimination); replaces ROOM 207"
+  },
+  {
+   "id": "chalk-003",
+   "kind": "promoted",
+   "title": "저울 위 물컵에 손가락",
+   "answer": "2",
+   "dir": "rooms/chalk-003",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-23T11:30:00Z",
+   "manual_browser": true,
+   "note": "20:30 chalk (promoted: chalk-002 1,417); replaces ROOM 210"
+  },
+  {
+   "id": "logic-009",
+   "kind": "promoted",
+   "title": "크리스마스 몰래 선물, 진실은 한 명",
+   "answer": "2",
+   "dir": "rooms/logic-009",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-24T11:30:00Z",
+   "manual_browser": true,
+   "note": "20:30 logic Christmas (one truth-teller); replaces ROOM 213"
   }
  ]
 }
