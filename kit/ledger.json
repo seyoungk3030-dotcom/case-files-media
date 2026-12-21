@@ -3900,7 +3900,7 @@
    "answer": "2",
    "dir": "rooms/stick-001",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-22T02:30:00Z",
    "manual_browser": true,
    "note": "stickman-animation style test (SY ref 12/20); replaces ROOM 205"
