@@ -2264,9 +2264,10 @@
    "mechanic": "water_mixing_temperature_volume_weighted_average_3d",
    "answer": "5374",
    "date": "2026.12.18",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-18T11:30:00Z",
-   "manual_browser": true
+   "manual_browser": true,
+   "reel_url": "https://www.instagram.com/reel/DhFpjlhzFFQ/"
   },
   {
    "room": 196,
@@ -2296,9 +2297,10 @@
    "mechanic": "lift_scale_apparent_weight_accel_not_direction_watermelon_3d",
    "answer": "6564",
    "date": "2026.12.19",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-19T11:30:00Z",
-   "manual_browser": true
+   "manual_browser": true,
+   "reel_url": "https://www.instagram.com/reel/DhIOYCsT8x1/"
   },
   {
    "room": 199,
@@ -2328,9 +2330,10 @@
    "mechanic": "torch_count_inverse_square_distance_brightness_3d",
    "answer": "4982",
    "date": "2026.12.20",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-20T11:30:00Z",
-   "manual_browser": true
+   "manual_browser": true,
+   "reel_url": "https://www.instagram.com/reel/DhKzJ_RzH_T/"
   },
   {
    "room": 202,
@@ -3222,9 +3225,10 @@
    "mechanic": "test6_rainbow_opposite_sun_burn_cool_running_water_not_ice_great_wall_not_visible_from_orbit_pencil_graphite_carbon_not_lead_wrinkly_fingers_nerve_vasoconstriction",
    "dir": "rooms/test-006",
    "video": "rooms/test-006/test.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-19T04:00:00Z",
-   "manual_browser": true
+   "manual_browser": true,
+   "reel_url": "https://www.instagram.com/reel/DhHa5AbzKd5/"
   },
   {
    "id": "loop-021",
@@ -3654,10 +3658,11 @@
    "answer": "2",
    "dir": "rooms/diff-003",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-18T08:30:00Z",
    "manual_browser": true,
-   "note": "promoted diff format; replaces ROOM 194"
+   "note": "promoted diff format; replaces ROOM 194",
+   "reel_url": "https://www.instagram.com/reel/DhFVAbVzOW9/"
   },
   {
    "id": "dossier-001",
@@ -3717,10 +3722,11 @@
    "answer": "2",
    "dir": "rooms/news-001",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-19T02:30:00Z",
    "manual_browser": true,
-   "note": "new visual style test (news screen); replaces ROOM 196"
+   "note": "new visual style test (news screen); replaces ROOM 196",
+   "reel_url": "https://www.instagram.com/reel/DhHQjzjTtAA/"
   },
   {
    "id": "diff-004",
@@ -3741,10 +3747,11 @@
    "answer": "1",
    "dir": "rooms/logic-005",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-19T08:30:00Z",
    "manual_browser": true,
-   "note": "promoted logic at 17:30; replaces ROOM 197"
+   "note": "promoted logic at 17:30; replaces ROOM 197",
+   "reel_url": "https://www.instagram.com/reel/DhH5zHYznq3/"
   },
   {
    "id": "story-001",
@@ -3805,10 +3812,11 @@
    "answer": "3",
    "dir": "rooms/case-005",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-19T05:00:00Z",
    "manual_browser": true,
-   "note": "series #5; replaces diff-004 | 12/17 rebuilt as clue puzzle (torn nori), answer 3; re-swap in IG"
+   "note": "series #5; replaces diff-004 | 12/17 rebuilt as clue puzzle (torn nori), answer 3; re-swap in IG",
+   "reel_url": "https://www.instagram.com/reel/DhHhvjiTNbb/"
   },
   {
    "id": "case-006",
@@ -3817,10 +3825,11 @@
    "answer": "2",
    "dir": "rooms/case-006",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-20T05:00:00Z",
    "manual_browser": true,
-   "note": "series #6; replaces loop-019; teases #7 회식 자리, 사라진 법인카드"
+   "note": "series #6; replaces loop-019; teases #7 회식 자리, 사라진 법인카드",
+   "reel_url": "https://www.instagram.com/reel/DhKGncDzrcJ/"
   },
   {
    "id": "sheet-002",
@@ -3829,10 +3838,11 @@
    "answer": "3",
    "dir": "rooms/sheet-002",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-20T02:30:00Z",
    "manual_browser": true,
-   "note": "truth/lie test in exam-sheet style; replaces ROOM 199"
+   "note": "truth/lie test in exam-sheet style; replaces ROOM 199",
+   "reel_url": "https://www.instagram.com/reel/DhJ1W1vzdzA/"
   },
   {
    "id": "logic-006",
@@ -3841,10 +3851,11 @@
    "answer": "3",
    "dir": "rooms/logic-006",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-20T08:30:00Z",
    "manual_browser": true,
-   "note": "truth/lie knights & knaves; replaces ROOM 200"
+   "note": "truth/lie knights & knaves; replaces ROOM 200",
+   "reel_url": "https://www.instagram.com/reel/DhKemTwT6Ve/"
   },
   {
    "id": "chalk-002",
