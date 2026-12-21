@@ -2404,7 +2404,7 @@
    "mechanic": "swing_pendulum_period_sqrt_length_mass_amplitude_irrelevant_3d",
    "answer": "3324",
    "date": "2026.12.23",
-   "status": "QUEUED",
+   "status": "HOLD",
    "post_at": "2026-12-23T02:30:00Z"
   },
   {
@@ -3904,6 +3904,18 @@
    "post_at": "2026-12-22T02:30:00Z",
    "manual_browser": true,
    "note": "stickman-animation style test (SY ref 12/20); replaces ROOM 205"
+  },
+  {
+   "id": "beat-001",
+   "kind": "test-slot",
+   "title": "결재 도장 소리 찾기",
+   "answer": "E6",
+   "dir": "rooms/beat-001",
+   "file": "rooms/beat-001/loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-23T02:30:00Z",
+   "manual_browser": true,
+   "note": "12/23 11:30 test (blink.puzzle sound-grid ref); replaces ROOM 208"
   }
  ]
 }
