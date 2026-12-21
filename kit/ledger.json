@@ -3870,10 +3870,11 @@
    "answer": "2",
    "dir": "rooms/chalk-002",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-21T02:30:00Z",
    "manual_browser": true,
-   "note": "chalk style (best test style); everyday-physics trap; replaces ROOM 202"
+   "note": "chalk style (best test style); everyday-physics trap; replaces ROOM 202",
+   "reel_url": "https://www.instagram.com/reel/DhMaLozz9__/"
   },
   {
    "id": "case-007",
@@ -3882,10 +3883,11 @@
    "answer": "2",
    "dir": "rooms/case-007",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-21T05:00:00Z",
    "manual_browser": true,
-   "note": "series #7 receipt-clue (not lie); cold open; replaces loop-020; teases #8 회의실 의자, 사라진 노트북"
+   "note": "series #7 receipt-clue (not lie); cold open; replaces loop-020; teases #8 회의실 의자, 사라진 노트북",
+   "reel_url": "https://www.instagram.com/reel/DhMrUAkTyPq/"
   },
   {
    "id": "logic-007",
