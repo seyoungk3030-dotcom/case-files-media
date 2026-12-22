@@ -4064,7 +4064,7 @@
    "note": "11:30 test: POV 2-choice (ref @stickmotion.anim), kit/style_pov.py",
    "mechanic": "pov_text_from_mom_package_but_mom_away_app_zero_call_guard",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "manual_browser": true
   },
   {
@@ -4077,7 +4077,7 @@
    "note": "20:30 chalk; replaces chalk-003 (ROOM 112 reuse)",
    "mechanic": "two_straws_one_outside_cup_no_pressure_drop_cannot_drink_chalk",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "manual_browser": true
   },
   {
@@ -4090,7 +4090,7 @@
    "note": "14:00 case (called-numbers elimination); replaces loop-024",
    "mechanic": "bingo_called_numbers_uncalled_31_elimination",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "manual_browser": true
   },
   {
@@ -4103,7 +4103,7 @@
    "note": "17:30 diff Christmas gingerbread house, 5 differences",
    "mechanic": "spot_difference_gingerbread_house_5",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "manual_browser": true
   },
   {
