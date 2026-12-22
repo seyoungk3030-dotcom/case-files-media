@@ -1,0 +1,5 @@
+{"theme": "chalk", "seed": 704, "len": 9, "case": "011",
+ "sprite": "/home/user/case-files-media/rooms/chalk-004/.build-3d/straws.png", "sprite_w": 620,
+ "hook": "빨대 하나만 컵 밖에 뒀을 뿐인데", "question": ["빨대 2개를 같이 물고 빨아요.", "하나는 컵 밖. 주스는?"],
+ "options": ["평소처럼 올라온다", "두 배로 빨리 올라온다", "거의 안 올라온다"], "answer": 3,
+ "cta": "번호만 댓글로!", "sub": "정답은 내일 밤 8시 반에", "share": "같이 해볼 친구한테 보내기"}

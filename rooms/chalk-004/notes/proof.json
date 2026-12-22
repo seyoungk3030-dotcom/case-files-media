@@ -1,0 +1,1 @@
+{"answer": 3, "answer_text": "거의 안 올라온다", "why": "빨대로 마실 수 있는 건 입 안 공기를 빼서, 바깥 공기가 주스를 밀어 올리기 때문이에요. 그런데 컵 밖 빨대로 공기가 계속 들어와 입 안이 금방 채워지니, 주스를 밀어 올릴 압력 차가 안 생겨 거의 안 올라와요.", "check": "air-pressure straw challenge; distinct from test1 capped straw (finger holds water) and all ledger mechanics", "mechanic": "two_straws_one_outside_cup_no_pressure_drop_cannot_drink_chalk"}

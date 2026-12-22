@@ -147,7 +147,25 @@ def xmas(rng):   # 송년회/크리스마스 파티룸: dark green wall, string 
     return im
 
 
-SCENES = {'office': office, 'meeting': meeting, 'subway': subway, 'elevator': elevator, 'store': store, 'parking': parking, 'restaurant': restaurant, 'pantry': pantry, 'xmas': xmas}
+def bingo(rng):   # 신년회 홀: navy wall, '2027 신년회' banner, big bingo board with called numbers lit
+    im = Image.new('RGBA', (W, H), (24, 30, 64, 255)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle([140, 90, W - 140, 200], 24, fill=(230, 60, 70, 255)); d.text((W / 2, 145), '2027 신년회 빙고', font=S.F('Black', 56), fill=(255, 240, 200), anchor='mm')
+    called = {7, 13, 21, 28, 35}
+    for r in range(5):
+        for c in range(8):
+            n = r * 8 + c + 1; x = 130 + c * 105; y = 280 + r * 105
+            on = n in called; d.ellipse([x, y, x + 86, y + 86], fill=(255, 210, 80, 255) if on else (50, 60, 110, 255))
+            d.text((x + 43, y + 43), str(n), font=S.F('Bold', 36), fill=(30, 30, 40) if on else (150, 160, 200), anchor='mm')
+    d.rectangle([0, 1100, W, H], fill=(40, 30, 40, 255)); d.rounded_rectangle([80, 1150, W - 80, 1450], 26, fill=(70, 50, 60, 255))
+    for k in range(3):
+        x = 150 + k * 280; d.rectangle([x, 1200, x + 220, 1400], fill=(250, 250, 245, 255))
+        for i in range(4): d.line([(x + 10, 1240 + i * 40), (x + 210, 1240 + i * 40)], fill=(200, 200, 200, 255), width=3)
+    for k in range(30):
+        x, y = int(rng.integers(0, W)), int(rng.integers(820, 1100)); d.rectangle([x, y, x + 10, y + 5], fill=[(255, 90, 90, 255), (255, 220, 80, 255), (120, 220, 255, 255)][k % 3])
+    return im
+
+
+SCENES = {'office': office, 'meeting': meeting, 'subway': subway, 'elevator': elevator, 'store': store, 'parking': parking, 'restaurant': restaurant, 'pantry': pantry, 'xmas': xmas, 'bingo': bingo}
 
 
 def load_wav(path, sr, tempo=1.25):

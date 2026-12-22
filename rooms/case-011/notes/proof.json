@@ -1,0 +1,7 @@
+{
+ "answer": 2,
+ "answer_text": "C",
+ "why": "불린 숫자는 7, 13, 21, 28, 35 다섯 개뿐이에요. A와 B는 순서만 다를 뿐 다섯 숫자가 모두 불린 숫자라 진짜 빙고예요. C의 줄에는 한 번도 불리지 않은 31이 들어 있으니, C가 빙고판을 조작했어요.",
+ "reference": "퇴근 탐정 series, called-numbers elimination (not a lie/truth-teller puzzle); A/B same set in different order as a decoy",
+ "style": "story series (kit/style_story.py), cold open, new bingo scene"
+}

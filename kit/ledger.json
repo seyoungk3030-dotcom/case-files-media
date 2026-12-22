@@ -3312,10 +3312,11 @@
    "answer": 2,
    "dir": "rooms/loop-024",
    "video": "rooms/loop-024/loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-25T05:00:00Z",
    "solution": "rooms/loop-024/notes/solution.txt",
-   "manual_browser": true
+   "manual_browser": true,
+   "note": "; HOLD 12/22: slot given to case-011"
   },
   {
    "id": "loop-025",
@@ -4035,10 +4036,11 @@
    "answer": "2",
    "dir": "rooms/chalk-003",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-23T11:30:00Z",
    "manual_browser": true,
-   "note": "20:30 chalk (promoted: chalk-002 1,417); replaces ROOM 210"
+   "note": "20:30 chalk (promoted: chalk-002 1,417); replaces ROOM 210; HOLD 12/22: repeats ROOM 112 물컵 저울 mechanic, replaced by chalk-004",
+   "mechanic": "scale_reading_dip_finger_chalk (dup of ROOM 112)"
   },
   {
    "id": "logic-009",
@@ -4051,6 +4053,71 @@
    "post_at": "2026-12-24T11:30:00Z",
    "manual_browser": true,
    "note": "20:30 logic Christmas (one truth-teller); replaces ROOM 213"
+  },
+  {
+   "id": "pov-001",
+   "kind": "test-slot",
+   "title": "밤 10시 47분, 문 열까?",
+   "answer": "B",
+   "dir": "rooms/pov-001",
+   "post_at": "2026-12-24T02:30:00Z",
+   "note": "11:30 test: POV 2-choice (ref @stickmotion.anim), kit/style_pov.py",
+   "mechanic": "pov_text_from_mom_package_but_mom_away_app_zero_call_guard",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "manual_browser": true
+  },
+  {
+   "id": "chalk-004",
+   "kind": "promoted",
+   "title": "빨대 2개, 하나는 컵 밖",
+   "answer": "3",
+   "dir": "rooms/chalk-004",
+   "post_at": "2026-12-23T11:30:00Z",
+   "note": "20:30 chalk; replaces chalk-003 (ROOM 112 reuse)",
+   "mechanic": "two_straws_one_outside_cup_no_pressure_drop_cannot_drink_chalk",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "manual_browser": true
+  },
+  {
+   "id": "case-011",
+   "kind": "promoted",
+   "title": "퇴근 탐정 사건 #11 신년회 빙고, 조작된 숫자",
+   "answer": "2",
+   "dir": "rooms/case-011",
+   "post_at": "2026-12-25T05:00:00Z",
+   "note": "14:00 case (called-numbers elimination); replaces loop-024",
+   "mechanic": "bingo_called_numbers_uncalled_31_elimination",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "manual_browser": true
+  },
+  {
+   "id": "diff-007",
+   "kind": "promoted",
+   "title": "크리스마스 과자집 다른 그림",
+   "answer": "3",
+   "dir": "rooms/diff-007",
+   "post_at": "2026-12-25T08:30:00Z",
+   "note": "17:30 diff Christmas gingerbread house, 5 differences",
+   "mechanic": "spot_difference_gingerbread_house_5",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "manual_browser": true
+  },
+  {
+   "id": "chalk-005",
+   "kind": "promoted",
+   "title": "물병 가장 빨리 비우는 법",
+   "answer": "2",
+   "dir": "rooms/chalk-005",
+   "post_at": "2026-12-25T11:30:00Z",
+   "note": "20:30 chalk; caption gets 12/25 11:30 answer in next run",
+   "mechanic": "bottle_swirl_vortex_air_core_empties_faster_chalk",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "manual_browser": true
   }
  ]
 }
