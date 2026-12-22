@@ -2363,10 +2363,11 @@
    "mechanic": "thunder_flash_seconds_div3_km_not_one_per_second_3d",
    "answer": "3214",
    "date": "2026.12.21",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-21T11:30:00Z",
    "manual_browser": true,
-   "note": "12/18: re-added in IG with new caption (main e997873)"
+   "note": "12/18: re-added in IG with new caption (main e997873)",
+   "reel_url": "https://www.instagram.com/reel/DhNX_tVzbxL/"
   },
   {
    "room": 205,
@@ -3913,10 +3914,11 @@
    "answer": "2",
    "dir": "rooms/logic-007",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-21T08:30:00Z",
    "manual_browser": true,
-   "note": "seating elimination (not truth/lie); replaces ROOM 203"
+   "note": "seating elimination (not truth/lie); replaces ROOM 203",
+   "reel_url": "https://www.instagram.com/reel/DhNDboiziQH/"
   },
   {
    "id": "stick-001",
