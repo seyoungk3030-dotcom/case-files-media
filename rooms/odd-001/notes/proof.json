@@ -1,0 +1,1 @@
+{"answer": 1, "answer_text": "1번 구역", "why": "왼쪽 1번 구역의 작은 소나무가 A는 3층, B는 2층이에요. 나머지는 모두 똑같아요.", "reference": "test 12/25: hit-inspired (SY 12/22 '잘 된거 비슷한걸 테스트로'): diff-003 snowman winter scene look, but ONE difference + answer by zone number (new mechanic)", "mechanic": "spot_single_difference_answer_by_zone_number"}

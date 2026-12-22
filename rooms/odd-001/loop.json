@@ -1,0 +1,6 @@
+{"seed": 801, "len": 10, "sprite": "/home/user/case-files-media/rooms/odd-001/.build-3d/odd.png", "sprite_w": 820,
+ "hook": "딱 한 곳만 달라요. 5초 안에 찾으면 눈썰미 인정",
+ "question": ["A와 B, 다른 곳은", "몇 번 구역에 있을까?"],
+ "options": ["1번 구역", "2번 구역", "3번 구역"], "answer": 1,
+ "cta": "번호만 댓글로!", "sub": "정답은 오늘 밤 8시 반 영상에서", "share": "눈썰미 좋은 친구한테 보내기",
+ "brand": "퇴근 후 사건파일 · 크리스마스 특집"}

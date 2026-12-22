@@ -4118,6 +4118,19 @@
    "file": "loop.mp4",
    "status": "QUEUED",
    "manual_browser": true
+  },
+  {
+   "id": "odd-001",
+   "kind": "test-slot",
+   "title": "딱 한 곳만 다른 겨울 마당",
+   "answer": "1",
+   "dir": "rooms/odd-001",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-25T02:30:00Z",
+   "manual_browser": true,
+   "note": "11:30 test: hit-inspired (diff-003 look), one difference, answer by zone",
+   "mechanic": "spot_single_difference_answer_by_zone_number"
   }
  ]
 }
