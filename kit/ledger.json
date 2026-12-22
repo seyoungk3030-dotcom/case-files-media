@@ -3940,10 +3940,11 @@
    "answer": "E6",
    "dir": "rooms/beat-001",
    "file": "rooms/beat-001/loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-22T02:30:00Z",
    "manual_browser": true,
-   "note": "12/23 11:30 test (blink.puzzle sound-grid ref); replaces ROOM 208 | moved to 12/22 11:30 (stick-001 HOLD); Chrome must reschedule"
+   "note": "12/23 11:30 test (blink.puzzle sound-grid ref); replaces ROOM 208 | moved to 12/22 11:30 (stick-001 HOLD); Chrome must reschedule",
+   "reel_url": "https://www.instagram.com/reel/DhO_BllTlj9/"
   },
   {
    "id": "stick-002",
@@ -3964,10 +3965,11 @@
    "answer": "3",
    "dir": "rooms/case-008",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-22T05:00:00Z",
    "manual_browser": true,
-   "note": "series #8 slip-of-tongue clue; replaces loop-021"
+   "note": "series #8 slip-of-tongue clue; replaces loop-021",
+   "reel_url": "https://www.instagram.com/reel/DhPQKL9TG-D/"
   },
   {
    "id": "case-009",
