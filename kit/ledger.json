@@ -4116,7 +4116,7 @@
    "note": "20:30 chalk; caption gets 12/25 11:30 answer in next run",
    "mechanic": "bottle_swirl_vortex_air_core_empties_faster_chalk",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "manual_browser": true
   },
   {
@@ -4126,7 +4126,7 @@
    "answer": "1",
    "dir": "rooms/odd-001",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-25T02:30:00Z",
    "manual_browser": true,
    "note": "11:30 test: hit-inspired (diff-003 look), one difference, answer by zone",
