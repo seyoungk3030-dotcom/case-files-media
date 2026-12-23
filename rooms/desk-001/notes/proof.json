@@ -1,0 +1,1 @@
+{"answer": 2, "answer_text": "C", "why": "마우스가 키보드 왼쪽에 있으니 주인은 왼손잡이(A 또는 C)예요. 머그컵에 티백 줄과 꼬리표가 걸려 있으니 커피가 아니라 차를 마시는 사람이죠. 왼손잡이이면서 녹차만 마시는 사람은 C예요.", "reference": "11:30 test 12/26: hit-inspired (logic-008 cafe deduction 1,718 views / 21 shares) but evidence photo at frame 0 to cut the 71% early skip", "mechanic": "desk_photo_owner_mouse_side_teabag_two_clue_match"}

@@ -3326,10 +3326,11 @@
    "answer": 1,
    "dir": "rooms/loop-025",
    "video": "rooms/loop-025/loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-26T05:00:00Z",
    "solution": "rooms/loop-025/notes/solution.txt",
-   "manual_browser": true
+   "manual_browser": true,
+   "note": "; HOLD 12/23: slot given to case-012"
   },
   {
    "id": "loop-026",
@@ -4135,6 +4136,58 @@
    "manual_browser": true,
    "note": "11:30 test: hit-inspired (diff-003 look), one difference, answer by zone",
    "mechanic": "spot_single_difference_answer_by_zone_number"
+  },
+  {
+   "id": "desk-001",
+   "kind": "test-slot",
+   "title": "책상 사진 한 장, 주인은?",
+   "answer": "2",
+   "dir": "rooms/desk-001",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-26T02:30:00Z",
+   "manual_browser": true,
+   "note": "11:30 test: evidence-photo deduction (logic hit look, photo at frame 0)",
+   "mechanic": "desk_photo_owner_mouse_side_teabag_two_clue_match"
+  },
+  {
+   "id": "case-012",
+   "kind": "promoted",
+   "title": "퇴근 탐정 사건 #12 새해 첫 출근, 바뀐 비밀번호",
+   "answer": "3",
+   "dir": "rooms/case-012",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-26T05:00:00Z",
+   "manual_browser": true,
+   "note": "14:00 case (phone keypad cipher)",
+   "mechanic": "phone_keypad_letters_initials_to_digits_cipher"
+  },
+  {
+   "id": "logic-010",
+   "kind": "promoted",
+   "title": "눈뭉치에 깨진 창문, 거짓말쟁이 1명",
+   "answer": "1",
+   "dir": "rooms/logic-010",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-26T08:30:00Z",
+   "manual_browser": true,
+   "note": "17:30 deduction (coordinator 12/23: diff paused until 12/24-25 numbers); tense scene at frame 0",
+   "mechanic": "exactly_one_liar_accusations_snowball_window"
+  },
+  {
+   "id": "chalk-006",
+   "kind": "promoted",
+   "title": "맹물 vs 소금물 얼음",
+   "answer": "2",
+   "dir": "rooms/chalk-006",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-26T11:30:00Z",
+   "manual_browser": true,
+   "note": "20:30 chalk",
+   "mechanic": "ice_cube_fresh_vs_salt_water_meltwater_stratification_chalk"
   }
  ]
 }

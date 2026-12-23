@@ -1,0 +1,8 @@
+{
+ "answer": 3,
+ "answer_text": "B",
+ "why": "휴대폰 자판에서 J·K·L은 5, G·H·I는 4, M·N·O는 6이에요. A의 KMS는 5·6·7, C의 PJH는 7·5·4라 안 맞고, B의 LHN이 딱 5·4·6이에요. 비밀번호를 바꾼 사람은 B예요.",
+ "reference": "퇴근 탐정 series, cipher clue (phone keypad letters), not a lie/truth-teller puzzle",
+ "style": "story series (kit/style_story.py), cold open, office scene",
+ "mechanic": "phone_keypad_letters_initials_to_digits_cipher"
+}

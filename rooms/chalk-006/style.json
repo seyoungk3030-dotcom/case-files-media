@@ -1,0 +1,5 @@
+{"theme": "chalk", "seed": 706, "len": 9, "case": "013",
+ "sprite": "/home/user/case-files-media/rooms/chalk-006/.build-3d/ice2.png", "sprite_w": 620,
+ "hook": "얼음 두 개, 어느 쪽이 먼저 사라질까", "question": ["같은 얼음을 맹물, 소금물에 띄워요.", "먼저 다 녹는 쪽은?"],
+ "options": ["소금물 쪽", "맹물 쪽", "동시에 녹는다"], "answer": 2,
+ "cta": "번호만 댓글로!", "sub": "정답은 내일 밤 8시 반에", "share": "과학 좋아하는 친구한테 보내기"}

@@ -1,0 +1,6 @@
+{"seed": 901, "len": 10, "sprite": "/home/user/case-files-media/rooms/desk-001/.build-3d/sprite.png", "sprite_w": 860,
+ "hook": "사진 한 장으로 찾는 책상 주인",
+ "question": ["이 책상 주인은 누구일까?", "단서는 사진 속에 2개!"],
+ "options": ["B", "C", "A"], "answer": 2,
+ "cta": "번호만 댓글로!", "sub": "정답은 오늘 밤 8시 반 영상에서", "share": "눈치 빠른 동료한테 보내기",
+ "brand": "퇴근 후 사건파일 · 두뇌퀴즈"}
