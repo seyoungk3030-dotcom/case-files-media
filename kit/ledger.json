@@ -3760,10 +3760,11 @@
    "answer": "3",
    "dir": "rooms/diff-004",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-22T08:30:00Z",
    "manual_browser": true,
-   "note": "promoted diff at 14:00; replaces loop-018 | HOLD 12/17: replaced by case-005 (퇴근 탐정 14:00 trial) | 12/21: re-queued for 12/22 17:30 (main lineup: diff daily)"
+   "note": "promoted diff at 14:00; replaces loop-018 | HOLD 12/17: replaced by case-005 (퇴근 탐정 14:00 trial) | 12/21: re-queued for 12/22 17:30 (main lineup: diff daily)",
+   "reel_url": "https://www.instagram.com/reel/DhPoKZbzuZT/"
   },
   {
    "id": "logic-005",
@@ -4026,10 +4027,11 @@
    "answer": "2",
    "dir": "rooms/logic-008",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-22T11:30:00Z",
    "manual_browser": true,
-   "note": "20:30 logic (elimination); replaces ROOM 207"
+   "note": "20:30 logic (elimination); replaces ROOM 207",
+   "reel_url": "https://www.instagram.com/reel/DhP812JTesv/"
   },
   {
    "id": "chalk-003",
