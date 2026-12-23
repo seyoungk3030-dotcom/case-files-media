@@ -3300,9 +3300,10 @@
    "mechanic": "test7_sound_faster_in_water_iron_vs_feather_1kg_same_soap_grabs_oil_and_water_sea_salt_from_rivers_lightning_strikes_same_place_again",
    "dir": "rooms/test-007",
    "video": "rooms/test-007/test.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-23T04:00:00Z",
-   "manual_browser": true
+   "manual_browser": true,
+   "reel_url": "https://www.instagram.com/reel/DhRuG2GTDs-/"
   },
   {
    "id": "loop-024",
@@ -3955,10 +3956,11 @@
    "answer": "2",
    "dir": "rooms/stick-002",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-23T02:30:00Z",
    "manual_browser": true,
-   "note": "stickman test #2 (bike pedal pull, unused backlog idea)"
+   "note": "stickman test #2 (bike pedal pull, unused backlog idea)",
+   "reel_url": "https://www.instagram.com/reel/DhRj1P7zkV5/"
   },
   {
    "id": "case-008",
@@ -3980,10 +3982,11 @@
    "answer": "1",
    "dir": "rooms/case-009",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-23T05:00:00Z",
    "manual_browser": true,
-   "note": "series #9 CCTV clock 10 min fast; replaces loop-022"
+   "note": "series #9 CCTV clock 10 min fast; replaces loop-022",
+   "reel_url": "https://www.instagram.com/reel/DhR093wThiF/"
   },
   {
    "id": "case-010",
