@@ -1,0 +1,1 @@
+{"answer": 2, "answer_text": "8층", "why": "버튼 숫자는 많이 누를수록 닳아서 흐려져요. 1층 말고 숫자가 닳아 버린 버튼은 8층 하나뿐이라, 8층이 제일 많이 눌리는 층이에요.", "reference": "11:30 test: single-picture find-the-clue, ~7 s (12/24 ref scan @pebby_choice)", "mechanic": "worn_out_button_label_most_pressed_floor"}

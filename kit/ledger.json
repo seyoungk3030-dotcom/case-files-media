@@ -4261,6 +4261,19 @@
    "manual_browser": true,
    "note": "17:30 deduction, scene + time hook",
    "mechanic": "identical_mugs_steam_amount_cooling_order_who_poured_first"
+  },
+  {
+   "id": "lift-001",
+   "kind": "test-slot",
+   "title": "닳은 엘리베이터 버튼",
+   "answer": "2",
+   "dir": "rooms/lift-001",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-28T02:30:00Z",
+   "manual_browser": true,
+   "note": "11:30 test, single picture find-the-clue 7 s",
+   "mechanic": "worn_out_button_label_most_pressed_floor"
   }
  ]
 }

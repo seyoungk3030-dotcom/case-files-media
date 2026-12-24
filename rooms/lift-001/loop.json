@@ -1,0 +1,6 @@
+{"seed": 2801, "len": 7, "sprite": "/home/user/case-files-media/rooms/lift-001/.build-3d/panel.png", "sprite_w": 760,
+ "hook": "5초 안에 찾으면 출근러 눈썰미 인정",
+ "question": ["우리 회사 엘리베이터 버튼,", "1층 빼고 제일 붐비는 층은?"],
+ "options": ["3층", "8층", "12층"], "answer": 2,
+ "cta": "번호만 댓글로!", "sub": "정답은 오늘 밤 8시 반 영상에서", "share": "회사 동료한테 보내기",
+ "brand": "퇴근 후 사건파일 · 관찰력 퀴즈"}
