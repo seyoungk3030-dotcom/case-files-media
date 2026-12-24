@@ -4388,7 +4388,7 @@
    "answer": "2",
    "dir": "rooms/chalk-010",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "SCHEDULED_IG",
    "post_at": "2026-12-30T11:30:00Z",
    "manual_browser": true,
    "note": "20:30 chalk physics",
