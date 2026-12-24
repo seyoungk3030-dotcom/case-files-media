@@ -1,0 +1,6 @@
+{"seed": 1212, "len": 9, "sprite": "/home/user/case-files-media/rooms/logic-012/.build-3d/mugs.png", "sprite_w": 860,
+ "hook": "7초 안에 맞히면 눈썰미 탐정 인정",
+ "question": ["셋 다 커피를 타 두고 회의에 갔다.", "가장 먼저 커피를 탄 사람은?"],
+ "options": ["A", "C", "B"], "answer": 2,
+ "cta": "번호만 댓글로!", "sub": "정답은 오늘 밤 8시 반 영상에서", "share": "눈썰미 좋은 친구한테 보내기",
+ "brand": "퇴근 후 사건파일 · 두뇌퀴즈"}

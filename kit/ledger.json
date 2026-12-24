@@ -4248,6 +4248,19 @@
    "manual_browser": true,
    "note": "20:30 chalk",
    "mechanic": "paper_cup_water_over_flame_does_not_burn_water_caps_temperature_chalk"
+  },
+  {
+   "id": "logic-012",
+   "kind": "promoted",
+   "title": "김 안 나는 커피",
+   "answer": "2",
+   "dir": "rooms/logic-012",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-28T08:30:00Z",
+   "manual_browser": true,
+   "note": "17:30 deduction, scene + time hook",
+   "mechanic": "identical_mugs_steam_amount_cooling_order_who_poured_first"
   }
  ]
 }

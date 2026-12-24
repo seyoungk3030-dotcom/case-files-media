@@ -1,0 +1,1 @@
+{"answer": 2, "answer_text": "C", "why": "세 잔 모두 같은 머그, 같은 커피, 같은 양이라 식는 속도도 같아요. 그러니 김이 가장 적게 나는 잔이 가장 오래 식은 잔이에요. 김이 하나도 안 나는 C가 가장 먼저 커피를 탔어요.", "reference": "17:30 deduction; scene at frame 0 + time-limit hook", "mechanic": "identical_mugs_steam_amount_cooling_order_who_poured_first"}
