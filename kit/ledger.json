@@ -3996,10 +3996,11 @@
    "answer": "3",
    "dir": "rooms/case-010",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-24T05:00:00Z",
    "manual_browser": true,
-   "note": "series #10 Christmas, glitter clue; replaces loop-023"
+   "note": "series #10 Christmas, glitter clue; replaces loop-023",
+   "reel_url": "https://www.instagram.com/reel/DhUZszjTSeO/"
   },
   {
    "id": "diff-005",
@@ -4074,8 +4075,9 @@
    "note": "11:30 test: POV 2-choice (ref @stickmotion.anim), kit/style_pov.py",
    "mechanic": "pov_text_from_mom_package_but_mom_away_app_zero_call_guard",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
-   "manual_browser": true
+   "status": "PUBLISHED",
+   "manual_browser": true,
+   "reel_url": "https://www.instagram.com/reel/DhUIhwNzIqB/"
   },
   {
    "id": "chalk-004",
