@@ -1,0 +1,1 @@
+{"answer": 3, "answer_text": "B", "why": "프린터 출력물은 새로 뽑힌 종이가 위에 쌓여요. 아래부터 A 보고서, 기밀, C 견적서 순이에요. A가 제일 먼저, C가 마지막이고, B는 A 바로 다음에 뽑았다고 했으니 가운데 있는 기밀 문서는 B 거예요.", "reference": "17:30 deduction; scene at frame 0 + time-limit hook", "mechanic": "printer_tray_stack_newest_on_top_print_order_middle_job"}

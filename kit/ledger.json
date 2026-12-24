@@ -3341,11 +3341,11 @@
    "answer": 3,
    "dir": "rooms/loop-026",
    "video": "rooms/loop-026/loop.mp4",
-   "status": "QUEUED",
+   "status": "HOLD",
    "post_at": "2026-12-29T08:30:00Z",
    "solution": "rooms/loop-026/notes/solution.txt",
    "manual_browser": false,
-   "note": "; HOLD 12/24: slot given to case-013 | QUEUED 12/24: holiday gap, auto-posted by queued-post (API) while SY PC off"
+   "note": "; HOLD 12/24: slot given to case-013 | QUEUED 12/24: holiday gap, auto-posted by queued-post (API) while SY PC off | HOLD 12/24: logic-013"
   },
   {
    "id": "test-008",
@@ -4328,6 +4328,19 @@
    "manual_browser": true,
    "note": "11:30 test, single picture find-the-clue 7 s",
    "mechanic": "sticky_note_bottom_curls_with_age_flat_one_is_newest"
+  },
+  {
+   "id": "logic-013",
+   "kind": "promoted",
+   "title": "프린터에 남은 기밀 문서",
+   "answer": "3",
+   "dir": "rooms/logic-013",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-29T08:30:00Z",
+   "manual_browser": true,
+   "note": "17:30 deduction, scene + time hook",
+   "mechanic": "printer_tray_stack_newest_on_top_print_order_middle_job"
   }
  ]
 }
