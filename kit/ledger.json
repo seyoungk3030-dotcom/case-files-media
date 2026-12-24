@@ -3380,10 +3380,11 @@
    "answer": 2,
    "dir": "rooms/loop-028",
    "video": "rooms/loop-028/loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-29T05:00:00Z",
    "solution": "rooms/loop-028/notes/solution.txt",
-   "manual_browser": true
+   "manual_browser": true,
+   "note": " | HOLD 12/24: case-014"
   },
   {
    "id": "loop-029",
@@ -4301,6 +4302,19 @@
    "manual_browser": true,
    "note": "20:30 chalk physics",
    "mechanic": "ink_drop_diffuses_faster_in_hot_water_molecular_motion_chalk"
+  },
+  {
+   "id": "case-014",
+   "kind": "promoted",
+   "title": "퇴근 탐정 사건 #14 엘리베이터에 남은 우산 하나",
+   "answer": "3",
+   "dir": "rooms/case-014",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-29T05:00:00Z",
+   "manual_browser": true,
+   "note": "14:00 case #14",
+   "mechanic": "umbrella_still_dripping_rain_stop_time_arrival_window"
   }
  ]
 }

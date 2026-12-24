@@ -1,0 +1,1 @@
+{"answer": 3, "answer_text": "B", "why": "우산에서 아직 물이 뚝뚝 떨어진다는 건 방금 비를 맞고 들어왔다는 뜻이에요. A는 8시 10분에 와서 우산이 한참 전에 말랐을 테고, C는 9시에 와서 8시 50분엔 아직 회사에 없었어요. 비가 그치기 직전까지 우산을 쓰고 8시 45분에 들어온 B가 주인이에요.", "reference": "14:00 퇴근 탐정 case, timeline clue", "mechanic": "umbrella_still_dripping_rain_stop_time_arrival_window"}
