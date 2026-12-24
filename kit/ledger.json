@@ -3366,10 +3366,11 @@
    "answer": 2,
    "dir": "rooms/loop-027",
    "video": "rooms/loop-027/loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-28T05:00:00Z",
    "solution": "rooms/loop-027/notes/solution.txt",
-   "manual_browser": true
+   "manual_browser": true,
+   "note": " | HOLD 12/24: 14:00 slot test diff-008"
   },
   {
    "id": "loop-028",
@@ -4274,6 +4275,19 @@
    "manual_browser": true,
    "note": "11:30 test, single picture find-the-clue 7 s",
    "mechanic": "worn_out_button_label_most_pressed_floor"
+  },
+  {
+   "id": "diff-008",
+   "kind": "promoted",
+   "title": "탕비실 다른그림찾기",
+   "answer": "2",
+   "dir": "rooms/diff-008",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-28T05:00:00Z",
+   "manual_browser": true,
+   "note": "14:00 slot test: diff instead of case",
+   "mechanic": "spot_difference_office_pantry_counter_5"
   }
  ]
 }

@@ -1,0 +1,6 @@
+{"seed": 808, "len": 10, "sprite": "/home/user/case-files-media/rooms/diff-008/.build-3d/diff.png", "sprite_w": 900,
+ "hook": "점심 먹고 온 사이 탕비실이 달라졌다",
+ "question": ["A와 B, 다른 곳은", "모두 몇 개?"],
+ "options": ["4개", "5개", "6개"], "answer": 2,
+ "cta": "번호만 댓글로!", "sub": "정답은 오늘 밤 8시 반 영상에서", "share": "탕비실 같이 쓰는 동료한테 보내기",
+ "brand": "퇴근 후 사건파일 · 두뇌퀴즈"}
