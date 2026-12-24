@@ -4007,10 +4007,11 @@
    "answer": "2",
    "dir": "rooms/diff-005",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-23T08:30:00Z",
    "manual_browser": true,
-   "note": "diff daily 17:30; replaces ROOM 209"
+   "note": "diff daily 17:30; replaces ROOM 209",
+   "reel_url": "https://www.instagram.com/reel/DhSM9-tTjOo/"
   },
   {
    "id": "diff-006",
@@ -4085,8 +4086,9 @@
    "note": "20:30 chalk; replaces chalk-003 (ROOM 112 reuse)",
    "mechanic": "two_straws_one_outside_cup_no_pressure_drop_cannot_drink_chalk",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
-   "manual_browser": true
+   "status": "PUBLISHED",
+   "manual_browser": true,
+   "reel_url": "https://www.instagram.com/reel/DhShj92zCA1/"
   },
   {
    "id": "case-011",
