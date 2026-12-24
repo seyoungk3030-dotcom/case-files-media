@@ -1,0 +1,1 @@
+{"answer": 3, "answer_text": "A", "why": "각자 받아야 할 거스름돈을 계산해 봐요. A는 1000원에서 700원 커피라 300원, B는 500원 넣고 500원 생수라 0원, C는 1000원에서 600원 주스라 400원이에요. 반환구에 남은 300원과 딱 맞는 사람은 A예요.", "reference": "17:30 deduction; scene at frame 0 + time-limit hook", "mechanic": "vending_machine_change_left_in_tray_matches_one_payment"}

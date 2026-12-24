@@ -4354,6 +4354,19 @@
    "manual_browser": true,
    "note": "20:30 chalk physics",
    "mechanic": "flat_vs_crumpled_a4_same_mass_air_resistance_drop_chalk"
+  },
+  {
+   "id": "logic-014",
+   "kind": "promoted",
+   "title": "자판기 거스름돈 주인",
+   "answer": "3",
+   "dir": "rooms/logic-014",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-30T08:30:00Z",
+   "manual_browser": true,
+   "note": "17:30 deduction, scene + time hook",
+   "mechanic": "vending_machine_change_left_in_tray_matches_one_payment"
   }
  ]
 }
