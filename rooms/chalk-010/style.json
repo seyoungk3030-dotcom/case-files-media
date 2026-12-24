@@ -1,0 +1,6 @@
+{"theme": "chalk", "seed": 1010, "len": 9, "case": "017",
+ "sprite": "/home/user/case-files-media/rooms/chalk-010/.build-3d/glass.png", "sprite_w": 600,
+ "hook": "설거지하다 한 번쯤 겪는 위기",
+ "question": ["겹쳐 둔 유리컵 두 개가 꽉 끼었다.", "어떻게 하면 쏙 빠질까?"],
+ "options": ["안쪽은 뜨거운 물, 바깥은 찬물", "안쪽은 찬물, 바깥은 뜨거운 물", "둘 다 뜨거운 물"], "answer": 2,
+ "cta": "번호만 댓글로!", "sub": "정답은 내일 밤 8시 반에", "share": "설거지 담당한테 보내기"}

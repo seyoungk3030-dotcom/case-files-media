@@ -4380,6 +4380,19 @@
    "manual_browser": true,
    "note": "11:30 test, single picture 4 s hook",
    "mechanic": "unwatered_pot_dry_cracked_soil_drooping_leaves"
+  },
+  {
+   "id": "chalk-010",
+   "kind": "promoted",
+   "title": "끼인 유리컵 빼기",
+   "answer": "2",
+   "dir": "rooms/chalk-010",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-30T11:30:00Z",
+   "manual_browser": true,
+   "note": "20:30 chalk physics",
+   "mechanic": "stuck_nested_glasses_cold_inner_warm_outer_thermal_expansion_chalk"
   }
  ]
 }

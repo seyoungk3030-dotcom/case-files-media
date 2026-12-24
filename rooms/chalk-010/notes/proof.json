@@ -1,0 +1,1 @@
+{"answer": 2, "answer_text": "안쪽은 찬물, 바깥은 뜨거운 물", "why": "유리는 따뜻해지면 살짝 커지고, 차가워지면 살짝 작아져요. 안쪽 컵에 찬물을 부어 줄이고, 바깥 컵은 따뜻한 물에 담가 넓히면 틈이 생겨 쏙 빠져요. 반대로 하면 더 꽉 끼어요. 너무 뜨거운 물은 유리가 깨질 수 있으니 미지근하게 따뜻한 물이면 충분해요.", "reference": "20:30 chalk physics", "mechanic": "stuck_nested_glasses_cold_inner_warm_outer_thermal_expansion_chalk"}
