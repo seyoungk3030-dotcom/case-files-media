@@ -1,0 +1,6 @@
+{"theme": "chalk", "seed": 909, "len": 9, "case": "016",
+ "sprite": "/home/user/case-files-media/rooms/chalk-009/.build-3d/paper.png", "sprite_w": 620,
+ "hook": "회의실에서 해 보면 다들 갈리는 문제",
+ "question": ["같은 A4 두 장, 하나만 꽉 구겨서", "같은 높이에서 동시에 놓으면?"],
+ "options": ["구긴 종이가 먼저", "동시에 떨어진다", "펼친 종이가 먼저"], "answer": 1,
+ "cta": "번호만 댓글로!", "sub": "정답은 내일 밤 8시 반에", "share": "과학 좋아하는 친구한테 보내기"}

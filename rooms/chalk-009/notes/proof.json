@@ -1,0 +1,1 @@
+{"answer": 1, "answer_text": "구긴 종이가 먼저", "why": "두 장의 무게는 똑같지만, 펼친 종이는 넓은 면으로 공기를 받아 공기 저항이 커요. 그래서 팔랑팔랑 천천히 떨어져요. 꽉 구긴 종이는 공기에 닿는 면이 작아서 거의 곧장 떨어져요. 무게가 아니라 모양이 속도를 바꿔요.", "reference": "20:30 chalk physics", "mechanic": "flat_vs_crumpled_a4_same_mass_air_resistance_drop_chalk"}

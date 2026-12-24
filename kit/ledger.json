@@ -3676,10 +3676,10 @@
    "answer": "1",
    "dir": "rooms/logic-004",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "HOLD",
    "post_at": "2026-12-29T11:30:00Z",
    "manual_browser": false,
-   "note": "promoted logic format at 14:00 (slot taken over from build thread); replaces loop-017 | HOLD 12/17: replaced by case-004 (퇴근 탐정 14:00 trial) | QUEUED 12/24: holiday gap, auto-posted by queued-post (API) while SY PC off"
+   "note": "promoted logic format at 14:00 (slot taken over from build thread); replaces loop-017 | HOLD 12/17: replaced by case-004 (퇴근 탐정 14:00 trial) | QUEUED 12/24: holiday gap, auto-posted by queued-post (API) while SY PC off | HOLD 12/24: chalk-009"
   },
   {
    "id": "diff-003",
@@ -4341,6 +4341,19 @@
    "manual_browser": true,
    "note": "17:30 deduction, scene + time hook",
    "mechanic": "printer_tray_stack_newest_on_top_print_order_middle_job"
+  },
+  {
+   "id": "chalk-009",
+   "kind": "promoted",
+   "title": "구긴 종이 낙하",
+   "answer": "1",
+   "dir": "rooms/chalk-009",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-29T11:30:00Z",
+   "manual_browser": true,
+   "note": "20:30 chalk physics",
+   "mechanic": "flat_vs_crumpled_a4_same_mass_air_resistance_drop_chalk"
   }
  ]
 }
