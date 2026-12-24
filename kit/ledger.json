@@ -3259,11 +3259,11 @@
    "answer": 1,
    "dir": "rooms/loop-021",
    "video": "rooms/loop-021/loop.mp4",
-   "status": "HOLD",
-   "post_at": "2026-12-22T05:00:00Z",
+   "status": "QUEUED",
+   "post_at": "2026-12-28T02:30:00Z",
    "solution": "rooms/loop-021/notes/solution.txt",
-   "manual_browser": true,
-   "note": "HOLD 12/21: slot -> case-008"
+   "manual_browser": false,
+   "note": "HOLD 12/21: slot -> case-008 | QUEUED 12/24: holiday gap, auto-posted by queued-post (API) while SY PC off"
   },
   {
    "id": "loop-022",
@@ -3273,11 +3273,11 @@
    "answer": 3,
    "dir": "rooms/loop-022",
    "video": "rooms/loop-022/loop.mp4",
-   "status": "HOLD",
-   "post_at": "2026-12-23T05:00:00Z",
+   "status": "QUEUED",
+   "post_at": "2026-12-28T08:30:00Z",
    "solution": "rooms/loop-022/notes/solution.txt",
-   "manual_browser": true,
-   "note": "HOLD 12/21: slot -> case-009"
+   "manual_browser": false,
+   "note": "HOLD 12/21: slot -> case-009 | QUEUED 12/24: holiday gap, auto-posted by queued-post (API) while SY PC off"
   },
   {
    "id": "loop-023",
@@ -3287,11 +3287,11 @@
    "answer": 2,
    "dir": "rooms/loop-023",
    "video": "rooms/loop-023/loop.mp4",
-   "status": "HOLD",
-   "post_at": "2026-12-24T05:00:00Z",
+   "status": "QUEUED",
+   "post_at": "2026-12-30T02:30:00Z",
    "solution": "rooms/loop-023/notes/solution.txt",
-   "manual_browser": true,
-   "note": "HOLD 12/21: slot -> case-010"
+   "manual_browser": false,
+   "note": "HOLD 12/21: slot -> case-010 | QUEUED 12/24: holiday gap, auto-posted by queued-post (API) while SY PC off"
   },
   {
    "id": "test-007",
@@ -3327,11 +3327,11 @@
    "answer": 1,
    "dir": "rooms/loop-025",
    "video": "rooms/loop-025/loop.mp4",
-   "status": "HOLD",
-   "post_at": "2026-12-26T05:00:00Z",
+   "status": "QUEUED",
+   "post_at": "2026-12-29T02:30:00Z",
    "solution": "rooms/loop-025/notes/solution.txt",
-   "manual_browser": true,
-   "note": "; HOLD 12/23: slot given to case-012"
+   "manual_browser": false,
+   "note": "; HOLD 12/23: slot given to case-012 | QUEUED 12/24: holiday gap, auto-posted by queued-post (API) while SY PC off"
   },
   {
    "id": "loop-026",
@@ -3341,11 +3341,11 @@
    "answer": 3,
    "dir": "rooms/loop-026",
    "video": "rooms/loop-026/loop.mp4",
-   "status": "HOLD",
-   "post_at": "2026-12-27T05:00:00Z",
+   "status": "QUEUED",
+   "post_at": "2026-12-29T08:30:00Z",
    "solution": "rooms/loop-026/notes/solution.txt",
-   "manual_browser": true,
-   "note": "; HOLD 12/24: slot given to case-013"
+   "manual_browser": false,
+   "note": "; HOLD 12/24: slot given to case-013 | QUEUED 12/24: holiday gap, auto-posted by queued-post (API) while SY PC off"
   },
   {
    "id": "test-008",
@@ -3650,10 +3650,10 @@
    "answer": "3",
    "dir": "rooms/logic-003",
    "file": "loop.mp4",
-   "status": "HOLD",
-   "post_at": "2026-12-17T08:30:00Z",
-   "manual_browser": true,
-   "note": "promoted logic format (logic-001 7,645 views); classic mislabeled boxes puzzle; replaces ROOM 191 | HOLD 12/16: replaced by 퇴근 탐정 series"
+   "status": "QUEUED",
+   "post_at": "2026-12-28T11:30:00Z",
+   "manual_browser": false,
+   "note": "promoted logic format (logic-001 7,645 views); classic mislabeled boxes puzzle; replaces ROOM 191 | HOLD 12/16: replaced by 퇴근 탐정 series | QUEUED 12/24: holiday gap, auto-posted by queued-post (API) while SY PC off"
   },
   {
    "id": "fold-001",
@@ -3674,10 +3674,10 @@
    "answer": "1",
    "dir": "rooms/logic-004",
    "file": "loop.mp4",
-   "status": "HOLD",
-   "post_at": "2026-12-18T05:00:00Z",
-   "manual_browser": true,
-   "note": "promoted logic format at 14:00 (slot taken over from build thread); replaces loop-017 | HOLD 12/17: replaced by case-004 (퇴근 탐정 14:00 trial)"
+   "status": "QUEUED",
+   "post_at": "2026-12-29T11:30:00Z",
+   "manual_browser": false,
+   "note": "promoted logic format at 14:00 (slot taken over from build thread); replaces loop-017 | HOLD 12/17: replaced by case-004 (퇴근 탐정 14:00 trial) | QUEUED 12/24: holiday gap, auto-posted by queued-post (API) while SY PC off"
   },
   {
    "id": "diff-003",
