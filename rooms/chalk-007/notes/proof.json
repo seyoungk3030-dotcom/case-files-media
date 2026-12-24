@@ -1,0 +1,1 @@
+{"answer": 2, "answer_text": "물이 끓어도 안 탄다", "why": "종이가 타려면 약 230도 넘게 뜨거워져야 해요. 그런데 컵 안의 물이 불의 열을 계속 빼앗아 가서, 물이 있는 동안 종이는 100도 근처를 넘지 못해요. 그래서 물이 끓을 때까지도 컵은 타지 않아요. 물이 없는 윗부분만 그을릴 수 있어요.", "mechanic": "paper_cup_water_over_flame_does_not_burn_water_caps_temperature_chalk"}

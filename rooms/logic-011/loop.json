@@ -1,0 +1,6 @@
+{"seed": 1111, "len": 10, "sprite": "/home/user/case-files-media/rooms/logic-011/.build-3d/snow.png", "sprite_w": 860,
+ "hook": "8초 안에 발자국 주인 찾으면 탐정 인정",
+ "question": ["밤사이 창고 문을 연 사람,", "눈 위 발자국의 주인은?"],
+ "options": ["B", "C", "A"], "answer": 2,
+ "cta": "번호만 댓글로!", "sub": "정답은 오늘 밤 8시 반 영상에서", "share": "추리 좋아하는 친구한테 보내기",
+ "brand": "퇴근 후 사건파일 · 두뇌퀴즈"}

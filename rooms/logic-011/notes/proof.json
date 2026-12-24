@@ -1,0 +1,1 @@
+{"answer": 2, "answer_text": "C", "why": "눈 위 발자국은 지그재그 무늬에 크기 270mm예요. A는 무늬는 같지만 250mm로 작고, B는 크기는 같지만 물결 무늬라 달라요. 두 단서가 모두 맞는 사람은 C예요.", "reference": "17:30 deduction; tense scene at frame 0 + time-limit hook (12/24 ref scan)", "mechanic": "snow_footprint_sole_pattern_and_size_match"}

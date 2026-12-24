@@ -1,0 +1,5 @@
+{"theme": "chalk", "seed": 707, "len": 9, "case": "014",
+ "sprite": "/home/user/case-files-media/rooms/chalk-007/.build-3d/cup.png", "sprite_w": 620,
+ "hook": "과학실에서 보면 다들 놀라는 장면", "question": ["물 가득 담은 종이컵을 불 위에.", "종이컵은 어떻게 될까?"],
+ "options": ["금방 불이 붙는다", "물이 끓어도 안 탄다", "녹아서 물이 샌다"], "answer": 2,
+ "cta": "번호만 댓글로!", "sub": "정답은 내일 밤 8시 반에", "share": "과학 좋아하는 친구한테 보내기"}

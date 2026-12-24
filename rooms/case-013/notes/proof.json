@@ -1,0 +1,8 @@
+{
+ "answer": 2,
+ "answer_text": "A",
+ "why": "투표한 사람은 7명인데 표는 8장이니 누군가 한 장을 더 넣었어요. 이상한 표는 '돈까스'라고 적힌 한 장. B와 C는 '돈가스'라고 쓰고, '돈까스'라고 쓰는 사람은 A뿐이에요. 게다가 A는 찌개를 찍었다고 했으니, 돈까스 표는 A가 몰래 더 넣은 거예요.",
+ "reference": "퇴근 탐정 series, spelling-habit clue (돈까스 vs 돈가스) + ballot count, not a lie/truth-teller puzzle",
+ "style": "story series (kit/style_story.py), cold open, meeting scene, time-limit hook",
+ "mechanic": "ballot_extra_slip_spelling_habit_dongkkaseu"
+}

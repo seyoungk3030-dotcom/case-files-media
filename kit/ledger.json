@@ -3341,10 +3341,11 @@
    "answer": 3,
    "dir": "rooms/loop-026",
    "video": "rooms/loop-026/loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "HOLD",
    "post_at": "2026-12-27T05:00:00Z",
    "solution": "rooms/loop-026/notes/solution.txt",
-   "manual_browser": true
+   "manual_browser": true,
+   "note": "; HOLD 12/24: slot given to case-013"
   },
   {
    "id": "test-008",
@@ -4193,6 +4194,58 @@
    "manual_browser": true,
    "note": "20:30 chalk",
    "mechanic": "ice_cube_fresh_vs_salt_water_meltwater_stratification_chalk"
+  },
+  {
+   "id": "photo-001",
+   "kind": "test-slot",
+   "title": "송년회 단체사진 비밀 커플",
+   "answer": "3",
+   "dir": "rooms/photo-001",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-27T02:30:00Z",
+   "manual_browser": true,
+   "note": "11:30 test from 12/24 ref scan (@pebby_choice secret-couple photo)",
+   "mechanic": "group_photo_secret_couple_mutual_glance_matching_bracelet"
+  },
+  {
+   "id": "case-013",
+   "kind": "promoted",
+   "title": "퇴근 탐정 사건 #13 점심 메뉴 투표, 한 표가 이상하다",
+   "answer": "2",
+   "dir": "rooms/case-013",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-27T05:00:00Z",
+   "manual_browser": true,
+   "note": "14:00 case (spelling habit)",
+   "mechanic": "ballot_extra_slip_spelling_habit_dongkkaseu"
+  },
+  {
+   "id": "logic-011",
+   "kind": "promoted",
+   "title": "눈 위 발자국 주인",
+   "answer": "2",
+   "dir": "rooms/logic-011",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-27T08:30:00Z",
+   "manual_browser": true,
+   "note": "17:30 deduction, tense scene + time hook",
+   "mechanic": "snow_footprint_sole_pattern_and_size_match"
+  },
+  {
+   "id": "chalk-007",
+   "kind": "promoted",
+   "title": "불 위의 종이컵",
+   "answer": "2",
+   "dir": "rooms/chalk-007",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-27T11:30:00Z",
+   "manual_browser": true,
+   "note": "20:30 chalk",
+   "mechanic": "paper_cup_water_over_flame_does_not_burn_water_caps_temperature_chalk"
   }
  ]
 }
