@@ -1,0 +1,6 @@
+{"theme": "chalk", "seed": 808, "len": 9, "case": "015",
+ "sprite": "/home/user/case-files-media/rooms/chalk-008/.build-3d/ink.png", "sprite_w": 620,
+ "hook": "잉크 한 방울로 갈리는 과학 감각",
+ "question": ["뜨거운 물과 차가운 물에 잉크 한 방울씩.", "어느 쪽이 더 빨리 퍼질까?"],
+ "options": ["뜨거운 물", "차가운 물", "똑같다"], "answer": 1,
+ "cta": "번호만 댓글로!", "sub": "정답은 내일 밤 8시 반에", "share": "과학 좋아하는 친구한테 보내기"}

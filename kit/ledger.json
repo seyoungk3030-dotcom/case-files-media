@@ -3259,11 +3259,11 @@
    "answer": 1,
    "dir": "rooms/loop-021",
    "video": "rooms/loop-021/loop.mp4",
-   "status": "QUEUED",
+   "status": "HOLD",
    "post_at": "2026-12-28T02:30:00Z",
    "solution": "rooms/loop-021/notes/solution.txt",
    "manual_browser": false,
-   "note": "HOLD 12/21: slot -> case-008 | QUEUED 12/24: holiday gap, auto-posted by queued-post (API) while SY PC off"
+   "note": "HOLD 12/21: slot -> case-008 | QUEUED 12/24: holiday gap, auto-posted by queued-post (API) while SY PC off | HOLD 12/24: slot filled by new reel"
   },
   {
    "id": "loop-022",
@@ -3273,11 +3273,11 @@
    "answer": 3,
    "dir": "rooms/loop-022",
    "video": "rooms/loop-022/loop.mp4",
-   "status": "QUEUED",
+   "status": "HOLD",
    "post_at": "2026-12-28T08:30:00Z",
    "solution": "rooms/loop-022/notes/solution.txt",
    "manual_browser": false,
-   "note": "HOLD 12/21: slot -> case-009 | QUEUED 12/24: holiday gap, auto-posted by queued-post (API) while SY PC off"
+   "note": "HOLD 12/21: slot -> case-009 | QUEUED 12/24: holiday gap, auto-posted by queued-post (API) while SY PC off | HOLD 12/24: slot filled by new reel"
   },
   {
    "id": "loop-023",
@@ -3651,10 +3651,10 @@
    "answer": "3",
    "dir": "rooms/logic-003",
    "file": "loop.mp4",
-   "status": "QUEUED",
+   "status": "HOLD",
    "post_at": "2026-12-28T11:30:00Z",
    "manual_browser": false,
-   "note": "promoted logic format (logic-001 7,645 views); classic mislabeled boxes puzzle; replaces ROOM 191 | HOLD 12/16: replaced by 퇴근 탐정 series | QUEUED 12/24: holiday gap, auto-posted by queued-post (API) while SY PC off"
+   "note": "promoted logic format (logic-001 7,645 views); classic mislabeled boxes puzzle; replaces ROOM 191 | HOLD 12/16: replaced by 퇴근 탐정 series | QUEUED 12/24: holiday gap, auto-posted by queued-post (API) while SY PC off | HOLD 12/24: slot filled by new reel"
   },
   {
    "id": "fold-001",
@@ -4288,6 +4288,19 @@
    "manual_browser": true,
    "note": "14:00 slot test: diff instead of case",
    "mechanic": "spot_difference_office_pantry_counter_5"
+  },
+  {
+   "id": "chalk-008",
+   "kind": "promoted",
+   "title": "뜨거운 물 잉크 한 방울",
+   "answer": "1",
+   "dir": "rooms/chalk-008",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-28T11:30:00Z",
+   "manual_browser": true,
+   "note": "20:30 chalk physics",
+   "mechanic": "ink_drop_diffuses_faster_in_hot_water_molecular_motion_chalk"
   }
  ]
 }

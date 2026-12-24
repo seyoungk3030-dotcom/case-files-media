@@ -1,0 +1,1 @@
+{"answer": 1, "answer_text": "뜨거운 물", "why": "뜨거운 물은 물 분자가 훨씬 빠르게 움직여요. 잉크 입자를 더 세게, 더 자주 밀쳐서 사방으로 빨리 퍼뜨려요. 차가운 물에서는 잉크가 한동안 덩어리처럼 머물다 천천히 퍼져요.", "reference": "20:30 chalk physics", "mechanic": "ink_drop_diffuses_faster_in_hot_water_molecular_motion_chalk"}
