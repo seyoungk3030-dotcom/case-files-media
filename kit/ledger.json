@@ -3287,11 +3287,11 @@
    "answer": 2,
    "dir": "rooms/loop-023",
    "video": "rooms/loop-023/loop.mp4",
-   "status": "QUEUED",
+   "status": "HOLD",
    "post_at": "2026-12-30T02:30:00Z",
    "solution": "rooms/loop-023/notes/solution.txt",
    "manual_browser": false,
-   "note": "HOLD 12/21: slot -> case-010 | QUEUED 12/24: holiday gap, auto-posted by queued-post (API) while SY PC off"
+   "note": "HOLD 12/21: slot -> case-010 | QUEUED 12/24: holiday gap, auto-posted by queued-post (API) while SY PC off | HOLD 12/24: plant-001"
   },
   {
    "id": "test-007",
@@ -4367,6 +4367,19 @@
    "manual_browser": true,
    "note": "17:30 deduction, scene + time hook",
    "mechanic": "vending_machine_change_left_in_tray_matches_one_payment"
+  },
+  {
+   "id": "plant-001",
+   "kind": "test-slot",
+   "title": "물 못 받은 화분",
+   "answer": "1",
+   "dir": "rooms/plant-001",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-30T02:30:00Z",
+   "manual_browser": true,
+   "note": "11:30 test, single picture 4 s hook",
+   "mechanic": "unwatered_pot_dry_cracked_soil_drooping_leaves"
   }
  ]
 }
