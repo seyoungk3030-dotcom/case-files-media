@@ -22,6 +22,15 @@ def due_at(e):
 # Extras (loops, logic, diff, case ... in rooms/<id>/) with status QUEUED are posted as a plain reel
 # (added 2026-12-24 so posting runs while SY's PC is off; SCHEDULED_IG extras are never touched).
 xdue = sorted((e for e in L.get('extra', []) if due_at(e)), key=lambda e: e['post_at'])
+# A QUEUED extra is only a backup: if anything else already holds the same slot (SCHEDULED_IG in IG's own
+# scheduler, or PUBLISHED), the backup is set to HOLD instead of posting, so one slot never gets two reels.
+taken = {e.get('post_at') for e in L['episodes'] + L.get('extra', []) if e.get('status') in ('SCHEDULED_IG', 'PUBLISHED')}
+for x in [x for x in xdue if x['post_at'] in taken]:
+    x['status'] = 'HOLD'; x['note'] = (x.get('note') or '') + ' | backup not needed, slot taken'
+    print('backup skipped', x['id'])
+if len(xdue) != len([x for x in xdue if x['status'] == 'QUEUED']):
+    open(f'{KIT}/ledger.json', 'w').write(json.dumps(L, indent=1, ensure_ascii=False) + '\n')
+xdue = [x for x in xdue if x['status'] == 'QUEUED']
 if xdue and (not due or xdue[0]['post_at'] <= due[0]['post_at']):
     x = xdue[0]; xid = x['id']; d = f'{ROOT}/rooms/{xid}'
     sha = sys.argv[1] if len(sys.argv) > 1 else os.environ['GITHUB_SHA']
