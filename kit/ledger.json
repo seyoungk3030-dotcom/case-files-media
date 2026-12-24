@@ -3327,11 +3327,11 @@
    "answer": 1,
    "dir": "rooms/loop-025",
    "video": "rooms/loop-025/loop.mp4",
-   "status": "QUEUED",
+   "status": "HOLD",
    "post_at": "2026-12-29T02:30:00Z",
    "solution": "rooms/loop-025/notes/solution.txt",
    "manual_browser": false,
-   "note": "; HOLD 12/23: slot given to case-012 | QUEUED 12/24: holiday gap, auto-posted by queued-post (API) while SY PC off"
+   "note": "; HOLD 12/23: slot given to case-012 | QUEUED 12/24: holiday gap, auto-posted by queued-post (API) while SY PC off | HOLD 12/24: note-001"
   },
   {
    "id": "loop-026",
@@ -4315,6 +4315,19 @@
    "manual_browser": true,
    "note": "14:00 case #14",
    "mechanic": "umbrella_still_dripping_rain_stop_time_arrival_window"
+  },
+  {
+   "id": "note-001",
+   "kind": "test-slot",
+   "title": "오늘 붙인 포스트잇",
+   "answer": "2",
+   "dir": "rooms/note-001",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-29T02:30:00Z",
+   "manual_browser": true,
+   "note": "11:30 test, single picture find-the-clue 7 s",
+   "mechanic": "sticky_note_bottom_curls_with_age_flat_one_is_newest"
   }
  ]
 }
