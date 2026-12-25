@@ -4024,10 +4024,11 @@
    "answer": "1",
    "dir": "rooms/diff-006",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-24T08:30:00Z",
    "manual_browser": true,
-   "note": "diff daily 17:30, Christmas; replaces ROOM 212"
+   "note": "diff daily 17:30, Christmas; replaces ROOM 212",
+   "reel_url": "https://www.instagram.com/reel/DhUx0y3TwZs/"
   },
   {
    "id": "logic-008",
@@ -4062,10 +4063,11 @@
    "answer": "2",
    "dir": "rooms/logic-009",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-24T11:30:00Z",
    "manual_browser": true,
-   "note": "20:30 logic Christmas (one truth-teller); replaces ROOM 213"
+   "note": "20:30 logic Christmas (one truth-teller); replaces ROOM 213",
+   "reel_url": "https://www.instagram.com/reel/DhVGaQtTxb2/"
   },
   {
    "id": "pov-001",
