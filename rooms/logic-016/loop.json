@@ -1,0 +1,6 @@
+{"seed": 1616, "len": 11, "sprite": "/home/user/case-files-media/rooms/logic-016/.build-3d/dues.png", "sprite_w": 860,
+ "hook": "10초 안에 풀면 논리 천재 인정",
+ "question": ["세 사람 중 진실을 말한 사람은?", "(거짓말쟁이는 늘 거짓만 말해요)"],
+ "options": ["B", "A", "C"], "answer": 1,
+ "cta": "번호만 댓글로!", "sub": "정답은 내일 밤 8시 반에", "share": "논리 좋아하는 친구한테 보내기",
+ "brand": "퇴근 후 사건파일 · 두뇌퀴즈"}

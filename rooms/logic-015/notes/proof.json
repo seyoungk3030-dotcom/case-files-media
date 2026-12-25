@@ -1,0 +1,1 @@
+{"answer": 3, "answer_text": "B", "why": "긴 초가 4개라 40살, 짧은 초가 2개라 2살, 합쳐서 42살이에요. 마흔둘이라고 한 B가 주인공이에요. A의 스물넷은 숫자를 거꾸로 읽은 함정이에요.", "reference": "17:30 deduction; scene at frame 0 + time-limit hook", "mechanic": "cake_long_short_candles_tens_ones_age_digit_swap_trap"}

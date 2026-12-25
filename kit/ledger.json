@@ -4395,6 +4395,45 @@
    "manual_browser": true,
    "note": "20:30 chalk physics",
    "mechanic": "stuck_nested_glasses_cold_inner_warm_outer_thermal_expansion_chalk"
+  },
+  {
+   "id": "box-001",
+   "kind": "test-slot",
+   "title": "찌그러진 빈 택배",
+   "answer": "2",
+   "dir": "rooms/box-001",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-31T02:30:00Z",
+   "manual_browser": false,
+   "note": "holiday: API post via queued-post",
+   "mechanic": "empty_parcel_crushed_under_equal_weight_full_ones_hold"
+  },
+  {
+   "id": "logic-015",
+   "kind": "promoted",
+   "title": "생일 케이크 초",
+   "answer": "3",
+   "dir": "rooms/logic-015",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-31T08:30:00Z",
+   "manual_browser": false,
+   "note": "holiday: API post via queued-post",
+   "mechanic": "cake_long_short_candles_tens_ones_age_digit_swap_trap"
+  },
+  {
+   "id": "logic-016",
+   "kind": "promoted",
+   "title": "거짓말쟁이는 몇 명",
+   "answer": "1",
+   "dir": "rooms/logic-016",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2026-12-31T11:30:00Z",
+   "manual_browser": false,
+   "note": "holiday: API post via queued-post",
+   "mechanic": "self_referential_liar_count_only_consistent_count"
   }
  ]
 }

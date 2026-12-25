@@ -1,0 +1,1 @@
+{"answer": 1, "answer_text": "B", "why": "C가 진실이면 'C도 거짓말'이 되니 모순이라 C는 거짓말쟁이예요. A가 진실이면 거짓말쟁이는 1명이어야 하는데 B와 C 둘이 거짓이 돼서 안 맞아요. B가 진실이면 A와 C 두 명이 거짓말쟁이라 'B: 2명'과 딱 맞아요. 진실을 말한 사람은 B예요.", "reference": "20:30 truth/lie logic (logic-009 one-truth hit 11k), new mechanic", "mechanic": "self_referential_liar_count_only_consistent_count"}

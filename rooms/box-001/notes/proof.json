@@ -1,0 +1,1 @@
+{"answer": 2, "answer_text": "3번", "why": "내용물이 든 상자는 안의 물건이 위 무게를 받쳐 줘서 반듯하게 버텨요. 텅 빈 상자는 종이 벽만으로 생수 무게를 견뎌야 해서 찌그러져요. 혼자 주저앉은 3번이 빈 상자예요.", "reference": "11:30 test: single-picture find-the-clue, 5 s hook", "mechanic": "empty_parcel_crushed_under_equal_weight_full_ones_hold"}
