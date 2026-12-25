@@ -4107,8 +4107,9 @@
    "note": "14:00 case (called-numbers elimination); replaces loop-024",
    "mechanic": "bingo_called_numbers_uncalled_31_elimination",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
-   "manual_browser": true
+   "status": "PUBLISHED",
+   "manual_browser": true,
+   "reel_url": "https://www.instagram.com/reel/DhW-ijqT_bp/"
   },
   {
    "id": "diff-007",
@@ -4143,11 +4144,12 @@
    "answer": "1",
    "dir": "rooms/odd-001",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-25T02:30:00Z",
    "manual_browser": true,
    "note": "11:30 test: hit-inspired (diff-003 look), one difference, answer by zone",
-   "mechanic": "spot_single_difference_answer_by_zone_number"
+   "mechanic": "spot_single_difference_answer_by_zone_number",
+   "reel_url": "https://www.instagram.com/reel/DhWtbYHzL3V/"
   },
   {
    "id": "desk-001",
