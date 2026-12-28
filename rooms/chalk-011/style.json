@@ -1,0 +1,22 @@
+{
+ "theme": "chalk",
+ "seed": 1111,
+ "len": 9,
+ "case": "018",
+ "sprite": "/home/user/case-files-media/rooms/chalk-011/.build-3d/soup.png",
+ "sprite_w": 620,
+ "hook": "새해 떡국, 입천장 지키는 과학",
+ "question": [
+  "펄펄 끓는 떡국을 빨리 식히려면",
+  "가장 효과 좋은 방법은?"
+ ],
+ "options": [
+  "넓은 접시에 옮기기",
+  "뚜껑 덮어 두기",
+  "그릇째 그냥 두기"
+ ],
+ "answer": 1,
+ "cta": "번호만 댓글로!",
+ "sub": "정답은 내일 밤 8시 반에",
+ "share": "떡국 먹을 가족한테 보내기"
+}

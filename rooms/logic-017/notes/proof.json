@@ -1,0 +1,1 @@
+{"answer": 3, "answer_text": "B", "why": "C의 두 말부터 봐요. C가 먹었다면 C의 말은 둘 다 거짓, A가 먹었다면 둘 다 진실이라 규칙에 안 맞아요. 그래서 B가 먹었어요. 그러면 A의 'B가 먹었어요'가 진실이니 '전 떡 싫어해요'는 거짓, 즉 A는 떡을 좋아해요. B의 'C가 먹었어요'는 거짓, 'A는 떡 좋아해요'는 진실로 딱 맞아요.", "reference": "17:30 truth/lie logic (coordinator 12/28: truth/lie daily at 17:30)", "mechanic": "each_person_one_true_one_false_two_statements_culprit"}

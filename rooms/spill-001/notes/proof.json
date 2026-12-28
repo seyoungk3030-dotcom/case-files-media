@@ -1,0 +1,1 @@
+{"answer": 2, "answer_text": "A", "why": "A의 컵에만 커피가 흘러내린 자국이 있어요. 쏟으면서 컵 옆으로 커피가 타고 내려간 거예요. B는 뚜껑이 꼭 닫힌 컵, C는 티백이 든 차라 커피와 상관없어요.", "reference": "11:30 test: who-did-it single picture (12/28 ref scan)", "mechanic": "coffee_drip_stain_on_cup_side_links_spiller"}

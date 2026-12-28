@@ -1,0 +1,1 @@
+{"answer": 1, "answer_text": "A", "why": "지운 자국에 흐릿하게 남은 원래 숫자는 8, 즉 어제 잔액은 8만 원이었어요. C의 말과 딱 맞죠. 그런데 A는 어제도 3만 원이었다고 했어요. 원래 숫자를 알면서 거짓말을 한 A가 5만 원을 쓰고 숫자를 고쳐 쓴 사람이에요.", "reference": "14:00 holiday case #15", "mechanic": "whiteboard_erased_ghost_digit_contradicts_one_statement"}

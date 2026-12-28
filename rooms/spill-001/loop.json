@@ -1,0 +1,6 @@
+{"seed": 101, "len": 7, "sprite": "/home/user/case-files-media/rooms/spill-001/.build-3d/spill.png", "sprite_w": 820,
+ "hook": "6초 안에 범인 찾으면 눈썰미 탐정",
+ "question": ["복사기에 커피 쏟고 사라진 사람,", "셋 중 누구?"],
+ "options": ["C", "A", "B"], "answer": 2,
+ "cta": "번호만 댓글로!", "sub": "정답은 오늘 밤 8시 반 영상에서", "share": "복사기 옆자리 동료한테 보내기",
+ "brand": "퇴근 후 사건파일 · 관찰력 퀴즈"}

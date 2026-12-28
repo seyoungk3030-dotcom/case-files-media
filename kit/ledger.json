@@ -4447,6 +4447,58 @@
    "manual_browser": false,
    "note": "holiday: API post via queued-post",
    "mechanic": "self_referential_liar_count_only_consistent_count"
+  },
+  {
+   "id": "spill-001",
+   "kind": "test-slot",
+   "title": "복사기 커피 범인",
+   "answer": "2",
+   "dir": "rooms/spill-001",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2027-01-01T02:30:00Z",
+   "manual_browser": false,
+   "note": "holiday: API post via queued-post",
+   "mechanic": "coffee_drip_stain_on_cup_side_links_spiller"
+  },
+  {
+   "id": "case-015",
+   "kind": "promoted",
+   "title": "퇴근 탐정 사건 #15 회의실 화이트보드의 지워진 숫자",
+   "answer": "1",
+   "dir": "rooms/case-015",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2027-01-01T05:00:00Z",
+   "manual_browser": false,
+   "note": "holiday: API post via queued-post",
+   "mechanic": "whiteboard_erased_ghost_digit_contradicts_one_statement"
+  },
+  {
+   "id": "logic-017",
+   "kind": "promoted",
+   "title": "마지막 떡 도둑",
+   "answer": "3",
+   "dir": "rooms/logic-017",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2027-01-01T08:30:00Z",
+   "manual_browser": false,
+   "note": "holiday: API post via queued-post",
+   "mechanic": "each_person_one_true_one_false_two_statements_culprit"
+  },
+  {
+   "id": "chalk-011",
+   "kind": "promoted",
+   "title": "떡국 빨리 식히기",
+   "answer": "1",
+   "dir": "rooms/chalk-011",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2027-01-01T11:30:00Z",
+   "manual_browser": false,
+   "note": "holiday: API post via queued-post",
+   "mechanic": "wide_plate_cools_soup_faster_surface_area_evaporation_chalk"
   }
  ]
 }
