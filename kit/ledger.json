@@ -3354,9 +3354,10 @@
    "mechanic": "test8_warm_cola_foams_more_space_candle_spherical_flame_tooth_enamel_hardest_mirror_faint_green_cats_cant_taste_sweet",
    "dir": "rooms/test-008",
    "video": "rooms/test-008/test.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-26T04:00:00Z",
-   "manual_browser": true
+   "manual_browser": true,
+   "reel_url": "https://www.instagram.com/reel/DhZcdVVTMHv/"
   },
   {
    "id": "loop-027",
@@ -4121,8 +4122,9 @@
    "note": "17:30 diff Christmas gingerbread house, 5 differences",
    "mechanic": "spot_difference_gingerbread_house_5",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
-   "manual_browser": true
+   "status": "PUBLISHED",
+   "manual_browser": true,
+   "reel_url": "https://www.instagram.com/reel/DhXWivRz5Bg/"
   },
   {
    "id": "chalk-005",
@@ -4134,8 +4136,9 @@
    "note": "20:30 chalk; caption gets 12/25 11:30 answer in next run",
    "mechanic": "bottle_swirl_vortex_air_core_empties_faster_chalk",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
-   "manual_browser": true
+   "status": "PUBLISHED",
+   "manual_browser": true,
+   "reel_url": "https://www.instagram.com/reel/DhXrMl7TyXm/"
   },
   {
    "id": "odd-001",
@@ -4158,11 +4161,12 @@
    "answer": "2",
    "dir": "rooms/desk-001",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-26T02:30:00Z",
    "manual_browser": true,
    "note": "11:30 test: evidence-photo deduction (logic hit look, photo at frame 0)",
-   "mechanic": "desk_photo_owner_mouse_side_teabag_two_clue_match"
+   "mechanic": "desk_photo_owner_mouse_side_teabag_two_clue_match",
+   "reel_url": "https://www.instagram.com/reel/DhZSH_pziUy/"
   },
   {
    "id": "case-012",
@@ -4171,11 +4175,12 @@
    "answer": "3",
    "dir": "rooms/case-012",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-26T05:00:00Z",
    "manual_browser": true,
    "note": "14:00 case (phone keypad cipher)",
-   "mechanic": "phone_keypad_letters_initials_to_digits_cipher"
+   "mechanic": "phone_keypad_letters_initials_to_digits_cipher",
+   "reel_url": "https://www.instagram.com/reel/DhZjX4dTIy6/"
   },
   {
    "id": "logic-010",
@@ -4184,11 +4189,12 @@
    "answer": "1",
    "dir": "rooms/logic-010",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-26T08:30:00Z",
    "manual_browser": true,
    "note": "17:30 deduction (coordinator 12/23: diff paused until 12/24-25 numbers); tense scene at frame 0",
-   "mechanic": "exactly_one_liar_accusations_snowball_window"
+   "mechanic": "exactly_one_liar_accusations_snowball_window",
+   "reel_url": "https://www.instagram.com/reel/DhZ7YQjz0Tj/"
   },
   {
    "id": "chalk-006",
@@ -4197,11 +4203,12 @@
    "answer": "2",
    "dir": "rooms/chalk-006",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-26T11:30:00Z",
    "manual_browser": true,
    "note": "20:30 chalk",
-   "mechanic": "ice_cube_fresh_vs_salt_water_meltwater_stratification_chalk"
+   "mechanic": "ice_cube_fresh_vs_salt_water_meltwater_stratification_chalk",
+   "reel_url": "https://www.instagram.com/reel/DhaP8zkzAOa/"
   },
   {
    "id": "photo-001",
@@ -4210,11 +4217,12 @@
    "answer": "3",
    "dir": "rooms/photo-001",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-27T02:30:00Z",
    "manual_browser": true,
    "note": "11:30 test from 12/24 ref scan (@pebby_choice secret-couple photo)",
-   "mechanic": "group_photo_secret_couple_mutual_glance_matching_bracelet"
+   "mechanic": "group_photo_secret_couple_mutual_glance_matching_bracelet",
+   "reel_url": "https://www.instagram.com/reel/Dhb2-0vz1yV/"
   },
   {
    "id": "case-013",
@@ -4223,11 +4231,12 @@
    "answer": "2",
    "dir": "rooms/case-013",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-27T05:00:00Z",
    "manual_browser": true,
    "note": "14:00 case (spelling habit)",
-   "mechanic": "ballot_extra_slip_spelling_habit_dongkkaseu"
+   "mechanic": "ballot_extra_slip_spelling_habit_dongkkaseu",
+   "reel_url": "https://www.instagram.com/reel/DhcIHa4T8_u/"
   },
   {
    "id": "logic-011",
@@ -4236,11 +4245,12 @@
    "answer": "2",
    "dir": "rooms/logic-011",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-27T08:30:00Z",
    "manual_browser": true,
    "note": "17:30 deduction, tense scene + time hook",
-   "mechanic": "snow_footprint_sole_pattern_and_size_match"
+   "mechanic": "snow_footprint_sole_pattern_and_size_match",
+   "reel_url": "https://www.instagram.com/reel/DhcgHbvTBBk/"
   },
   {
    "id": "chalk-007",
@@ -4249,11 +4259,12 @@
    "answer": "2",
    "dir": "rooms/chalk-007",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-27T11:30:00Z",
    "manual_browser": true,
    "note": "20:30 chalk",
-   "mechanic": "paper_cup_water_over_flame_does_not_burn_water_caps_temperature_chalk"
+   "mechanic": "paper_cup_water_over_flame_does_not_burn_water_caps_temperature_chalk",
+   "reel_url": "https://www.instagram.com/reel/Dhc0yuAzfJA/"
   },
   {
    "id": "logic-012",
