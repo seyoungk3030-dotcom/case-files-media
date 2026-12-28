@@ -7,6 +7,9 @@ on:
     # retries: GitHub often delays or drops scheduled runs; a retry posts only a room that is still QUEUED and due
     - cron: '55 2,8,11 * * *'
     - cron: '25 3,9,12 * * *'
+    # 13:00 (tests) and 14:00 KST (cases) slots, added 2026-12-28 when extras moved to API posting
+    - cron: '0 4,5 * * *'
+    - cron: '20 4,5 * * *'
   workflow_dispatch:
 permissions:
   contents: write
