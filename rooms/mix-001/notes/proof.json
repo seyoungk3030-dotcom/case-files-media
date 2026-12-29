@@ -1,0 +1,1 @@
+{"answer": 3, "answer_text": "A", "why": "커피믹스를 타면 우유가 섞인 연한 갈색이 돼요. A의 컵만 연한 갈색이에요. B는 새까만 아메리카노, C는 초록색 녹차라 커피믹스가 아니에요.", "reference": "11:30 test: who-did-it single picture", "mechanic": "coffee_mix_light_brown_color_identifies_drinker"}

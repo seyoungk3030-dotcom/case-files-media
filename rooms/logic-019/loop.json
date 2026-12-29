@@ -1,0 +1,6 @@
+{"seed": 1919, "len": 10, "sprite": "/home/user/case-files-media/rooms/logic-019/.build-3d/micro.png", "sprite_w": 860,
+ "hook": "9초 안에 맞히면 추리력 만렙",
+ "question": ["남은 시간 0:45에서 멈춘 전자레인지,", "돌리다 말고 간 사람은?"],
+ "options": ["B", "A", "C"], "answer": 3,
+ "cta": "번호만 댓글로!", "sub": "정답은 내일 밤 8시 반에", "share": "탕비실 같이 쓰는 동료한테 보내기",
+ "brand": "퇴근 후 사건파일 · 두뇌퀴즈"}

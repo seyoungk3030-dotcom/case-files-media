@@ -1,0 +1,1 @@
+{"answer": 2, "answer_text": "B", "why": "송장의 '김*수'는 성이 김, 끝 글자가 수인 이름이에요. 끝번호는 1234. A 김민수는 이름은 맞지만 번호가 5678이고, C 이현수는 번호는 맞지만 성이 이씨예요. 두 단서가 다 맞는 사람은 김지수, B예요.", "reference": "14:00 weekend case #16", "mechanic": "masked_label_name_and_phone_tail_two_clue_match"}

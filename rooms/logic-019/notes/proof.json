@@ -1,0 +1,1 @@
+{"answer": 3, "answer_text": "C", "why": "남은 시간이 0:45이니 설정은 45초보다 길어야 해요. 30초만 돌린다는 A는 불가능해요. B의 3분이면 2분 15초나 돌아서 도시락이 뜨거웠을 거예요. 1분을 맞추고 15초 만에 멈춘 C라서 도시락이 아직 차가운 거예요.", "reference": "20:30 clue deduction", "mechanic": "microwave_remaining_time_vs_setting_and_food_still_cold"}
