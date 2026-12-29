@@ -4273,11 +4273,12 @@
    "answer": "2",
    "dir": "rooms/logic-012",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-28T08:30:00Z",
    "manual_browser": true,
    "note": "17:30 deduction, scene + time hook",
-   "mechanic": "identical_mugs_steam_amount_cooling_order_who_poured_first"
+   "mechanic": "identical_mugs_steam_amount_cooling_order_who_poured_first",
+   "reel_url": "https://www.instagram.com/reel/DhfE8dgzZNA/"
   },
   {
    "id": "lift-001",
@@ -4314,11 +4315,12 @@
    "answer": "1",
    "dir": "rooms/chalk-008",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-28T11:30:00Z",
    "manual_browser": true,
    "note": "20:30 chalk physics",
-   "mechanic": "ink_drop_diffuses_faster_in_hot_water_molecular_motion_chalk"
+   "mechanic": "ink_drop_diffuses_faster_in_hot_water_molecular_motion_chalk",
+   "reel_url": "https://www.instagram.com/reel/DhfZlcLTO1V/"
   },
   {
    "id": "case-014",
