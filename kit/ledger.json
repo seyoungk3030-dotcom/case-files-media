@@ -4357,11 +4357,12 @@
    "answer": "3",
    "dir": "rooms/logic-013",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-29T08:30:00Z",
    "manual_browser": true,
    "note": "17:30 deduction, scene + time hook",
-   "mechanic": "printer_tray_stack_newest_on_top_print_order_middle_job"
+   "mechanic": "printer_tray_stack_newest_on_top_print_order_middle_job",
+   "reel_url": "https://www.instagram.com/reel/DhhpzPszNHS/"
   },
   {
    "id": "chalk-009",
@@ -4370,11 +4371,12 @@
    "answer": "1",
    "dir": "rooms/chalk-009",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-29T11:30:00Z",
    "manual_browser": true,
    "note": "20:30 chalk physics",
-   "mechanic": "flat_vs_crumpled_a4_same_mass_air_resistance_drop_chalk"
+   "mechanic": "flat_vs_crumpled_a4_same_mass_air_resistance_drop_chalk",
+   "reel_url": "https://www.instagram.com/reel/Dhh-VSJToW9/"
   },
   {
    "id": "logic-014",
