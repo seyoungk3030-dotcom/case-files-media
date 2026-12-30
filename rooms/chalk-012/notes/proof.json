@@ -1,0 +1,6 @@
+{
+ "answer": 1,
+ "answer_text": "속 팥",
+ "why": "팥소는 물과 설탕이 많아서 열을 훨씬 많이 품고 천천히 식어요. 겉 반죽은 얇고 말라 있어서 금방 식고요. 그래서 겉은 괜찮아도 한 입 물면 속 팥에 입천장을 데요.",
+ "mechanic": "bungeoppang_wet_bean_filling_holds_more_heat_than_thin_dry_crust"
+}

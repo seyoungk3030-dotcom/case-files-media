@@ -1,0 +1,6 @@
+{
+ "answer": 2,
+ "answer_text": "B",
+ "why": "컵 가장자리에 남은 자국은 핑크색이에요. A는 빨간 립스틱, C는 색이 없는 투명 립밤이라 자국 색이 달라요. 핑크 립스틱을 바른 B가 몰래 마셨어요.",
+ "mechanic": "lip_print_colour_on_mug_matches_lipstick"
+}

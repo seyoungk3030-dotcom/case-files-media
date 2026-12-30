@@ -1,0 +1,6 @@
+{
+ "answer": 3,
+ "answer_text": "C",
+ "why": "라면 면은 다 끓인 뒤에도 국물을 계속 빨아들여서 굵게 불어요. 같은 시간에 끓였는데 C만 국물이 거의 없고 면이 두툼하게 불어 그릇 위까지 올라왔죠. 그만큼 오래 둔 거라 C가 제일 오래 자리를 비웠어요.",
+ "mechanic": "ramen_noodles_soak_up_broth_swell_over_time_longest_left"
+}

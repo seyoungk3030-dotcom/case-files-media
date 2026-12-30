@@ -1,0 +1,6 @@
+{
+ "answer": 2,
+ "answer_text": "A",
+ "why": "그림자는 해의 반대쪽으로 생겨요. 그림자가 서쪽으로 길게 뻗었으니 해는 동쪽 낮은 곳, 즉 아침이에요. 점심 12시라면 그림자가 짧게 북쪽으로, 오후 5시라면 동쪽으로 생겨요. 아침 9시라고 한 A가 맞아요.",
+ "mechanic": "long_shadow_points_west_sun_east_morning_photo_time"
+}

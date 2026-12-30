@@ -1,0 +1,6 @@
+{"seed": 2020, "len": 11, "sprite": "/home/user/case-files-media/rooms/logic-020/.build-3d/snack.png", "sprite_w": 860,
+ "hook": "20초 컷이면 논리 천재 인정",
+ "question": ["셋 중 거짓말쟁이 두 명은?", "(진실만, 또는 거짓만 말해요)"],
+ "options": ["B·C", "A·C", "A·B"], "answer": 2,
+ "cta": "번호만 댓글로!", "sub": "정답은 오늘 밤 8시 반 영상에서", "share": "논리 좋아하는 친구한테 보내기",
+ "brand": "퇴근 후 사건파일 · 두뇌퀴즈"}

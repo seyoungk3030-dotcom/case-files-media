@@ -1,0 +1,7 @@
+{
+ "answer": 1,
+ "answer_text": "화요일",
+ "why": "오늘이 화요일이면 진실을 말하는 날이고, 어제 월요일엔 거짓말을 했고 내일 수요일엔 진실만 말하니 두 말이 다 맞아요. 월요일이라면 두 말이 다 거짓이어야 하는데 '내일도 진실만 말한다'가 사실이 돼서 안 되고, 수요일이면 '어제 거짓말했다'가 틀려요.",
+ "mechanic": "lies_only_on_monday_two_statements_day_deduction",
+ "check": "brute force 7 days: only Tuesday"
+}

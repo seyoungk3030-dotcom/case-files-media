@@ -1,0 +1,6 @@
+{
+ "answer": 1,
+ "answer_text": "C",
+ "why": "메모는 '월·수·금 회사 점심'이에요. A는 월수금이 재택이라 그날 회사에 없고, B는 화목만 출근해요. 월수금에 회사에서 점심을 먹는 사람은 C뿐이에요.",
+ "mechanic": "lunchbox_note_weekdays_match_office_days_not_remote_days"
+}

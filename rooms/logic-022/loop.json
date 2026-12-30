@@ -1,0 +1,6 @@
+{"seed": 2222, "len": 11, "sprite": "/home/user/case-files-media/rooms/logic-022/.build-3d/shadow.png", "sprite_w": 860,
+ "hook": "그림자 하나로 12초 안에 맞히기",
+ "question": ["이 사진을 찍은 시간을", "맞게 말한 사람은?"],
+ "options": ["C", "A", "B"], "answer": 2,
+ "cta": "번호만 댓글로!", "sub": "정답은 내일 밤 8시 반에", "share": "사진 찍기 좋아하는 친구한테 보내기",
+ "brand": "퇴근 후 사건파일 · 두뇌퀴즈"}

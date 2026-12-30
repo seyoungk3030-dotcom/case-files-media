@@ -1,0 +1,7 @@
+{
+ "answer": 2,
+ "answer_text": "A·C",
+ "why": "A의 말 'B랑 나는 둘 다 진실이거나 둘 다 거짓'은 A가 누구든 B가 진실이라는 뜻이 돼요. 그러면 B 말대로 C는 거짓말쟁이, C의 'A는 진실만 말해요'도 거짓이라 A도 거짓말쟁이예요. 거짓말쟁이는 A와 C예요.",
+ "mechanic": "same_type_claim_forces_partner_truthful_liars_pair",
+ "check": "brute force 8 cases: only A=liar, B=truth, C=liar"
+}

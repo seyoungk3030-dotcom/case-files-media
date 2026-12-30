@@ -1,0 +1,22 @@
+{
+ "theme": "chalk",
+ "seed": 1212,
+ "len": 9,
+ "case": "019",
+ "sprite": "/home/user/case-files-media/rooms/chalk-012/.build-3d/fish.png",
+ "sprite_w": 640,
+ "hook": "붕어빵 먹다 입천장 덴 이유",
+ "question": [
+  "방금 나온 붕어빵,",
+  "한 입 물었을 때 더 뜨거운 쪽은?"
+ ],
+ "options": [
+  "속 팥",
+  "겉 반죽",
+  "둘 다 똑같다"
+ ],
+ "answer": 1,
+ "cta": "번호만 댓글로!",
+ "sub": "정답은 내일 밤 8시 반에",
+ "share": "붕어빵 사 줄 사람한테 보내기"
+}
