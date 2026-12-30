@@ -4387,11 +4387,12 @@
    "answer": "3",
    "dir": "rooms/logic-014",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-30T08:30:00Z",
    "manual_browser": true,
    "note": "17:30 deduction, scene + time hook",
-   "mechanic": "vending_machine_change_left_in_tray_matches_one_payment"
+   "mechanic": "vending_machine_change_left_in_tray_matches_one_payment",
+   "reel_url": "https://www.instagram.com/reel/DhkOhGKza-i/"
   },
   {
    "id": "plant-001",
@@ -4414,11 +4415,12 @@
    "answer": "2",
    "dir": "rooms/chalk-010",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-30T11:30:00Z",
    "manual_browser": true,
    "note": "20:30 chalk physics",
-   "mechanic": "stuck_nested_glasses_cold_inner_warm_outer_thermal_expansion_chalk"
+   "mechanic": "stuck_nested_glasses_cold_inner_warm_outer_thermal_expansion_chalk",
+   "reel_url": "https://www.instagram.com/reel/DhkjIRSzu8K/"
   },
   {
    "id": "box-001",
