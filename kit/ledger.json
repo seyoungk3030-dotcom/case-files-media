@@ -3395,9 +3395,10 @@
    "answer": 2,
    "dir": "rooms/loop-029",
    "video": "rooms/loop-029/loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-30T05:00:00Z",
-   "solution": "rooms/loop-029/notes/solution.txt"
+   "solution": "rooms/loop-029/notes/solution.txt",
+   "reel_url": "https://www.instagram.com/reel/Dhj2gpQzFzt/"
   },
   {
    "id": "loop-030",
@@ -3418,8 +3419,9 @@
    "mechanic": "test9_star_twinkle_atmosphere_banana_is_herb_blood_always_red_goldfish_months_memory_penguins_southern_hemisphere",
    "dir": "rooms/test-009",
    "video": "rooms/test-009/test.mp4",
-   "status": "SCHEDULED_IG",
-   "post_at": "2026-12-30T04:00:00Z"
+   "status": "PUBLISHED",
+   "post_at": "2026-12-30T04:00:00Z",
+   "reel_url": "https://www.instagram.com/reel/DhjvrdmTQ9D/"
   },
   {
    "id": "loop-117",
@@ -4398,11 +4400,12 @@
    "answer": "1",
    "dir": "rooms/plant-001",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-30T02:30:00Z",
    "manual_browser": true,
    "note": "11:30 test, single picture 4 s hook",
-   "mechanic": "unwatered_pot_dry_cracked_soil_drooping_leaves"
+   "mechanic": "unwatered_pot_dry_cracked_soil_drooping_leaves",
+   "reel_url": "https://www.instagram.com/reel/DhjlT45zdCA/"
   },
   {
    "id": "chalk-010",
