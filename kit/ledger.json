@@ -4668,6 +4668,58 @@
    "manual_browser": true,
    "note": "20:30 clue logic",
    "mechanic": "long_shadow_points_west_sun_east_morning_photo_time"
+  },
+  {
+   "id": "tang-001",
+   "kind": "test-slot",
+   "title": "귤 사이 한라봉 하나",
+   "answer": "2",
+   "dir": "rooms/tang-001",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2027-01-05T02:30:00Z",
+   "manual_browser": true,
+   "note": "1/5 11:30 test: crowd odd-one-out (ref @oongr_2)",
+   "mechanic": "crowd_odd_one_out_hallabong_bump_among_tangerines_row_answer"
+  },
+  {
+   "id": "marker-001",
+   "kind": "promoted",
+   "title": "뚜껑 안 닫은 마커",
+   "answer": "1",
+   "dir": "rooms/marker-001",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2027-01-05T05:00:00Z",
+   "manual_browser": true,
+   "note": "weekday 14:00 spot-it",
+   "mechanic": "uncapped_marker_dried_tip_faint_broken_line"
+  },
+  {
+   "id": "icecream-001",
+   "kind": "promoted",
+   "title": "녹았다 다시 언 아이스크림",
+   "answer": "3",
+   "dir": "rooms/icecream-001",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2027-01-05T08:30:00Z",
+   "manual_browser": true,
+   "note": "17:30 spot-it (new lineup)",
+   "mechanic": "refrozen_ice_cream_slumped_shape_frost_crystals"
+  },
+  {
+   "id": "chalk-013",
+   "kind": "promoted",
+   "title": "군고구마 더 달게 굽기",
+   "answer": "2",
+   "dir": "rooms/chalk-013",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2027-01-05T11:30:00Z",
+   "manual_browser": true,
+   "note": "20:30 chalk",
+   "mechanic": "slow_low_roasting_sweet_potato_amylase_maltose_sweeter"
   }
  ]
 }

@@ -1,0 +1,6 @@
+{"seed": 6106, "len": 6, "sprite": "/home/user/case-files-media/rooms/tang-001/.build-3d/tang.png", "sprite_w": 860,
+ "hook": "3초 안에 다른 하나 찾으면 눈썰미 끝판왕",
+ "question": ["귤 21개 사이에 숨은 한라봉 하나,", "몇 번째 줄에 있을까?"],
+ "options": ["1줄", "2줄", "3줄"], "answer": 2,
+ "cta": "줄 번호만 댓글로!", "sub": "정답은 오늘 밤 8시 반 영상에서", "share": "귤 까먹는 친구한테 보내기",
+ "brand": "퇴근 후 사건파일 · 관찰력 퀴즈"}

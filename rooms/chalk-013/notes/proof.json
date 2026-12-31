@@ -1,0 +1,6 @@
+{
+ "answer": 2,
+ "answer_text": "약한 불에 천천히 굽기",
+ "why": "고구마 속 효소(아밀레이스)가 60~75도쯤에서 녹말을 단맛 나는 엿당으로 바꿔요. 약한 불로 천천히 구우면 속이 이 온도에 오래 머물러서 훨씬 달아져요. 센 불로 빨리 익히면 효소가 일할 시간이 짧아요.",
+ "mechanic": "slow_low_roasting_sweet_potato_amylase_maltose_sweeter"
+}

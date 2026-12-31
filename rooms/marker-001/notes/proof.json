@@ -1,0 +1,6 @@
+{
+ "answer": 1,
+ "answer_text": "1번",
+ "why": "보드마커는 뚜껑을 열어 두면 펜촉의 잉크가 날아가서 말라요. 그래서 선이 흐리고 뚝뚝 끊겨요. 다른 마커는 진하게 쭉 그어졌는데 1번만 흐리고 끊겼어요.",
+ "mechanic": "uncapped_marker_dried_tip_faint_broken_line"
+}

@@ -1,0 +1,6 @@
+{
+ "answer": 3,
+ "answer_text": "4번",
+ "why": "한 번 녹았다가 다시 얼면 모양이 흘러내린 채 굳고, 바닥에 녹은 물이 퍼져 얼고, 겉에 하얀 얼음 결정이 생겨요. 4번만 모양이 무너지고 얼음 알갱이가 붙어 있어요.",
+ "mechanic": "refrozen_ice_cream_slumped_shape_frost_crystals"
+}
