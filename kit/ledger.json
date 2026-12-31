@@ -3408,9 +3408,10 @@
    "answer": 3,
    "dir": "rooms/loop-030",
    "video": "rooms/loop-030/loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-31T05:00:00Z",
-   "solution": "rooms/loop-030/notes/solution.txt"
+   "solution": "rooms/loop-030/notes/solution.txt",
+   "reel_url": "https://www.instagram.com/reel/DhmbRGXTj0H/"
   },
   {
    "id": "test-009",
@@ -4429,11 +4430,12 @@
    "answer": "2",
    "dir": "rooms/box-001",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-31T02:30:00Z",
    "manual_browser": false,
    "note": "holiday: API post via queued-post",
-   "mechanic": "empty_parcel_crushed_under_equal_weight_full_ones_hold"
+   "mechanic": "empty_parcel_crushed_under_equal_weight_full_ones_hold",
+   "reel_url": "https://www.instagram.com/reel/DhmKJBFzwOt/"
   },
   {
    "id": "logic-015",
