@@ -4500,11 +4500,12 @@
    "answer": "3",
    "dir": "rooms/logic-017",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2027-01-01T08:30:00Z",
    "manual_browser": false,
    "note": "holiday: API post via queued-post",
-   "mechanic": "each_person_one_true_one_false_two_statements_culprit"
+   "mechanic": "each_person_one_true_one_false_two_statements_culprit",
+   "reel_url": "https://www.instagram.com/reel/DhpYH4MzeHn/"
   },
   {
    "id": "chalk-011",
@@ -4513,11 +4514,12 @@
    "answer": "1",
    "dir": "rooms/chalk-011",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2027-01-01T11:30:00Z",
    "manual_browser": false,
    "note": "holiday: API post via queued-post",
-   "mechanic": "wide_plate_cools_soup_faster_surface_area_evaporation_chalk"
+   "mechanic": "wide_plate_cools_soup_faster_surface_area_evaporation_chalk",
+   "reel_url": "https://www.instagram.com/reel/DhpssXIzsgg/"
   },
   {
    "id": "mix-001",
