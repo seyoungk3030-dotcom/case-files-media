@@ -1,0 +1,6 @@
+{"seed": 1112, "len": 7, "sprite": "/home/user/case-files-media/rooms/towel-001/.build-3d/towel.png", "sprite_w": 860,
+ "hook": "3초 안에 보이면 관찰력 만점",
+ "question": ["손수건 5장 중 방금", "손 닦고 건 건 몇 번?"],
+ "options": ["2번", "5번", "4번"], "answer": 3,
+ "cta": "번호만 댓글로!", "sub": "정답은 오늘 밤 8시 반 영상에서", "share": "손 안 닦는 친구한테 보내기",
+ "brand": "퇴근 후 사건파일 · 관찰력 퀴즈"}

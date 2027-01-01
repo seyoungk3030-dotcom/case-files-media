@@ -1,0 +1,7 @@
+{
+ "answer": 2,
+ "answer_text": "B",
+ "why": "첫 마디가 진실이면 진실·거짓·진실 순서예요. 'A가 아니다' 진실, 'B가 아니다' 거짓이니 B, 'C가 아니다'도 진실로 딱 맞아요. 첫 마디가 거짓이면 A인데 둘째 'B가 아니다'는 진실, 셋째 'C가 아니다'는 거짓이어야 하는데 A라면 셋째도 진실이 돼서 안 맞아요. 텀블러는 B예요.",
+ "mechanic": "alternating_truth_lie_each_sentence_three_negations",
+ "check": "brute force 3 cups x 2 patterns: only B with T,F,T"
+}

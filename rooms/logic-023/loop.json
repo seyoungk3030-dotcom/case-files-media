@@ -1,0 +1,6 @@
+{"seed": 2323, "len": 11, "sprite": "/home/user/case-files-media/rooms/logic-023/.build-3d/tumbler.png", "sprite_w": 860,
+ "hook": "15초 안에 풀면 수요일 두뇌왕",
+ "question": ["박 주임의 텀블러는", "어느 것일까?"],
+ "options": ["C", "B", "A"], "answer": 2,
+ "cta": "번호만 댓글로!", "sub": "정답은 내일 밤 8시 반에", "share": "논리 좋아하는 친구한테 보내기",
+ "brand": "퇴근 후 사건파일 · 두뇌퀴즈"}

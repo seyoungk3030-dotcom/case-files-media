@@ -1,0 +1,6 @@
+{
+ "answer": 1,
+ "answer_text": "A",
+ "why": "복사기에 걸린 종이를 빼려면 토너 문을 열고 손을 넣어야 해요. 토너 가루는 손에 닿으면 까맣게 묻어요. 손끝이 까맣게 된 A가 몰래 고쳐 줬어요.",
+ "mechanic": "toner_powder_smudge_on_fingertips_fixed_printer_jam"
+}

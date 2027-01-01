@@ -4724,6 +4724,58 @@
    "manual_browser": true,
    "note": "20:30 chalk",
    "mechanic": "slow_low_roasting_sweet_potato_amylase_maltose_sweeter"
+  },
+  {
+   "id": "toner-001",
+   "kind": "test-slot",
+   "title": "복사기 종이 빼 준 사람",
+   "answer": "1",
+   "dir": "rooms/toner-001",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2027-01-06T02:30:00Z",
+   "manual_browser": false,
+   "note": "1/6 11:30 test: who-did-it hands; API",
+   "mechanic": "toner_powder_smudge_on_fingertips_fixed_printer_jam"
+  },
+  {
+   "id": "chair-001",
+   "kind": "promoted",
+   "title": "방금 일어난 의자",
+   "answer": "2",
+   "dir": "rooms/chair-001",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2027-01-06T05:00:00Z",
+   "manual_browser": false,
+   "note": "weekday 14:00 spot-it; API",
+   "mechanic": "memory_foam_cushion_fresh_dent_just_stood_up"
+  },
+  {
+   "id": "towel-001",
+   "kind": "promoted",
+   "title": "방금 쓴 손수건",
+   "answer": "3",
+   "dir": "rooms/towel-001",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2027-01-06T08:30:00Z",
+   "manual_browser": false,
+   "note": "17:30 spot-it; API",
+   "mechanic": "wet_towel_darker_heavy_dripping"
+  },
+  {
+   "id": "logic-023",
+   "kind": "promoted",
+   "title": "번갈아 말하는 박 주임",
+   "answer": "2",
+   "dir": "rooms/logic-023",
+   "file": "loop.mp4",
+   "status": "QUEUED",
+   "post_at": "2027-01-06T11:30:00Z",
+   "manual_browser": false,
+   "note": "20:30 truth/lie; API",
+   "mechanic": "alternating_truth_lie_each_sentence_three_negations"
   }
  ]
 }
