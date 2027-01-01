@@ -4472,11 +4472,12 @@
    "answer": "2",
    "dir": "rooms/spill-001",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2027-01-01T02:30:00Z",
    "manual_browser": false,
    "note": "holiday: API post via queued-post",
-   "mechanic": "coffee_drip_stain_on_cup_side_links_spiller"
+   "mechanic": "coffee_drip_stain_on_cup_side_links_spiller",
+   "reel_url": "https://www.instagram.com/reel/Dhou_PNTWEV/"
   },
   {
    "id": "case-015",
@@ -4485,11 +4486,12 @@
    "answer": "1",
    "dir": "rooms/case-015",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2027-01-01T05:00:00Z",
    "manual_browser": false,
    "note": "holiday: API post via queued-post",
-   "mechanic": "whiteboard_erased_ghost_digit_contradicts_one_statement"
+   "mechanic": "whiteboard_erased_ghost_digit_contradicts_one_statement",
+   "reel_url": "https://www.instagram.com/reel/DhpAHrmTqSm/"
   },
   {
    "id": "logic-017",
