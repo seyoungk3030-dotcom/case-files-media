@@ -4444,11 +4444,12 @@
    "answer": "3",
    "dir": "rooms/logic-015",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-31T08:30:00Z",
    "manual_browser": false,
    "note": "holiday: API post via queued-post",
-   "mechanic": "cake_long_short_candles_tens_ones_age_digit_swap_trap"
+   "mechanic": "cake_long_short_candles_tens_ones_age_digit_swap_trap",
+   "reel_url": "https://www.instagram.com/reel/DhmzTr7zweJ/"
   },
   {
    "id": "logic-016",
@@ -4457,11 +4458,12 @@
    "answer": "1",
    "dir": "rooms/logic-016",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2026-12-31T11:30:00Z",
    "manual_browser": false,
    "note": "holiday: API post via queued-post",
-   "mechanic": "self_referential_liar_count_only_consistent_count"
+   "mechanic": "self_referential_liar_count_only_consistent_count",
+   "reel_url": "https://www.instagram.com/reel/DhnH45wzeAV/"
   },
   {
    "id": "spill-001",
