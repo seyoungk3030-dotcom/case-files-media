@@ -4528,11 +4528,12 @@
    "answer": "3",
    "dir": "rooms/mix-001",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2027-01-02T02:30:00Z",
    "manual_browser": false,
    "note": "holiday: API post via queued-post",
-   "mechanic": "coffee_mix_light_brown_color_identifies_drinker"
+   "mechanic": "coffee_mix_light_brown_color_identifies_drinker",
+   "reel_url": "https://www.instagram.com/reel/DhrTxX6z0Jf/"
   },
   {
    "id": "case-016",
@@ -4541,11 +4542,12 @@
    "answer": "2",
    "dir": "rooms/case-016",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2027-01-02T05:00:00Z",
    "manual_browser": false,
    "note": "holiday: API post via queued-post",
-   "mechanic": "masked_label_name_and_phone_tail_two_clue_match"
+   "mechanic": "masked_label_name_and_phone_tail_two_clue_match",
+   "reel_url": "https://www.instagram.com/reel/Dhrk59ozRL0/"
   },
   {
    "id": "logic-018",
@@ -4554,11 +4556,12 @@
    "answer": "1",
    "dir": "rooms/logic-018",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2027-01-02T08:30:00Z",
    "manual_browser": false,
    "note": "holiday: API post via queued-post",
-   "mechanic": "nobody_can_say_i_am_a_liar_reported_claim_exposes_liar"
+   "mechanic": "nobody_can_say_i_am_a_liar_reported_claim_exposes_liar",
+   "reel_url": "https://www.instagram.com/reel/Dhr86fFzcJM/"
   },
   {
    "id": "logic-019",
@@ -4567,11 +4570,12 @@
    "answer": "3",
    "dir": "rooms/logic-019",
    "file": "loop.mp4",
-   "status": "SCHEDULED_IG",
+   "status": "PUBLISHED",
    "post_at": "2027-01-02T11:30:00Z",
    "manual_browser": false,
    "note": "holiday: API post via queued-post",
-   "mechanic": "microwave_remaining_time_vs_setting_and_food_still_cold"
+   "mechanic": "microwave_remaining_time_vs_setting_and_food_still_cold",
+   "reel_url": "https://www.instagram.com/reel/DhsRe5Rz6kU/"
   },
   {
    "id": "ramen-001",
